@@ -142,6 +142,25 @@ def _checkout(git: _Git, config: Publish, repo_dir: Path) -> None:
     git("remote", "add", "origin", config.repo)
 
 
+_STARTER_FILES = frozenset({"readme", "readme.md", "license", "license.md", ".gitignore", ".nojekyll", "cname"})
+"""What a newly created repository may hold; a branch with only these is free to take over."""
+
+
+def _refuse_foreign_branch(repo_dir: Path, config: Publish) -> None:
+    """Publishing replaces everything on the branch, so it must be a feeds branch or a new one.
+
+    The feeds can share a repository with other work (this project's own code, say) as long as
+    they have a branch to themselves. Pointing ``branch`` at the other work would replace it.
+    """
+    held = [entry.name for entry in repo_dir.iterdir() if entry.name != ".git"]
+    if (repo_dir / "all.ics").exists() or all(name.lower() in _STARTER_FILES for name in held):
+        return
+    raise PublishError(
+        f"branch {config.branch!r} of the Pages repository holds files that are not show feeds; "
+        "publishing replaces everything on the branch, so nothing was pushed. Give the feeds a branch of their own."
+    )
+
+
 def _sync(out_dir: Path, repo_dir: Path, config: Publish) -> None:
     for entry in repo_dir.iterdir():
         if entry.name == ".git" or (entry.name == "CNAME" and not config.cname):
@@ -171,6 +190,7 @@ def publish(config: Publish, out_dir: Path, work_dir: Path, now: datetime, envir
     repo_dir = work_dir / "pages-repo"
     git = _Git(repo_dir, env, secrets)
     _checkout(git, config, repo_dir)
+    _refuse_foreign_branch(repo_dir, config)
     _sync(out_dir, repo_dir, config)
     git("add", "--all")
     if not git("status", "--porcelain").stdout.strip():

@@ -248,21 +248,26 @@ fixed schema, the model has no tools, and page content is treated as untrusted d
 
 ## Publishing to GitHub Pages
 
-1. Create a public repository for the feeds (separate from this one) and enable Pages for its
-   `main` branch under Settings > Pages.
+1. Decide where the feeds live and enable Pages for that branch under Settings > Pages:
+   - **A branch of this repository** (`branch: gh-pages`), which is how `venues.yaml` is set up.
+     The code stays on `main`; the feeds branch is created by the first publish.
+   - **A repository of their own** (`branch: main`), if you would rather keep the code private.
+
+   Each publish replaces everything on the branch, so the feeds need a branch to themselves. The
+   publisher refuses a branch that holds anything other than feeds.
 2. Give the job write access, one of:
    - **Deploy key (SSH).** `ssh-keygen -t ed25519 -N '' -f secrets/pages_deploy_key`, then add
-     `secrets/pages_deploy_key.pub` under the feeds repository's Settings > Deploy keys with
-     write access. Use the `git@github.com:YOU/show-feeds.git` form of the repository address.
+     `secrets/pages_deploy_key.pub` under the repository's Settings > Deploy keys with write
+     access. Use the `git@github.com:YOU/REPO.git` form of the repository address.
      GitHub's host keys are fetched from its API and pinned; set `PAGES_KNOWN_HOSTS` to supply
      your own file.
    - **Token (HTTPS).** A fine-grained token with "Contents: read and write" on that one
-     repository, as `PAGES_TOKEN` in `.env`, with the `https://github.com/YOU/show-feeds.git`
-     form. The token is passed to git through the environment, never on a command line.
+     repository, as `PAGES_TOKEN` in `.env`, with the `https://github.com/YOU/REPO.git` form.
+     The token is passed to git through the environment, never on a command line.
 3. Add the `publish` section to the spec (`repo`, `base_url`, optionally `branch` and `cname`).
 
 Each publish is one commit containing exactly what is in `out/`. Subscribers add
-`https://YOU.github.io/show-feeds/venues/rockwell.ics` (or a city, region or `all.ics`) as a
+`https://YOU.github.io/REPO/venues/rockwell.ics` (or a city, region or `all.ics`) as a
 calendar subscription; the index page lists every feed with a subscribe link. Calendar apps
 refresh on their own schedule, typically every few hours to once a day.
 

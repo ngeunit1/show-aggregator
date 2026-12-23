@@ -126,3 +126,30 @@ def test_host_keys_fail_closed_when_github_cannot_be_reached(tmp_path):
 
     with pytest.raises(PublishError, match="PAGES_KNOWN_HOSTS"):
         github_known_hosts(tmp_path / "known_hosts", fetch=unreachable)
+
+
+def test_a_branch_that_holds_other_work_is_never_replaced(remote, out, tmp_path):
+    # The feeds may share a repository with the project's code, on a branch of their own.
+    work = tmp_path / "code"
+    git("clone", "--quiet", str(remote), str(work), cwd=tmp_path)
+    (work / "pyproject.toml").write_text("[project]\n")
+    (work / "README.md").write_text("# code\n")
+    git("add", "--all", cwd=work)
+    git("-c", "user.name=t", "-c", "user.email=t@example.com", "commit", "--quiet", "-m", "code", cwd=work)
+    git("push", "--quiet", "origin", "HEAD:refs/heads/main", cwd=work)
+    with pytest.raises(PublishError, match="not show feeds"):
+        publish(Publish(repo=str(remote), branch="main"), out, tmp_path / "work", NOW, ENV)
+    assert files(remote) == ["README.md", "pyproject.toml"]
+    result = publish(Publish(repo=str(remote), branch="gh-pages"), out, tmp_path / "work", NOW, ENV)
+    assert result.pushed and "all.ics" in files(remote, "gh-pages") and files(remote) == ["README.md", "pyproject.toml"]
+
+
+def test_a_new_repository_with_only_a_readme_can_be_taken_over(remote, out, tmp_path):
+    work = tmp_path / "fresh"
+    git("clone", "--quiet", str(remote), str(work), cwd=tmp_path)
+    (work / "README.md").write_text("# feeds\n")
+    git("add", "--all", cwd=work)
+    git("-c", "user.name=t", "-c", "user.email=t@example.com", "commit", "--quiet", "-m", "start", cwd=work)
+    git("push", "--quiet", "origin", "HEAD:refs/heads/main", cwd=work)
+    assert publish(Publish(repo=str(remote)), out, tmp_path / "work", NOW, ENV).pushed
+    assert "all.ics" in files(remote) and "README.md" not in files(remote)

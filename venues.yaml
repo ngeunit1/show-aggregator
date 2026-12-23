@@ -26,11 +26,13 @@ llm:
   max_cost_usd_per_run: 2.00
   cache_days: 7
 
-# Uncomment and fill in to publish with `shows run --publish`.
-# publish:
-#   repo: git@github.com:YOUR-ACCOUNT/show-feeds.git
-#   branch: main
-#   base_url: https://YOUR-ACCOUNT.github.io/show-feeds
+# Where `shows run --publish` pushes the feeds. They share the repository with this code but
+# have a branch to themselves: each publish replaces everything on that branch, so never point
+# `branch` at the one that holds the code (the publisher refuses to).
+publish:
+  repo: git@github.com:ngeunit1/show-aggregator.git
+  branch: gh-pages
+  base_url: https://ngeunit1.github.io/show-aggregator
 
 regions:
   greater-boston:

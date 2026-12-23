@@ -1,0 +1,2310 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Lilypad, 1353 Cambridge St, Cambridge, 
+ MA 02139.
+NAME:The Lilypad
+X-WR-CALNAME:The Lilypad
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/lilypad.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20261224T011500Z
+DTEND:20261224T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9cb4375fc63159fcbe5e4@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20261224T030000Z
+DTEND:20261224T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9cc3ccabd0737d23de48b@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CHACRA BLUES
+DTSTART:20261228T000000Z
+DTEND:20261228T013000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6af2055878d3c12ea9ac6bdb@show-aggregator
+SEQUENCE:0
+CATEGORIES:Blues,Latin
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 7pm doors / 7:30 start / seated / all ages\nDe
+ tails: https://www.lilypadinman.com/home/2026/12/27/chacra-blues
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2026/12/27/chacra-blues
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20261229T000000Z
+DTEND:20261229T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ab54c569de64d4265b06a52@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/2026/elan-mehler-triopj-pjx-x2m5j-z9zt7-8tan8-a3xg9-gdhty-
+ 94d5m-mx832-swe24-pwdbh-bfezz-5mgwg-wzmn4-7e6j4-46dag-2knbj-by6mt-3egmm-6b
+ 7na-ax2h5-7clpy-bnrtc-ebwrc-pa95n-rhlnn-rp45d-rcrc5-hdm2e-nk5s7
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2026/elan-mehler-triopj-pjx-x2m5j-z9
+ zt7-8tan8-a3xg9-gdhty-94d5m-mx832-swe24-pwdbh-bfezz-5mgwg-wzmn4-7e6j4-46da
+ g-2knbj-by6mt-3egmm-6b7na-ax2h5-7clpy-bnrtc-ebwrc-pa95n-rhlnn-rp45d-rcrc5-
+ hdm2e-nk5s7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20261229T013000Z
+DTEND:20261229T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ab54c630413df6d4b3ac0e8@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20261229T030000Z
+DTEND:20261229T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ab54c6c9d3a77447ce7eff6@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Untidy 20th Anniversary Show feat. Hallway
+DTSTART:20261230T221500Z
+DTEND:20261231T004500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6af20087ca12ab561ed37ec0@show-aggregator
+SEQUENCE:0
+CATEGORIES:Alternative,Indie,Rock
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 5:15 doors / 5:30 start / seated & standing / 
+ all ages\nDetails: https://www.lilypadinman.com/home/2026/12/30/untidy-20t
+ h-anniversary-show-feat-hallway
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2026/12/30/untidy-20th-anniversary-s
+ how-feat-hallway
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20261231T011500Z
+DTEND:20261231T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9cb4d66159707f5295a89@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20261231T030000Z
+DTEND:20261231T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9cc481074bd1cd2d51c56@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Star Family Singers / Beetsblog / Miss Bones / Jetties
+DTSTART:20270102T000000Z
+DTEND:20270102T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b242f3b479357399641e21a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 at the door / 7pm doors / seated & standing / all ages\nDe
+ tails: https://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-
+ family-singers-beetsblog
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-fam
+ ily-singers-beetsblog
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:"Inimigos do fim!" - Tipton-Tsiganov-Lockwood-Barata Quartet
+DTSTART:20270103T230000Z
+DTEND:20270104T013000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6afdf054a56c9772971c81d8@show-aggregator
+SEQUENCE:0
+CATEGORIES:Brazilian,Jazz,Samba
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 6pm doors / 6:30 show / seated / all ages\nDet
+ ails: https://www.lilypadinman.com/home/2027/1/3/inimigos-do-fim
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/3/inimigos-do-fim
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270105T000000Z
+DTEND:20270105T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed36d46c12664383b012dd@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270105T013000Z
+DTEND:20270105T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ab54c9071322367a00da7ae@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270105T030000Z
+DTEND:20270105T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ab54cc3c01e1a7bc7bfcee1@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
+ r8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8
+ yr8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bert Seager's Heart of Hearing
+DTSTART:20270106T233000Z
+DTEND:20270107T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ac51a06e9e53736467e1c51@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:6:30pm start / $15 suggested donation / $5 students\nDetails: 
+ https://www.lilypadinman.com/home/2026/bert-seagers-heart-of-hearing-8fawb
+ -agw9f-5m54c-8fejp-lknk7
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2026/bert-seagers-heart-of-hearing-8
+ fawb-agw9f-5m54c-8fejp-lknk7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270107T011500Z
+DTEND:20270107T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9cc971794ab59bba6ad40@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/wfk2wgtrnm9ymkx-4l2jm-s2bbk-zcskn-78epn-xlbl7-cngcg-np
+ stz-hn6sj-dn6dt-bs8m9-z46ds-gmmnf-j3zwb-l2cnz-znt7t-yzzsk-jmg62-km89d-e2td
+ 2-x8g93
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/wfk2wgtrnm9ymkx-4l2jm-s2bbk-zcskn-78
+ epn-xlbl7-cngcg-npstz-hn6sj-dn6dt-bs8m9-z46ds-gmmnf-j3zwb-l2cnz-znt7t-yzzs
+ k-jmg62-km89d-e2td2-x8g93
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270107T030000Z
+DTEND:20270107T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9ccad3fec5909632b3518@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Construction Party ft. Dave Rempis
+DTSTART:20270109T000000Z
+DTEND:20270109T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3306cec7b862c4e9fa22@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$20 admission / $15 students / 7pm doors / 7:30 start / seated
+ \nDetails: https://www.lilypadinman.com/home/2027/1/8/construction-party-f
+ eaturing-dave-rempis
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/8/construction-party-featurin
+ g-dave-rempis
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:foodbaby
+DTSTART:20270110T003000Z
+DTEND:20270110T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b11e4e24719120402765795@show-aggregator
+SEQUENCE:0
+CATEGORIES:Garage,Rock
+CREATED:20261223T180927Z
+DESCRIPTION:$10 cover / doors at 7:30 / show at 8pm / standing\nDetails: h
+ ttps://www.lilypadinman.com/home/2027/1/9/foodbaby
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/9/foodbaby
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yiddish Dance for Simchas
+DTSTART:20270110T180000Z
+DTEND:20270110T193000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bf7339e7f2d2e37b40db3@show-aggregator
+SEQUENCE:0
+CATEGORIES:Klezmer
+CREATED:20261223T180927Z
+DESCRIPTION:$20 admission / 12:45 doors / 1pm start / standing (dancing) /
+  all ages\nDetails: https://www.lilypadinman.com/home/2027/1/10/yiddish-da
+ nce-for-simchas
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/10/yiddish-dance-for-simchas
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jake Leckie Quintet
+DTSTART:20270110T200000Z
+DTEND:20270110T223000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b16e22e02c3222d532ee4c9@show-aggregator
+SEQUENCE:0
+CATEGORIES:Folk,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$20 admission / $10 students / 3pm doors / 3:30 start\nDetails
+ : https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emma Blanc - Resection EP Anniversary Show
+DTSTART:20270110T233000Z
+DTEND:20270111T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b16de2e79dad11082331c6a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 6:30 doors / 7pm start / standing / all ages\n
+ Details: https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-
+ ep-anniversary-show
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-an
+ niversary-show
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CRLS Jazz Workshop
+DTSTART:20270111T223000Z
+DTEND:20270111T234500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bf5d31f8b2d29529b0fdb@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$5 suggested donation / 5:30 start / seated & standing / all a
+ ges\nDetails: https://www.lilypadinman.com/home/2027/1/11/crls-jazz-worksh
+ op
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/11/crls-jazz-workshop
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270112T000000Z
+DTEND:20270112T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3719bf02fd3fc0656fec@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/25kemlwjygsh8fz-73d7e
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-73d7e
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270112T013000Z
+DTEND:20270112T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed36e5f6b1c67e11b5212d@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-
+ pe3kj
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270112T030000Z
+DTEND:20270112T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed36ef01dde259e06bd485@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Point 01 Percent
+DTSTART:20270113T003000Z
+DTEND:20270113T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bf6b1d054c45d7d8d1734@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 7pm doors / 7:30 start / seated & standing / a
+ ll ages\nDetails: https://www.lilypadinman.com/home/2027/1/12/point-01-per
+ cent
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/12/point-01-percent
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270114T011500Z
+DTEND:20270114T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9cc8325b23f5a45704ded@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270114T030000Z
+DTEND:20270114T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9ccd9d3b5511922c0fc16@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Josh Mandl & Friends
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261223T220052Z
+UID:lilypad-s-6b24430219e89c70c5020a09@show-aggregator
+SEQUENCE:1
+CATEGORIES:Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:$12 cover / 8pm show / seated & standing\nDetails: https://www
+ .lilypadinman.com/home/2027/1/15/josh-mandl-amp-friends
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/15/josh-mandl-amp-friends
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Josh Mandl & Friends
+DTSTART:20270117T033000Z
+DTEND:20270117T045900Z
+DTSTAMP:20261223T220052Z
+UID:lilypad-s-6b244389e30a9829c2e3b4c6@show-aggregator
+SEQUENCE:1
+CATEGORIES:Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:$12 cover / 10:30pm show / seated & standing\nDetails: https:/
+ /www.lilypadinman.com/home/2027/1/15/josh-mandl-amp-friends-btnhn
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/15/josh-mandl-amp-friends-btn
+ hn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Allan Chase Quartet
+DTSTART:20270117T230000Z
+DTEND:20270118T005000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9c59239a38165544b4fee@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / 6pm doors / 6:20 start / seated\nDetails: https://www.li
+ lypadinman.com/home/2026/allan-chase-quartet-w-sheryl-bailey-ac42t
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2026/allan-chase-quartet-w-sheryl-ba
+ iley-ac42t
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joe Hunt Group
+DTSTART:20270118T010000Z
+DTEND:20270118T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243cca4a480530d3d06c47@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 Cover @ the Door / Start 8:30pm / Doors 8pm / Seated Show
+ \nDetails: https://www.lilypadinman.com/home/2027-joe-hunt-group
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027-joe-hunt-group
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270119T000000Z
+DTEND:20270119T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ab54c7e7f8c5a232669a022@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/25kemlwjygsh8fz
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270119T013000Z
+DTEND:20270119T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed376672d18621b42c1e2a@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-
+ hdxb2
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270119T030000Z
+DTEND:20270119T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed377ce95ed46810c714c6@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
+ r8-3e4pl
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8
+ yr8-3e4pl
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270121T011500Z
+DTEND:20270121T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed37e03e1bba35879db13b@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g-dlt6n
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270121T030000Z
+DTEND:20270121T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed37e980e7734c1c01902e@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er-8menj
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er-8menj
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Starlings / Beth Kaplan & her Killer Friends / Tom Leach
+DTSTART:20270124T000000Z
+DTEND:20270124T024500Z
+DTSTAMP:20261223T220052Z
+UID:lilypad-s-6b2c139cdd81af1f7f619a0c@show-aggregator
+SEQUENCE:0
+CATEGORIES:Americana,Rock
+CREATED:20261223T220052Z
+DESCRIPTION:$15 admission / 7pm doors / standing show / all ages\nDetails:
+  https://www.lilypadinman.com/home/2027/1/23/the-starlings-beth-kaplan-amp
+ -her-killer-friends-tom-leach
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/23/the-starlings-beth-kaplan-
+ amp-her-killer-friends-tom-leach
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zoë Knight Studio Winter Recital
+DTSTART:20270124T173000Z
+DTEND:20270124T194500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6afcc27aeda104617eb52ff4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:free admission / 12:30 doors / 1pm start / seated / all ages\n
+ Details: https://www.lilypadinman.com/home/2027/1/24/zo-knight-studio-wint
+ er-recital
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/24/zo-knight-studio-winter-re
+ cital
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jens Rybo & Trillium Album Release gig + Pace Jay
+DTSTART:20270124T210000Z
+DTEND:20270124T231500Z
+DTSTAMP:20261223T220052Z
+UID:lilypad-s-6b2c157d19f00a082a79e31b@show-aggregator
+SEQUENCE:0
+CATEGORIES:Country,Folk,Scandinavian
+CREATED:20261223T220052Z
+DESCRIPTION:$15 admission / $25 with CD / 4pm doors / seated / all ages\nD
+ etails: https://www.lilypadinman.com/home/2027/1/24/jens-rybo-amp-trillium
+ -album-release-gig-pace-jay
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/24/jens-rybo-amp-trillium-alb
+ um-release-gig-pace-jay
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270126T000000Z
+DTEND:20270126T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed379b51f11b6b3642c628@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z-npgtg
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270126T013000Z
+DTEND:20270126T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed37a6ea66d34ffcf93886@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-
+ pe3kj-y6e9g
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-y6
+ e9g
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270126T030000Z
+DTEND:20270126T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed37b23e1bba35879dae53@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-brr
+ fx
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-br
+ rfx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Moore and Cannon Quintet
+DTSTART:20270127T001500Z
+DTEND:20270127T023000Z
+DTSTAMP:20261223T220052Z
+UID:lilypad-s-6b2c1c49c2d8dd753d3d7de9@show-aggregator
+SEQUENCE:0
+CATEGORIES:Fusion,Jazz
+CREATED:20261223T220052Z
+DESCRIPTION:Details: https://www.lilypadinman.com/home/2027/1/26/moore-and
+ -cannon-quintet
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/26/moore-and-cannon-quintet
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270128T011500Z
+DTEND:20270128T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed37f5c2aea45435460f9a@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g-dlt6n-534h3
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270128T030000Z
+DTEND:20270128T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed37fe0bbbd04c5a0b347c@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er-8menj-dnnyb
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er-8menj-dnnyb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Barabas - Orbit | Album Launch Concert
+DTSTART:20270130T001500Z
+DTEND:20270130T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ae5f7d908649d6c56a88299@show-aggregator
+SEQUENCE:0
+CATEGORIES:Electronic,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$22 admission / 7:15 doors / 7:30 show / seated & standing / a
+ ll ages\nDetails: https://www.lilypadinman.com/home/2027/1/29/barabas-orbi
+ t-album-launch-concert
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/29/barabas-orbit-album-launch
+ -concert
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jared Sims - Full Circle Album Release
+DTSTART:20270131T010000Z
+DTEND:20270131T023000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2436d97a53c4313c3a84c3@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$20 admission / 7:45 doors / 8pm show / seated & standing / al
+ l ages\nDetails: https://www.lilypadinman.com/home/2027/1/30/jared-sims-fu
+ ll-circle-album-release
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/1/30/jared-sims-full-circle-alb
+ um-release
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270202T000000Z
+DTEND:20270202T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed394c86145f50a985ddba@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270202T013000Z
+DTEND:20270202T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed393d848b363f560856bc@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-
+ pe3kj-gz6js
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-gz
+ 6js
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270202T030000Z
+DTEND:20270202T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3929f5b76f598e270d45@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-srd
+ zt
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-sr
+ dzt
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nathaniel Plocinski Quartet
+DTSTART:20270203T030000Z
+DTEND:20270203T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aff267d3fec30429f790b54@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 advance / $15 at the door / 10pm doors / 10:30 start / jam
+  @ 12am\nDetails: https://www.lilypadinman.com/home/2027/2/2/nathaniel-plo
+ cinski-quartet
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bert Seager's Heart of Hearing
+DTSTART:20270203T233000Z
+DTEND:20270204T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243b3c4e559c37d782e283@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:6:30pm start / $15 suggested donation / $5 students\nDetails: 
+ https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270204T011500Z
+DTEND:20270204T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed38538290082cdbbb55c0@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270204T030000Z
+DTEND:20270204T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed385cd333cf7f4f46c32b@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er-8menj-dnnyb-a2fmb
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er-8menj-dnnyb-a2fmb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Cry Birds
+DTSTART:20270205T003000Z
+DTEND:20270205T023000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2beeb66610020f2645f20b@show-aggregator
+SEQUENCE:0
+CATEGORIES:Folk,Modern
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 7:30 doors / 8pm show / seated & standing\nDet
+ ails: https://www.lilypadinman.com/home/2027/2/4/the-cry-birds
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/4/the-cry-birds
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VIRGINIA PIANO STUDENT RECITAL
+DTSTART:20270207T180000Z
+DTEND:20270207T200000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b008df67afbbf4351b70de2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:free admission / 1pm doors open / seated & standing / all ages
+ \nDetails: https://www.lilypadinman.com/home/2027/2/7/virginia-piano-stude
+ nt-recital
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/7/virginia-piano-student-reci
+ tal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Melissa Kassel & Tom Zicarelli Group
+DTSTART:20270207T233000Z
+DTEND:20270208T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243e744dfdea7b5d771e71@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 admission / 6:15 doors / 6:30 start / seated / all ages\nD
+ etails: https://www.lilypadinman.com/home/2027/2/7/melissa-kassel-tom-zica
+ relli-group
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/7/melissa-kassel-tom-zicarell
+ i-group
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270209T000000Z
+DTEND:20270209T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed39570bbbd04c5a0b4d52@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/25kemlwjygsh8fz-j3d78
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270209T013000Z
+DTEND:20270209T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3962cec7b862c4ea72d0@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-
+ hdxb2-c5g2n
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5
+ g2n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270209T030000Z
+DTEND:20270209T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed396fb74ab8115b65bb96@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
+ r8-3e4pl-g62nw
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8
+ yr8-3e4pl-g62nw
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270211T011500Z
+DTEND:20270211T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed386861bb2e374fea19b8@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270211T030000Z
+DTEND:20270211T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed38738290082cdbbb56f2@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er-8menj-dnnyb-a2fmb-r399l
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er-8menj-dnnyb-a2fmb-r399l
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270216T000000Z
+DTEND:20270216T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3a47a95bff439d66b22c@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/elan-mehler-2027
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/elan-mehler-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270216T013000Z
+DTEND:20270216T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3a64c8e4503c01307e0d@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-
+ pe3kj-gz6js-xfxkn
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-gz
+ 6js-xfxkn
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270216T030000Z
+DTEND:20270216T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3a70a46dc43355b37786@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-srd
+ zt-3gdkp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-sr
+ dzt-3gdkp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270218T011500Z
+DTEND:20270218T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed389b293ccd01cda2b6cb@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa-r3swe
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa-r3swe
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270218T030000Z
+DTEND:20270218T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed38a6a95bff439d6698f6@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er-8menj-dnnyb-a2fmb-r399l-aewx9
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er-8menj-dnnyb-a2fmb-r399l-aewx9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rodeo / Hyber
+DTSTART:20270220T003000Z
+DTEND:20270220T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b24319a3de1e171994448cd@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 advance / $18 day of show / 7:30 doors / 8pm show / all ag
+ es\nDetails: https://www.lilypadinman.com/home/2027/2/19/rodeo-hyber
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/19/rodeo-hyber
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Charlie Kohlhase's Explorers Club
+DTSTART:20270221T230000Z
+DTEND:20270222T004500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243ce2a27478395b7dde17@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$20 / 6pm doors / 6:30pm start /seated\nDetails: https://www.l
+ ilypadinman.com/home/2027/charlie-kohlhases-explorers-club
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/charlie-kohlhases-explorers-clu
+ b
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joe Hunt Group
+DTSTART:20270222T010000Z
+DTEND:20270222T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aa9c5e28f30897a9bd4e71d@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 Cover @ the Door / Start 8:30pm / Doors 8pm / Seated Show
+ \nDetails: https://www.lilypadinman.com/home/2027-joe-hunt-xw3dr
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027-joe-hunt-xw3dr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270223T000000Z
+DTEND:20270223T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3aabe779522b33dfa737@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270223T013000Z
+DTEND:20270223T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3ab50ae49d7e18195479@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-
+ hdxb2-c5g2n-2ny2z
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5
+ g2n-2ny2z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270223T030000Z
+DTEND:20270223T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed3ac2cec7b862c4ea8578@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-isdj
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270225T011500Z
+DTEND:20270225T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed38b2d958085134aadb2f@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated\nDetails: https://www.li
+ lypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxn
+ m-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa-r3swe-72fmf
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr
+ 7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa-r3swe-72fmf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270225T030000Z
+DTEND:20270225T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6aed38bcd958085134aadbc0@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zadyw-mjje6-j9p
+ bl-9bna6-643er-8menj-dnnyb-a2fmb-r399l-aewx9-t89tm
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-c65f9-e22kp-zad
+ yw-mjje6-j9pbl-9bna6-643er-8menj-dnnyb-a2fmb-r399l-aewx9-t89tm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duncan Van Norden / Alex Sanders / Palermo
+DTSTART:20270227T030000Z
+DTEND:20270227T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bec35d054c45d7d8b7c4c@show-aggregator
+SEQUENCE:0
+CATEGORIES:Alternative,Indie,Rock
+CREATED:20261223T180927Z
+DESCRIPTION:$10 advance / $13 day of show / 10pm doors / 10:30 start\nDeta
+ ils: https://www.lilypadinman.com/home/2027/2/26/duncan-van-norden-alex-sa
+ nders-palermo
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/26/duncan-van-norden-alex-san
+ ders-palermo
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Indie Sleaze Night
+DTSTART:20270228T031500Z
+DTEND:20270228T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b16e3f721c3092a4ab2d5a3@show-aggregator
+SEQUENCE:0
+CATEGORIES:Alternative,Indie,Punk,Rock
+CREATED:20261223T180927Z
+DESCRIPTION:$10 advance / $15 at the door / 10:15 doors / 10:30 show / sta
+ nding / all ages\nDetails: https://www.lilypadinman.com/home/2027/2/27/ind
+ ie-sleaze-night
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/2/27/indie-sleaze-night
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270302T000000Z
+DTEND:20270302T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243bc3f499f456989afaba@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pw
+ yh7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270302T013000Z
+DTEND:20270302T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243bce07b02259c55730b2@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2027
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270302T030000Z
+DTEND:20270302T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c034a480530d3d04b95@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bert Seager's Heart of Hearing
+DTSTART:20270303T233000Z
+DTEND:20270304T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243b6be525a410dbec0f89@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:6:30pm start / $15 suggested donation / $5 students\nDetails: 
+ https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3
+ p5jh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270304T011500Z
+DTEND:20270304T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0157c8da9640b0b83983@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270304T030000Z
+DTEND:20270304T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bfd497abb5d07e138cbae@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kate Yeager
+DTSTART:20270307T003000Z
+DTEND:20270307T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ae5fba5d74024289a565884@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$18 admission / $15 advance / 7:30 doors / all ages\nDetails: 
+ https://www.lilypadinman.com/home/2027/3/6/kate-yeager
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/3/6/kate-yeager
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270309T000000Z
+DTEND:20270309T010000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c3489af2d1f1bb60bfc@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270309T013000Z
+DTEND:20270309T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c3f3087875cd8ed2efb@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz
+ 8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyx
+ m-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-
+ hdxb2-c5g2n-2ny2z-hyx4s
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taah
+ h-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-
+ g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5
+ g2n-2ny2z-hyx4s
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270309T030000Z
+DTEND:20270309T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c4ae525a410dbec2d37@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270311T011500Z
+DTEND:20270311T030000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0198b815e535b311f369@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270311T030000Z
+DTEND:20270311T045900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c00e6c98ab75bfe6d90ce@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Knats
+DTSTART:20270312T003000Z
+DTEND:20270312T024500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6ae9f5688fef9951e1f3d70f@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$25 at the door / $20 advance / 7:30 doors / 8pm show / seated
+  & standing\nDetails: https://www.lilypadinman.com/home/2027/3/11/knats
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/3/11/knats
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270315T230000Z
+DTEND:20270316T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c5b8d357a4985b27c3a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pw
+ yh7-9ja63
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270316T003000Z
+DTEND:20270316T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c640b6df14ff451f077@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270316T020000Z
+DTEND:20270316T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c6d5ef4c656c57ff01c@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-cd94m
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270318T001500Z
+DTEND:20270318T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c01a3577fec6200156354@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270318T020000Z
+DTEND:20270318T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c00f2577fec62001540f1@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x-ke4cd
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx-ke4cd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270322T230000Z
+DTEND:20270323T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c778ee5ab410ee06076@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh
+ 8lg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270323T003000Z
+DTEND:20270323T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c806423e75bfcc9c0af@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/wn7atedz7ex349t
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270323T020000Z
+DTEND:20270323T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243c8c4a480530d3d061c2@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RYLEY WALKER
+DTSTART:20270323T230000Z
+DTEND:20270324T014500Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b16da9901ec8111d9cec913@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:$20 advance / $25 day of show / 7pm doors / standing / all age
+ s\nDetails: https://www.lilypadinman.com/home/2027/ryley-walker
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/ryley-walker
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270325T001500Z
+DTEND:20270325T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c01b496833722720c5609@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr
+ 7bk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270325T020000Z
+DTEND:20270325T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c00ff791af46e1312eb94@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x-ke4cd-ltxbg
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx-ke4cd-ltxbg
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270329T230000Z
+DTEND:20270330T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bfcff6f0fc84335f959a3@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pw
+ yh7-9ja63-wk8sh
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270330T003000Z
+DTEND:20270330T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bfd12c98ab75bfe6cf3bc@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wk
+ nmk
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270330T020000Z
+DTEND:20270330T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2bfd22791af46e13124a7d@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270401T001500Z
+DTEND:20270401T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c01d194ef5c1201af4a62@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8
+ wx
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr
+ 7bk-mx8wx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270401T020000Z
+DTEND:20270401T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0111884e1461afec448f@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x-ke4cd-ltxbg-hzgww
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx-ke4cd-ltxbg-hzgww
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270405T230000Z
+DTEND:20270406T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c03fd10b2725f4287c3e5@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated / all ages\nDetails: https:/
+ /www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh
+ 8lg-teb8d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270406T003000Z
+DTEND:20270406T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0429c529f035105ee8ab@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270406T020000Z
+DTEND:20270406T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c04351060a14fa26255ce@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bert Seager's Heart of Hearing
+DTSTART:20270407T223000Z
+DTEND:20270408T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b243b7f3087875cd8ed028d@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:6:30pm start / $15 suggested donation / $5 students\nDetails: 
+ https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh
+ -gyl4t
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3
+ p5jh-gyl4t
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270408T001500Z
+DTEND:20270408T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c01dd10b2725f428773d0@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8
+ wx-wzn7j
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr
+ 7bk-mx8wx-wzn7j
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270408T020000Z
+DTEND:20270408T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0121c12b785b9fe8ac8a@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x-ke4cd-ltxbg-hzgww-m24y6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx-ke4cd-ltxbg-hzgww-m24y6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270412T230000Z
+DTEND:20270413T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0444c529f035105eeb01@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated\nDetails: https://www.lilypa
+ dinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-2e2pt
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pw
+ yh7-9ja63-wk8sh-2e2pt
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270413T003000Z
+DTEND:20270413T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0457f1fd6e76d14ea118@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wk
+ nmk-2saaa
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saa
+ a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270413T020000Z
+DTEND:20270413T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0467893520639bdc83fb@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270415T001500Z
+DTEND:20270415T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c01eac24ff13f391955e1@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8
+ wx-wzn7j-9rfc8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr
+ 7bk-mx8wx-wzn7j-9rfc8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270415T020000Z
+DTEND:20270415T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c012c12b9ed6e55996db0@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x-ke4cd-ltxbg-hzgww-m24y6-3dzdd
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx-ke4cd-ltxbg-hzgww-m24y6-3dzdd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elan Mehler Trio
+DTSTART:20270419T230000Z
+DTEND:20270420T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c049205ca2e192e206b63@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 students / 7pm / seated / all ages\nDetails: https:/
+ /www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d-l
+ n6bw
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh
+ 8lg-teb8d-ln6bw
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jerry Bergonzi Quartet
+DTSTART:20270420T003000Z
+DTEND:20270420T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c04b2cc8c2b7beb9e52f5@show-aggregator
+SEQUENCE:0
+CATEGORIES:Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 @ the door / $10 students / 8:30 start / 8pm doors / seate
+ d\nDetails: https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fringe
+DTSTART:20270420T020000Z
+DTEND:20270420T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c04bdc835f56f24b59788@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$15 / $10 Students / 10:30 start / 10pm doors / seated\nDetail
+ s: https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x5
+ 8m9
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x
+ 58m9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Benno Marmur Quartet – Cellar Live Album Release Concert
+DTSTART:20270421T220000Z
+DTEND:20270422T000000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2438bd0b6df14ff4516ce8@show-aggregator
+SEQUENCE:0
+CATEGORIES:Hard Bop,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$30 admission / 6pm doors / 6:30 start / seated & standing / a
+ ll ages\nDetails: https://www.lilypadinman.com/home/2027/4/21/benno-marmur
+ -quartet-cellar-live-album-release-concert
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/2027/4/21/benno-marmur-quartet-cella
+ r-live-album-release-concert
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gill Aharon Trio
+DTSTART:20270422T001500Z
+DTEND:20270422T020000Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c01f5963ef36f63db1b29@show-aggregator
+SEQUENCE:0
+CATEGORIES:Avant-garde,Jazz
+CREATED:20261223T180927Z
+DESCRIPTION:$10 / 8:15 start / 8pm doors / seated / all ages\nDetails: htt
+ ps://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8
+ wx-wzn7j-9rfc8-njlke
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr
+ 7bk-mx8wx-wzn7j-9rfc8-njlke
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lilypad Variety Show
+DTSTART:20270422T020000Z
+DTEND:20270422T035900Z
+DTSTAMP:20261223T180927Z
+UID:lilypad-s-6b2c0136f1fd6e76d14e0efa@show-aggregator
+SEQUENCE:0
+CATEGORIES:Open Mic
+CREATED:20261223T180927Z
+DESCRIPTION:$5 admission / Every Wednesday / 10pm - 1am\nDetails: https://
+ www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89tm-6hwbf-wpps
+ x-ke4cd-ltxbg-hzgww-m24y6-3dzdd-52tth
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Lilypad\, 1353 Cambridge St\, Cambridge\, MA 02139
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
+ m-6hwbf-wppsx-ke4cd-ltxbg-hzgww-m24y6-3dzdd-52tth
+END:VEVENT
+END:VCALENDAR

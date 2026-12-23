@@ -1,0 +1,378 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Sinclair, 52 Church St, Cambridge, MA 0
+ 2138.
+NAME:The Sinclair
+X-WR-CALNAME:The Sinclair
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/sinclair.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:The Glitter Boys NYE
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-8b0479433735b7db@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nWith LAZARUS.\nTickets: https://www.axs.com/e
+ vents/1696411/the-glitter-boys-nye-tickets?skin=sinclair\nDetails: https:/
+ /www.sinclaircambridge.com/events/detail/1696411
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1696411
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:fruitstand presents: 2027 minutes in heaven
+DTSTART:20270101T023000Z
+DTEND:20270101T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-29d3a32d3aa150a1@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nTickets: https://www.axs.com/events/1704236/f
+ ruitstand-presents-2027-minutes-in-heaven-tickets\nDetails: https://www.si
+ nclaircambridge.com/events/detail/1704236
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1704236
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jill McCracken Album Release Show
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-bb52a8c995c984d8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Zola Simone\, Ashy Finn. Part of The "Big
+  Dog" Tour.\nTickets: https://www.axs.com/events/1542177/jill-mccracken-al
+ bum-release-show-tickets?skin=sinclair\nDetails: https://www.sinclaircambr
+ idge.com/events/detail/1542177
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1542177
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Glitter Boys
+DTSTART:20270109T023000Z
+DTEND:20270109T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-fedb6b3ce1f3472b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nRoom: 52 Church\nTickets: https://www.axs.com
+ /events/1752653/the-glitter-boys-tickets\nDetails: https://www.sinclaircam
+ bridge.com/events/detail/1752653
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1752653
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:There\, There (A Tribute to Radiohead)
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-5592f490f76097d0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Doc Emmett.\nTickets: https://www.axs.com
+ /events/1659839/there-there-a-tribute-to-radiohead-tickets?skin=sinclair\n
+ Details: https://www.sinclaircambridge.com/events/detail/1659839
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1659839
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jess Williamson
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-4acf380d56364de0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Riley Downing.\nTickets: https://www.axs.
+ com/events/1639057/jess-williamson-tickets?skin=sinclair\nDetails: https:/
+ /www.sinclaircambridge.com/events/detail/1639057
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1639057
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Glitter Boys
+DTSTART:20270116T023000Z
+DTEND:20270116T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-4d3607dee2f684c4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nRoom: 52 Church\nTickets: https://www.axs.com
+ /events/1752654/the-glitter-boys-tickets\nDetails: https://www.sinclaircam
+ bridge.com/events/detail/1752654
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1752654
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CANCELLED: Neighbor
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-c10d726a46bdf33d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:The venue lists this show as cancelled.\nAges: All Ages\nTicke
+ ts: https://www.axs.com/events/1669136/neighbor-tickets?skin=sinclair\nDet
+ ails: https://www.sinclaircambridge.com/events/detail/1669136
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1669136
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Uplifting Tinashe Vol. 2\, a tribute party
+DTSTART:20270117T023000Z
+DTEND:20270117T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-2eda88720ecc71a6@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nRoom: 52 Church\nTickets: https://www.axs.com
+ /events/1746956/uplifting-tinashe-vol-2-a-tribute-party-tickets\nDetails: 
+ https://www.sinclaircambridge.com/events/detail/1746956
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1746956
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Jack Wharff Band
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-4d970b9250e87790@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Ian Harrison. Part of The Coming Home Wor
+ ld Tour 2027.\nTickets: https://www.axs.com/events/1705114/the-jack-wharff
+ -band-tickets?skin=sinclair\nDetails: https://www.sinclaircambridge.com/ev
+ ents/detail/1705114
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1705114
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Earlybirds Club
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-817b726f770bb002@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nTickets: https://www.axs.com/events/1700582/e
+ arlybirds-club-tickets?skin=sinclair\nDetails: https://www.sinclaircambrid
+ ge.com/events/detail/1700582
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1700582
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Glitter Boys
+DTSTART:20270123T023000Z
+DTEND:20270123T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-496c90286a1c45ae@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nRoom: 52 Church\nTickets: https://www.axs.com
+ /events/1752656/the-glitter-boys-tickets\nDetails: https://www.sinclaircam
+ bridge.com/events/detail/1752656
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1752656
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jake Minch
+DTSTART:20270126T000000Z
+DTEND:20270126T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-077b9e71a303456a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Alix Page. Part of the Getting Big Tour.
+ \nTickets: https://www.axs.com/events/1687078/jake-minch-tickets?skin=sinc
+ lair\nDetails: https://www.sinclaircambridge.com/events/detail/1687078
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1687078
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rayland Baxter
+DTSTART:20270127T000000Z
+DTEND:20270127T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-cf2eee93b65883af@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Dylan LeBlanc. Part of The True Violet To
+ ur.\nTickets: https://www.axs.com/events/1611235/rayland-baxter-tickets?sk
+ in=sinclair\nDetails: https://www.sinclaircambridge.com/events/detail/1611
+ 235
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1611235
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bruce in the USA
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-fe808ae8b6c0d3ac@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 18 & Over\nTickets: https://www.axs.com/events/1716603/b
+ ruce-in-the-usa-tickets?skin=sinclair\nDetails: https://www.sinclaircambri
+ dge.com/events/detail/1716603
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1716603
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Glitter Boys
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-00f118906b475a52@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nRoom: 52 Church\nTickets: https://www.axs.com
+ /events/1752657/the-glitter-boys-tickets\nDetails: https://www.sinclaircam
+ bridge.com/events/detail/1752657
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1752657
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ciarán
+DTSTART:20270204T003000Z
+DTEND:20270204T023000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-1a1bb21e5cca5f01@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nTickets: https://www.axs.com/events/1692571/ci
+ aran-tickets?skin=sinclair\nDetails: https://www.sinclaircambridge.com/eve
+ nts/detail/1692571
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1692571
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SOMETHING IN THE WAY Pre Party w/ Bren Lukens
+DTSTART:20270204T233000Z
+DTEND:20270205T013000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-f75ffa79563301fd@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith WICCA PHASE SPRINGS ETERNAL\, Georgia Maq
+ \, Dogwood Tales.\nTickets: https://www.axs.com/events/1613667/something-i
+ n-the-way-pre-party-w-bren-lukens-tickets?skin=sinclair\nDetails: https://
+ www.sinclaircambridge.com/events/detail/1613667
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1613667
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SOMETHING IN THE WAY Late Show w/ Saetia
+DTSTART:20270206T023000Z
+DTEND:20270206T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-1f3cc8e63c34a3e7@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nWith Portrayal of Guilt\, Knumears.\nTickets: 
+ https://www.axs.com/events/1726513/something-in-the-way-late-show-w-saetia
+ -tickets?skin=sinclair\nDetails: https://www.sinclaircambridge.com/events/
+ detail/1726513
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1726513
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Glitter Boys
+DTSTART:20270206T023000Z
+DTEND:20270206T043000Z
+DTSTAMP:20261223T180927Z
+UID:sinclair-h-fdbde17e99e2702e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 & Over\nRoom: 52 Church\nTickets: https://www.axs.com
+ /events/1752658/the-glitter-boys-tickets\nDetails: https://www.sinclaircam
+ bridge.com/events/detail/1752658
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Sinclair\, 52 Church St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.sinclaircambridge.com/events/detail/1752658
+END:VEVENT
+END:VCALENDAR

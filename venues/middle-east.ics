@@ -1,0 +1,2269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Middle East, 472-480 Massachusetts Ave,
+  Cambridge, MA 02139.
+NAME:The Middle East
+X-WR-CALNAME:The Middle East
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/middle-east.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Tripper Gore\, WITCHSPIRE\, 3-Phase
+DTSTART:20261224T000000Z
+DTEND:20261224T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-5bc4f6a4dc7c43e8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25.73\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/tripper-gore-witchspire-3-phase-middle-east-upst
+ airs-tickets/15117503?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/tripper-gore-witchspire-3-phase-middle
+ -east-upstairs-tickets/15117503?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wobbly Fam Presents: A Wobbly Christmas
+DTSTART:20261224T020000Z
+DTEND:20261224T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-4566a9129f94bdc4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/wobbly-fam-presents-a-wobb
+ ly-middle-east-zuzu-tickets/14725623?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/wobbly-fam-presents-a-wobbly-middle-ea
+ st-zuzu-tickets/14725623?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston to Ibiza w/ Matt Tav
+DTSTART:20261224T020000Z
+DTEND:20261224T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-b42d29f49c76059c@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/boston-to-ibiza-w-matt-middle-east-cornerbakery-tickets/1
+ 5139033?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/boston-to-ibiza-w-matt-middle-east-cor
+ nerbakery-tickets/15139033?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Three Dollar Mix
+DTSTART:20261224T220000Z
+DTEND:20261225T000000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-978cdbdf0ff5c7d8@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Corner/Bakery\nDetails: https://www.tick
+ etweb.com/event/three-dollar-mix-middle-east-cornerbakery-tickets/14280614
+ ?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/three-dollar-mix-middle-east-cornerbak
+ ery-tickets/14280614?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Cultural Collective presents: Black & White And Party w/
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-71d111e8ddecde99@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/the-cultural-collective-presents-black-middle-e
+ ast-upstairs-tickets/14308714?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-cultural-collective-presents-black
+ -middle-east-upstairs-tickets/14308714?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gino Gallo\, Zucchii
+DTSTART:20261227T023000Z
+DTEND:20261227T043000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-ea873b61ca980506@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/gino-gallo-zucchii-middle-east-cornerbakery-tickets/15103
+ 603?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/gino-gallo-zucchii-middle-east-cornerb
+ akery-tickets/15103603?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Vibe Syndicate Presents: Select w/ Dabu\, Mr. EyesLee\, Craig 
+ Rumble
+DTSTART:20261227T030000Z
+DTEND:20261227T050000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-ecfbfd32ef97e74d@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
+ m/event/the-vibe-syndicate-presents-select-middle-east-zuzu-tickets/151288
+ 53?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-vibe-syndicate-presents-select-mid
+ dle-east-zuzu-tickets/15128853?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ollie Gullick
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c0408710bb142e9c@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Corner/Bakery\nDetails: https://www.tick
+ etweb.com/event/-ollie-gullick-middle-east-cornerbakery-tickets/14323324?p
+ l=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/-ollie-gullick-middle-east-cornerbaker
+ y-tickets/14323324?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eamon Greene\, Wendy Lucas\, Kate Loraine
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-99154acca41c7bae@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/eamon-greene-wendy-lucas-middle-east-upstairs-t
+ ickets/15065103?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/eamon-greene-wendy-lucas-middle-east-u
+ pstairs-tickets/15065103?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Freestyle Clinic w/ Seti Tzu
+DTSTART:20261228T010000Z
+DTEND:20261228T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-6f3d6a32ac9f1425@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/the-freestyle-clinic-w-seti-middle-east-cornerbakery-tick
+ ets/14118994?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-freestyle-clinic-w-seti-middle-eas
+ t-cornerbakery-tickets/14118994?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metafaction Productions Presents: A Stoner Christmas Spectacular f
+ t. Girthworm\, Sons of Greenwich\, Witches Tears
+DTSTART:20261228T020000Z
+DTEND:20261228T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-2544c6939491661c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
+ m/event/metafaction-productions-presents-a-stoner-middle-east-zuzu-tickets
+ /14089504?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/metafaction-productions-presents-a-sto
+ ner-middle-east-zuzu-tickets/14089504?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Juhraj\, Grizzlies
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-017b79a82bfef4d0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 18 and up\nRoom: Upstairs\nPre-sales for this event have
+  ended.\nDetails: https://www.ticketweb.com/event/juhraj-grizzlies-middle-
+ east-upstairs-tickets/14429644?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/juhraj-grizzlies-middle-east-upstairs-
+ tickets/14429644?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mood
+DTSTART:20261230T023000Z
+DTEND:20261230T043000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-a8c0dcf1f57e4ba7@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/mood-middle-east-cornerbakery-tickets/14031574?pl=mideast
+ club&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/
+ 14031574?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ritual Grief\, The Spiral Continuum\, Screams of Hockomock\, Grave
+ wraith
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-6a8487243a415e86@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-middle-east-u
+ pstairs-tickets/14400844?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-midd
+ le-east-upstairs-tickets/14400844?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SPLINTERED NYE with SYR\, Xen Chron\, Midnight Climax\, DJ Steelto
+ e
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-5f96bc93ad9259e3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/splintered-nye-with-syr-xen-middle-east-upstairs
+ -tickets/14441714?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/splintered-nye-with-syr-xen-middle-eas
+ t-upstairs-tickets/14441714?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diode
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-eba6bcd174d7d21a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79 - $33.44\nAges: 21 and up\nRoom: Sonia\nDetails:
+  https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideastcl
+ ub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideas
+ tclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mourning Night NYE – Y2K27
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-a55393225cce118f@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Downstairs\nDetails: htt
+ ps://www.ticketweb.com/event/mourning-night-nye-middle-east-downstairs-tic
+ kets/14447554?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/mourning-night-nye-middle-east-downsta
+ irs-tickets/14447554?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Livecode Boston Presents: BASS64 w/ Boba Lee\, DJ Yunomi\, Finnyma
+ x\, MOD.OP\, Glyph Maude\, Bunny_Kick\, DM.Radio\, Franny
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-bac2ca0e9099cb86@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
+ m/event/livecode-boston-presents-bass64-w-middle-east-zuzu-tickets/1511084
+ 3?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/livecode-boston-presents-bass64-w-midd
+ le-east-zuzu-tickets/15110843?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Taha Gazipour
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-45d5e44a2262de68@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Corner/Bakery\nDetails: https://www.tick
+ etweb.com/event/taha-gazipour-middle-east-cornerbakery-tickets/14323614?pl
+ =mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/taha-gazipour-middle-east-cornerbakery
+ -tickets/14323614?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Black Helicopter
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-63d2820804879fbf@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-tickets/1
+ 5071213?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-
+ tickets/15071213?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Global Entry
+DTSTART:20270103T020000Z
+DTEND:20270103T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-ac54cbf45c53ee95@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/global-entry-middle-east-cornerbakery-tickets/15052073?pl
+ =mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/global-entry-middle-east-cornerbakery-
+ tickets/15052073?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Disco Fatale
+DTSTART:20270103T030000Z
+DTEND:20270103T050000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-303514b832b347b3@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East & Zu
+ Zu.\nDetails: https://www.ticketweb.com/event/disco-fatale-middle-east-zuz
+ u-tickets/15138483?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/disco-fatale-middle-east-zuzu-tickets/
+ 15138483?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mood
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-4f6b5a8cef233f0f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/mood-middle-east-cornerbakery-tickets/15052223?pl=mideast
+ club&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/
+ 15052223?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mike Messina Presents: PUNK-A-CANA
+DTSTART:20270106T023000Z
+DTEND:20270106T043000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-668f80ab248e8606@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nFeaturing Weigh Boat\, The Gromme
+ ts\, Zach Hunhoff and Shank Painters.\nDetails: https://www.ticketweb.com/
+ event/mike-messina-presents-punk-a-middle-east-zuzu-tickets/14353914?pl=mi
+ deastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/mike-messina-presents-punk-a-middle-ea
+ st-zuzu-tickets/14353914?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Otay:oni\, HIRRS\, Fed Ash
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-7de323605cf2db1f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/otayoni-hirrs-fed-ash-middle-east-upstairs-ticke
+ ts/15070793?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/otayoni-hirrs-fed-ash-middle-east-upst
+ airs-tickets/15070793?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Patchwork
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-1a1b72db9a4cf3e0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East & Zu
+ Zu.\nDetails: https://www.ticketweb.com/event/patchwork-middle-east-zuzu-t
+ ickets/14403284?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/patchwork-middle-east-zuzu-tickets/144
+ 03284?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DUUNES\, The Broken View\, Jessica Woodlee
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-7a0d3544618dc0a9@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/duunes-the-broken-view-jessica-middle-east-upst
+ airs-tickets/14408504?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/duunes-the-broken-view-jessica-middle-
+ east-upstairs-tickets/14408504?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Scattered Remnants\, Anthropophagous\, Worm Altar\, Morgue
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-01f05e0b4cf40b25@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/scattered-remnants-anthropophagous-worm-altar-mi
+ ddle-east-upstairs-tickets/14447804?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/scattered-remnants-anthropophagous-wor
+ m-altar-middle-east-upstairs-tickets/14447804?pl=mideastclub&REFID=clients
+ itewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Housewerk
+DTSTART:20270111T020000Z
+DTEND:20270111T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-d7bd088482bd6eec@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East & Zu
+ Zu.\nDetails: https://www.ticketweb.com/event/housewerk-middle-east-zuzu-t
+ ickets/14407244?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/housewerk-middle-east-zuzu-tickets/144
+ 07244?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Keenan TreVon — Flowers After Dark Tour
+DTSTART:20270113T000000Z
+DTEND:20270113T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-882be6a3defa165f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/keenan-trevon-middle-east-upstairs-tickets/1431
+ 6594?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/keenan-trevon-middle-east-upstairs-tic
+ kets/14316594?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mood
+DTSTART:20270113T020000Z
+DTEND:20270113T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-7623853b0b577d2e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/mood-middle-east-cornerbakery-tickets/15052233?pl=mideast
+ club&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/
+ 15052233?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slamwich\, Iron Gate\, Martial Law\, Altar
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-a52254e4c21e725f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nPresented by Ho
+ stile Media Co.\nDetails: https://www.ticketweb.com/event/slamwich-iron-ga
+ te-martial-law-middle-east-upstairs-tickets/15061893?pl=mideastclub&REFID=
+ clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/slamwich-iron-gate-martial-law-middle-
+ east-upstairs-tickets/15061893?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:House of Heavy
+DTSTART:20270116T013000Z
+DTEND:20270116T033000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-76be103c884d155c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 21 and up\nRoom: Downstairs\nDetails: htt
+ ps://www.ticketweb.com/event/house-of-heavy-middle-east-downstairs-tickets
+ /15083763?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/house-of-heavy-middle-east-downstairs-
+ tickets/15083763?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Efemmeral Sounds
+DTSTART:20270116T023000Z
+DTEND:20270116T043000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-884bcd6fae69fa4e@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $1.30\nAges: 21 and up\nRoom: Corner/Bakery\nPresented 
+ by The Middle East & ZuZu.\nDetails: https://www.ticketweb.com/event/efemm
+ eral-sounds-middle-east-cornerbakery-tickets/14413884?pl=mideastclub&REFID
+ =clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/efemmeral-sounds-middle-east-cornerbak
+ ery-tickets/14413884?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Luke Barrozo
+DTSTART:20270116T220000Z
+DTEND:20270117T000000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-ce4ddacbbfa38a94@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $1.30\nAges: All Ages\nRoom: Corner/Bakery\nDetails: ht
+ tps://www.ticketweb.com/event/luke-barrozo-middle-east-cornerbakery-ticket
+ s/14360164?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/luke-barrozo-middle-east-cornerbakery-
+ tickets/14360164?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wikka\, Turbo Goth\, Morgan Cole Brown
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-9673862c39fe06cf@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25.73\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-east-upstai
+ rs-tickets/14317864?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-ea
+ st-upstairs-tickets/14317864?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Drown\, King Jeremy\, Stone Temple Posers
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-d45dc20fd938909e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nDetails: http
+ s://www.ticketweb.com/event/drown-king-jeremy-stone-temple-middle-east-dow
+ nstairs-tickets/15100243?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/drown-king-jeremy-stone-temple-middle-
+ east-downstairs-tickets/15100243?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nightshift: Dungeon Sessions ft. Rhythmatic\, Symbiosa\, Rvnskvll
+ \, Source
+DTSTART:20270117T021500Z
+DTEND:20270117T041500Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-56a50cc7404baa49@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nPresented by The Middle 
+ East with Rhythmatic\, Symbiosa\, Rvnskvll and Source.\nDetails: https://w
+ ww.ticketweb.com/event/nightshift-dungeon-sessions-ft-rhythmatic-middle-ea
+ st-cornerbakery-tickets/15083583?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/nightshift-dungeon-sessions-ft-rhythma
+ tic-middle-east-cornerbakery-tickets/15083583?pl=mideastclub&REFID=clients
+ itewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sin Against Sin
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-1113566ef80e39c0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Upstairs\nWith Outta Pock
+ et\, Special Move\, Back of Tha Neck and Quick to Judge.\nDetails: https:/
+ /www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-east-upstairs
+ -tickets/14453704?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-ea
+ st-upstairs-tickets/14453704?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Killing It Entertainment Presents: Sevalynn
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-e713de7fc10bed00@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nWith The Greyin
+ g\, KNIVES\, Neverless.am and Last Sight.\nDetails: https://www.ticketweb.
+ com/event/killing-it-entertainment-presents-sevalynn-middle-east-upstairs-
+ tickets/15056703?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/killing-it-entertainment-presents-seva
+ lynn-middle-east-upstairs-tickets/15056703?pl=mideastclub&REFID=clientsite
+ wp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mood
+DTSTART:20270120T020000Z
+DTEND:20270120T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-4160e83d453d2a07@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/mood-middle-east-cornerbakery-tickets/15052243?pl=mideast
+ club&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/
+ 15052243?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Moosi
+DTSTART:20270121T000000Z
+DTEND:20270121T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c6ac528c498cdb4c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20.86\nAges: 18 and up\nRoom: Upstairs\nWith Couvo\, W
+ isterio and Human Mascot.\nDetails: https://www.ticketweb.com/event/moosi-
+ couvo-wisterio-human-mascot-middle-east-upstairs-tickets/15131953?pl=midea
+ stclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/moosi-couvo-wisterio-human-mascot-midd
+ le-east-upstairs-tickets/15131953?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Battlemode Presents: Chip City
+DTSTART:20270121T020000Z
+DTEND:20270121T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-afbf440c81a76066@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/battlemode-presents-chip-c
+ ity-middle-east-zuzu-tickets/14368344?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/battlemode-presents-chip-city-middle-e
+ ast-zuzu-tickets/14368344?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dead Pioneers
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-e6cb7771a39cbedb@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nWith Neighborhood 
+ Shit\, Dizeaze and Cartridge.\nDetails: https://www.ticketweb.com/event/de
+ ad-pioneers-neighborhood-shit-dizeaze-sonia-tickets/14312434?pl=mideastclu
+ b&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/dead-pioneers-neighborhood-shit-dizeaz
+ e-sonia-tickets/14312434?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CANCELLED: No Frills
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-7f2b1d8ca9d8cb33@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:The venue lists this show as cancelled.\nAges: 21 and up\nRoom
+ : Zuzu\nPresented by The Middle East and ZuZu.\nDetails: https://www.ticke
+ tweb.com/event/no-frills-middle-east-zuzu-tickets/15104313?pl=mideastclub&
+ REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/no-frills-middle-east-zuzu-tickets/151
+ 04313?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Folk Night Out : An Indie Folk DJ Night
+DTSTART:20270123T013000Z
+DTEND:20270123T033000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-2459d15a51511a6f@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Downstairs\nAn indie fol
+ k DJ night.\nDetails: https://www.ticketweb.com/event/folk-night-out-an-mi
+ ddle-east-downstairs-tickets/14451194?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/folk-night-out-an-middle-east-downstai
+ rs-tickets/14451194?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toonz From the Crypt III Album Release Party
+DTSTART:20270123T020000Z
+DTEND:20270123T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-5fc4b29a093b88f3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $19.83\nAges: 18 and up\nRoom: Sonia\nAlbum release par
+ ty.\nDetails: https://www.ticketweb.com/event/toonz-from-the-crypt-iii-son
+ ia-tickets/15100503?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/toonz-from-the-crypt-iii-sonia-tickets
+ /15100503?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Never Easy
+DTSTART:20270126T233000Z
+DTEND:20270127T013000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c83e8fc8b2f82591@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nWith Wayside an
+ d Postdrome.\nDetails: https://www.ticketweb.com/event/never-easy-wayside-
+ postdrome-middle-east-upstairs-tickets/14321704?pl=mideastclub&REFID=clien
+ tsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/never-easy-wayside-postdrome-middle-ea
+ st-upstairs-tickets/14321704?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Jet Black Band
+DTSTART:20270128T000000Z
+DTEND:20270128T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-13d51dabe95be855@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20.86\nAges: All Ages\nRoom: Upstairs\nWith Laslau and
+  Jasper Derrick.\nDetails: https://www.ticketweb.com/event/the-jet-black-b
+ and-laslau-middle-east-upstairs-tickets/15092933?pl=mideastclub&REFID=clie
+ ntsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-
+ upstairs-tickets/15092933?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boy Golden
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-ecfaeb4b8e51debc@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/boy-golden-middle-east-upstairs-tickets/1431417
+ 4?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/boy-golden-middle-east-upstairs-ticket
+ s/14314174?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blisspop Presents: Hot in Herre
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-99ff1123ce62a2ee@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25.73\nAges: 21 and up\nRoom: Downstairs\nDetails: htt
+ ps://www.ticketweb.com/event/blisspop-presents-hot-in-herre-middle-east-do
+ wnstairs-tickets/14438554?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/blisspop-presents-hot-in-herre-middle-
+ east-downstairs-tickets/14438554?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rat Rave! w/ The Rat Queen\, Itzy Bitzy\, DJ Proto\, Maddog
+DTSTART:20270131T020000Z
+DTEND:20270131T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-23d1862cccb17a8f@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nWith The Rat Q
+ ueen\, Itzy Bitzy\, DJ Proto and Maddog.\nDetails: https://www.ticketweb.c
+ om/event/rat-rave-w-the-rat-middle-east-upstairs-tickets/15083883?pl=midea
+ stclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/rat-rave-w-the-rat-middle-east-upstair
+ s-tickets/15083883?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NU-NRG Presents: Deluge ft. Single Grind\, Gavin Quinn
+DTSTART:20270131T030000Z
+DTEND:20270131T050000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-2550d21e81ed276e@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu with Single Grind and Gavin Quinn.\nDetails: https://www.ticketweb.co
+ m/event/nu-nrg-presents-deluge-ft-middle-east-zuzu-tickets/15103773?pl=mid
+ eastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/nu-nrg-presents-deluge-ft-middle-east-
+ zuzu-tickets/15103773?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hot Freaks
+DTSTART:20270203T000000Z
+DTEND:20270203T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-821d15381fedc17b@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/hot-freaks-sonia-tickets/14345664?pl=mideastclub&RE
+ FID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664?pl=m
+ ideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Proleter
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-cb428121d1ffb377@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nWith Massive N
+ ightmares and Primitive Sounds.\nDetails: https://www.ticketweb.com/event/
+ proleter-massive-nightmares-primitive-sounds-middle-east-upstairs-tickets/
+ 15050893?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/proleter-massive-nightmares-primitive-
+ sounds-middle-east-upstairs-tickets/15050893?pl=mideastclub&REFID=clientsi
+ tewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ve'ondre Mitchell
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-dd4a9379f1d03565@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nWith Benicio 
+ Bryant and Blood Sisters.\nDetails: https://www.ticketweb.com/event/veondr
+ e-mitchell-benicio-bryant-blood-middle-east-downstairs-tickets/14373124?pl
+ =mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/veondre-mitchell-benicio-bryant-blood-
+ middle-east-downstairs-tickets/14373124?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:That 1 Guy
+DTSTART:20270206T010000Z
+DTEND:20270206T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-396c74919699aae2@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/that-1-guy-middle-east-upstairs-tickets/1442644
+ 4?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/that-1-guy-middle-east-upstairs-ticket
+ s/14426444?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Joker's Republic
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-fbd6b32bc68bad4b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nWith The Pomps
+  and The New Limits.\nDetails: https://www.ticketweb.com/event/jokers-repu
+ blic-the-pomps-the-middle-east-upstairs-tickets/14349524?pl=mideastclub&RE
+ FID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/jokers-republic-the-pomps-the-middle-e
+ ast-upstairs-tickets/14349524?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Band Feel
+DTSTART:20270208T000000Z
+DTEND:20270208T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-d5deccaf073b52cc@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/the-band-feel-middle-east-upstairs-tickets/1440
+ 7674?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-band-feel-middle-east-upstairs-tic
+ kets/14407674?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Starbenders
+DTSTART:20270210T000000Z
+DTEND:20270210T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-6bcb0e00c9ee9db1@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/starbenders-middle-east-upstairs-tickets/1436850
+ 4?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/starbenders-middle-east-upstairs-ticke
+ ts/14368504?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Showly
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-12afe569376828df@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $38.59\nAges: 21 and up\nRoom: Sonia\nWith Tye Henney\,
+  4five6\, King Brickz and Exit Fame.\nDetails: https://www.ticketweb.com/e
+ vent/showly-tye-henney-4five6-king-sonia-tickets/15126713?pl=mideastclub&R
+ EFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/showly-tye-henney-4five6-king-sonia-ti
+ ckets/15126713?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Amelia Day
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f66cc685045e55ad@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nWith Sarah Gros
+ s.\nDetails: https://www.ticketweb.com/event/amelia-day-sarah-gross-middle
+ -east-upstairs-tickets/15056963?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-ups
+ tairs-tickets/15056963?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nat & Alex Wolff: The Soon Tour
+DTSTART:20270213T000000Z
+DTEND:20270213T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c9121d0abb56a398@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44 - $187.94\nAges: All Ages\nRoom: Sonia\nDetails:
+  https://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/15071373
+ ?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/15071
+ 373?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ZepAlive
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-46c5969b2a8556f9@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/zepalive-middle-east-upstairs-tickets/14394084?
+ pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/zepalive-middle-east-upstairs-tickets/
+ 14394084?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dying Fetus (sold out)
+DTSTART:20270217T230000Z
+DTEND:20270218T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-1453648d44a339f5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: All Ages\nRoom: Sonia\nGrayskull Booking pres
+ ents\, with Cryptopsy and Gorgasm.\nDetails: https://www.ticketweb.com/eve
+ nt/grayskull-booking-presents-dying-sonia-tickets/14447844?pl=mideastclub&
+ REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/grayskull-booking-presents-dying-sonia
+ -tickets/14447844?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Myles Bullen
+DTSTART:20270218T000000Z
+DTEND:20270218T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-18b5a276a0fdc866@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nWith Troll 2.
+ \nDetails: https://www.ticketweb.com/event/myles-bullen-troll-2-middle-eas
+ t-upstairs-tickets/14429524?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upsta
+ irs-tickets/14429524?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ronobir
+DTSTART:20270219T000000Z
+DTEND:20270219T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f4ff9603f83feb1e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $38.59\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14438474?p
+ l=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/1
+ 4438474?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bass Face Saturdays
+DTSTART:20270221T023000Z
+DTEND:20270221T043000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-dd88b3a3807f7b1a@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nPresented by Bass Collec
+ tive.\nDetails: https://www.ticketweb.com/event/bass-collective-presents-b
+ ass-face-middle-east-cornerbakery-tickets/14404974?pl=mideastclub&REFID=cl
+ ientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/bass-collective-presents-bass-face-mid
+ dle-east-cornerbakery-tickets/14404974?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lydia Loveless
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c762ef190fdac0f4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-tickets/150
+ 91203?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-ti
+ ckets/15091203?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:quickly\, quickly
+DTSTART:20270224T000000Z
+DTEND:20270224T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-37c6a3fcf5b4e39a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/quickly-quickly-middle-east-upstairs-tickets/15
+ 117903?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/quickly-quickly-middle-east-upstairs-t
+ ickets/15117903?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Surfer Girl
+DTSTART:20270226T000000Z
+DTEND:20270226T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-eceda41f9de766b8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nWith South Su
+ mmit and JOBY!.\nDetails: https://www.ticketweb.com/event/surfer-girl-sout
+ h-summit-joby-middle-east-downstairs-tickets/14349244?pl=mideastclub&REFID
+ =clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/surfer-girl-south-summit-joby-middle-e
+ ast-downstairs-tickets/14349244?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Luca Fogale
+DTSTART:20270226T000000Z
+DTEND:20270226T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f5f9fd83765fdc79@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/luca-fogale-middle-east-upstairs-tickets/1505414
+ 3?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/luca-fogale-middle-east-upstairs-ticke
+ ts/15054143?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins (sold out
+ )
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-bbc02bcdcc47d2e4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nDetails: https://w
+ ww.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs
+ -tickets/14431084?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-
+ east-upstairs-tickets/14431084?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Matrix Rave
+DTSTART:20270306T020000Z
+DTEND:20270306T040000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-fc591bd5e3e510a7@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 21 and up\nRoom: Downstairs\nDetails: htt
+ ps://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs-ticket
+ s/15044793?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs
+ -tickets/15044793?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins (sold out
+ )
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-0e3bfb19fb0b18af@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nDetails: https://w
+ ww.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs
+ -tickets/14431094?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-
+ east-upstairs-tickets/14431094?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Indie Movie Soundtrack Live
+DTSTART:20270307T230000Z
+DTEND:20270308T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-cc2f8069f468f5f6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $36.01\nAges: All Ages\nRoom: Downstairs\nDetails: http
+ s://www.ticketweb.com/event/indie-movie-soundtrack-live-middle-east-downst
+ airs-tickets/15060403?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/indie-movie-soundtrack-live-middle-eas
+ t-downstairs-tickets/15060403?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins (sold out
+ )
+DTSTART:20270308T010000Z
+DTEND:20270308T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-8e5916c2fde95e7a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nDetails: https://w
+ ww.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs
+ -tickets/14431104?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-
+ east-upstairs-tickets/14431104?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins (sold out
+ )
+DTSTART:20270309T010000Z
+DTEND:20270309T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-5b5d421d3cccb3d8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nDetails: https://w
+ ww.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs
+ -tickets/14431114?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-
+ east-upstairs-tickets/14431114?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins (sold out
+ )
+DTSTART:20270310T010000Z
+DTEND:20270310T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-5a278817be529160@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nDetails: https://w
+ ww.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs
+ -tickets/14431124?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-
+ east-upstairs-tickets/14431124?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tyr\, Dynazty\, Dominum\, Edge of Paradise
+DTSTART:20270310T230000Z
+DTEND:20270311T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-0f62fced9f39e861@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35.50\nAges: All Ages\nRoom: Downstairs\nPresented by 
+ Grayskull Booking.\nDetails: https://www.ticketweb.com/event/tyr-dynazty-d
+ ominum-edge-of-middle-east-downstairs-tickets/15062453?pl=mideastclub&REFI
+ D=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/tyr-dynazty-dominum-edge-of-middle-eas
+ t-downstairs-tickets/15062453?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Henry Jamison
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-b09971d74b2760eb@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/henry-jamison-middle-east-upstairs-tickets/1509
+ 3683?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/henry-jamison-middle-east-upstairs-tic
+ kets/15093683?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SunSquabi
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-19087ef385c65212@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Downstairs\nDetails: http
+ s://www.ticketweb.com/event/sunsquabi-middle-east-downstairs-tickets/15129
+ 883?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/sunsquabi-middle-east-downstairs-ticke
+ ts/15129883?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CLRS Presents: Caso
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-dbe5bec778f976e0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $19.83\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/clrs-presents-middle-east-upstairs-tickets/1441
+ 6374?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/clrs-presents-middle-east-upstairs-tic
+ kets/14416374?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SOAK\, Land of Talk
+DTSTART:20270314T223000Z
+DTEND:20270315T003000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-a85f6f42d581e105@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/soak-land-of-talk-sonia-tickets/15044163?pl=mideast
+ club&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/150441
+ 63?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anna Shoemaker
+DTSTART:20270316T230000Z
+DTEND:20270317T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-911980ce813ae4d4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25.73\nAges: All Ages\nRoom: Upstairs\nThe Back to Pen
+ nsylvania Tour.\nDetails: https://www.ticketweb.com/event/anna-shoemaker-m
+ iddle-east-upstairs-tickets/14314564?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/anna-shoemaker-middle-east-upstairs-ti
+ ckets/14314564?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jesse Beaman
+DTSTART:20270317T230000Z
+DTEND:20270318T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-35cd589becfdcb3b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/jesse-beaman-middle-east-upstairs-tickets/151387
+ 03?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/jesse-beaman-middle-east-upstairs-tick
+ ets/15138703?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Niko Rubio
+DTSTART:20270318T223000Z
+DTEND:20270319T003000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-733d61bf798be21f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/niko-rubio-sonia-tickets/15104193?pl=mideastclub&RE
+ FID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/niko-rubio-sonia-tickets/15104193?pl=m
+ ideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Primal Disco w/ Eliza J\, Michael V\, Xuxa\, Jess Here
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c0c548347c1389f8@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64 - $33.44\nAges: 18 and up\nRoom: Sonia\nDetails:
+  https://www.ticketweb.com/event/primal-disco-w-eliza-j-sonia-tickets/1513
+ 8573?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/primal-disco-w-eliza-j-sonia-tickets/1
+ 5138573?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Narrow Head\, Soul Blind\, Seko
+DTSTART:20270320T230000Z
+DTEND:20270321T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-59ab48f32b264912@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Downstairs\nDetails: http
+ s://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-east-downst
+ airs-tickets/14448724?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-eas
+ t-downstairs-tickets/14448724?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Call It Off
+DTSTART:20270323T230000Z
+DTEND:20270324T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-0354b7c66852a2ad@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/call-it-off-middle-east-upstairs-tickets/144037
+ 54?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/call-it-off-middle-east-upstairs-ticke
+ ts/14403754?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooke Alexx: Dream Girl Tour
+DTSTART:20270323T230000Z
+DTEND:20270324T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-d8aed3b85dd4f1ce@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Sonia\nDetails: https://
+ www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tickets/1428965
+ 4?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tic
+ kets/14289654?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Doom Gong
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-017baf15e2c1cede@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets/15091353
+ ?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets
+ /15091353?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SZN4
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-523342ab73d72c95@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44 - $136.44\nAges: All Ages\nRoom: Downstairs\nDet
+ ails: https://www.ticketweb.com/event/szn4-middle-east-downstairs-tickets/
+ 15071523?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/szn4-middle-east-downstairs-tickets/15
+ 071523?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martin Luke Brown
+DTSTART:20270328T230000Z
+DTEND:20270329T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f9e815d18f86fe6e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/martin-luke-brown-middle-east-upstairs-tickets/1
+ 5103753?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/martin-luke-brown-middle-east-upstairs
+ -tickets/15103753?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Couch Dog
+DTSTART:20270330T230000Z
+DTEND:20270331T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f8702b566d1ba748@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/couch-dog-middle-east-upstairs-tickets/15100203
+ ?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/couch-dog-middle-east-upstairs-tickets
+ /15100203?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Translations
+DTSTART:20270401T230000Z
+DTEND:20270402T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f0399c89c5f33e5c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Upstairs\nDetails: https://www.ticketweb
+ .com/event/new-translations-middle-east-upstairs-tickets/15089153?pl=midea
+ stclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/new-translations-middle-east-upstairs-
+ tickets/15089153?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marielle Kraft
+DTSTART:20270402T233000Z
+DTEND:20270403T013000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-af643eaa581799d6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.88 - $93.18\nAges: All Ages\nRoom: Sonia\nDetails: 
+ https://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153?pl=m
+ ideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153?
+ pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nero's Day at Disneyland
+DTSTART:20270404T230000Z
+DTEND:20270405T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-7352135ce8a5fd7f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/15089063?pl=m
+ ideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/
+ 15089063?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Heartbent
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-0fa00e2a607db427@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/heartbent-middle-east-upstairs-tickets/15075773?
+ pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/heartbent-middle-east-upstairs-tickets
+ /15075773?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Backfires
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-a9b1f1ee309734b1@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $29.85\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/the-backfires-sonia-tickets/15056843?pl=mideastclub
+ &REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843?p
+ l=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Minka & The Dream Eaters
+DTSTART:20270408T230000Z
+DTEND:20270409T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-0ac1379cbc72438b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/minka-the-dream-eaters-middle-east-upstairs-tick
+ ets/15106763?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/minka-the-dream-eaters-middle-east-ups
+ tairs-tickets/15106763?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dark Spring Boston Festival
+DTSTART:20270411T000000Z
+DTEND:20270411T020000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-0ece7de36c81a186@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nFestival lineu
+ p listed as Dark Spring Boston.\nDetails: https://www.ticketweb.com/event/
+ dark-spring-boston-festival-middle-east-upstairs-tickets/14360454?pl=midea
+ stclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/dark-spring-boston-festival-middle-eas
+ t-upstairs-tickets/14360454?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VEAUX
+DTSTART:20270414T230000Z
+DTEND:20270415T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-4f5d19dc0286484a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/veaux-middle-east-upstairs-tickets/14447734?pl=
+ mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/veaux-middle-east-upstairs-tickets/144
+ 47734?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Uncle Strut
+DTSTART:20270415T230000Z
+DTEND:20270416T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-304cb31ed24ea9bc@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-tickets/144299
+ 74?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-ticke
+ ts/14429974?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Guitar Wolf – Coelacanth Galaxy Tour
+DTSTART:20270415T230000Z
+DTEND:20270416T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-abe21f4869b9eda0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/guitar-wolf-coelacanth-sonia-tickets/15121203?pl=mi
+ deastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/guitar-wolf-coelacanth-sonia-tickets/1
+ 5121203?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Billy Marchiafava: The Billy Show
+DTSTART:20270416T230000Z
+DTEND:20270417T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-61b9f34240f89ecf@show-aggregator
+SEQUENCE:0
+CATEGORIES:comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/billy-marchiafava-the-billy-show-middle-east-ups
+ tairs-tickets/15121033?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/billy-marchiafava-the-billy-show-middl
+ e-east-upstairs-tickets/15121033?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:David J (Bauhaus / Love & Rockets) \, Dusty Gannon (Vision Video /
+  Goth Dad)
+DTSTART:20270416T230000Z
+DTEND:20270417T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-c93e24cee142a2f0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $40.10 - $83.70\nAges: All Ages\nRoom: Sonia\nPresented
+  by Scenic.\nDetails: https://www.ticketweb.com/event/david-j-bauhaus-love
+ -sonia-tickets/15118813?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/david-j-bauhaus-love-sonia-tickets/151
+ 18813?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Free Label
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-2d253485bbaccaab@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Upstairs\nDetails: https://www.ticketweb
+ .com/event/the-free-label-middle-east-upstairs-tickets/15089243?pl=mideast
+ club&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-free-label-middle-east-upstairs-ti
+ ckets/15089243?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nico Play
+DTSTART:20270420T230000Z
+DTEND:20270421T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-a92c0e3e37ea0bb3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/nico-play-middle-east-upstairs-tickets/15089113?
+ pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/nico-play-middle-east-upstairs-tickets
+ /15089113?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hotel Mira\, Pretty Bitter\, Lisa Heller
+DTSTART:20270420T230000Z
+DTEND:20270421T010000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-f1561d7eb053576f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: 18 and up\nRoom: Downstairs\nDetails: htt
+ ps://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-east-dow
+ nstairs-tickets/14401494?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-e
+ ast-downstairs-tickets/14401494?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bay Ledges
+DTSTART:20270421T223000Z
+DTEND:20270422T003000Z
+DTSTAMP:20261223T180927Z
+UID:middle-east-h-ca63d5f99f4867f9@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/bay-ledges-sonia-tickets/15105573?pl=mideastclub&RE
+ FID=clientsitewp
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573?pl=m
+ ideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

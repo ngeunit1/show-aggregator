@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Jungle Community Music Club, 6 Sanborn 
+ Ct, Somerville, MA 02143.
+NAME:The Jungle Community Music Club
+X-WR-CALNAME:The Jungle Community Music Club
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/jungle.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Soloonar/Mmoron/Capo Regime
+DTSTART:20261227T220000Z
+DTEND:20261228T010000Z
+DTSTAMP:20261223T180927Z
+UID:jungle-h-45bfc5479e79cf8f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: 21+\nBar and kitchen open at 4pm.\nTickets: https://www.
+ eventbrite.com/checkout-external?eid=2007163846095
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
+ 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.eventbrite.com/checkout-external?eid=2007163846095
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lars Wicklund // Amanda Thonn // John Mercer Kane
+DTSTART:20261229T230000Z
+DTEND:20261230T020000Z
+DTSTAMP:20261223T180927Z
+UID:jungle-h-0302c89a358d135e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: Free\nAges: 21+\nBar and kitchen open at 5pm. Live musi
+ c at 6pm.\nTickets: https://www.eventbrite.com/checkout-external?eid=20053
+ 21907808
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
+ 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.eventbrite.com/checkout-external?eid=2005321907808
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Eve Show
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+DTSTAMP:20261223T180927Z
+UID:jungle-h-b64fcc9f19216e66@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nPrice: $15 Presale tickets / $20 Door\nAges: 2
+ 1+\nLive music concert listed as 8pm to 1am. Lineup includes DJ Skosar\, O
+ n What You're On\, Kier Byrnes & The Kettle Burners\, and Hambone Skinny. 
+ Limited additional tickets released at the door.\nTickets: https://www.eve
+ ntbrite.com/checkout-external?eid=2001417240844
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
+ 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.eventbrite.com/checkout-external?eid=2001417240844
+END:VEVENT
+END:VCALENDAR

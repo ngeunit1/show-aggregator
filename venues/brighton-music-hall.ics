@@ -1,0 +1,1071 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Brighton Music Hall, 158 Brighton Ave, Alls
+ ton, MA 02134.
+NAME:Brighton Music Hall
+X-WR-CALNAME:Brighton Music Hall
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/brighton-music-hall.
+ ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Pigeons Playing Ping Pong: NYE 2026
+DTSTART:20261231T003000Z
+DTEND:20261231T023000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-6835efe2a5eb2c7f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 21+\nWith Big Blitz.\nTickets: https://w
+ ww.ticketmaster.com/pigeons-playing-ping-pong-nye-2026-boston-massachusett
+ s-12-30-2026/event/010064F5E3C3C6AF\nDetails: https://crossroadspresents.c
+ om/pages/more-info-event?eventid=vvG17Z_29NYHQR&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_29
+ NYHQR&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gimme Gimme Disco: New Year's Eve Celebration!
+DTSTART:20270101T031500Z
+DTEND:20270101T051500Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-080f5c45e9e9fa83@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 10:00 PM\nAges: 21+\nTickets: https://www.ticketmaster.
+ com/gimme-gimme-disco-new-years-eve-boston-massachusetts-12-31-2026/event/
+ 0100655CCF75B6D1\nDetails: https://crossroadspresents.com/pages/more-info-
+ event?eventid=vv177Z_4GkS2qhho&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4G
+ kS2qhho&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slip Bizkit A Tribute To Nu Metal
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-671ed9e0011966f6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nNu-Metal Night.\nTickets: https://w
+ ww.ticketmaster.com/slip-bizkit-a-tribute-to-nu-boston-massachusetts-01-16
+ -2027/event/01006566D22C4F78\nDetails: https://crossroadspresents.com/page
+ s/more-info-event?eventid=vv1AvZk4JGkd357Wz&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4J
+ Gkd357Wz&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mollie Elizabeth: People Pleaser Live
+DTSTART:20270123T003000Z
+DTEND:20270123T023000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-66e7787900946c23@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:30 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/mollie-elizabeth-people-pleaser-live-boston-massachusetts-01-22-20
+ 27/event/0100654CE498F79D\nDetails: https://crossroadspresents.com/pages/m
+ ore-info-event?eventid=vv177Z_fGkS0J2rq&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kS0J2rq&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emo Night Brooklyn
+DTSTART:20270124T013000Z
+DTEND:20270124T033000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-824e4d6ed7ba0fa0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 8:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/emo-night-brooklyn-18-boston-massachusetts-01-23-2027/event/0100658BCDB
+ 880AA\nDetails: https://crossroadspresents.com/pages/more-info-event?event
+ id=vv177Z_bGkRumFen&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bG
+ kRumFen&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wolves In The Throne Room
+DTSTART:20270125T003000Z
+DTEND:20270125T023000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-88801484ca52709e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:30 PM\nAges: 18+\nWith Stygian Bough and Spirit Posse
+ ssion.\nTickets: https://www.ticketmaster.com/wolves-in-the-throne-room-18
+ -boston-massachusetts-01-24-2027/event/0100653CF4C9C396\nDetails: https://
+ crossroadspresents.com/pages/more-info-event?eventid=vv177Z_KGkSVwjCp&venu
+ eid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_KG
+ kSVwjCp&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Seb Lowe US 2027 - As Part of the Fenway Recordings Sessions
+DTSTART:20270127T010000Z
+DTEND:20270127T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-c834348ea25fdcbf@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Kate Couriel\, DJ Carbo a
+ nd Fenway Recordings Sessions.\nTickets: https://www.ticketmaster.com/seb-
+ lowe-us-2027-as-part-boston-massachusetts-01-26-2027/event/0100652FDBC67E2
+ 3\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=v
+ v177Z_3GkThsEzN&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kThsEzN&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TMOTV: The Music Of Tom Verlaine
+DTSTART:20270128T010000Z
+DTEND:20270128T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-f3cf085f57412a6d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nWith Fenway Recordings Sessions and
+  DJ Carbo.\nTickets: https://www.ticketmaster.com/tmotv-the-music-of-tom-v
+ erlaine-boston-massachusetts-01-27-2027/event/01006549A111B587\nDetails: h
+ ttps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4aGke-7
+ hp6&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4a
+ Gke-7hp6&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Broadway Rave
+DTSTART:20270131T013000Z
+DTEND:20270131T033000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-dc458dd0f9189c19@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 8:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/broadway-rave-18-boston-massachusetts-01-30-2027/event/01006572D199FA6B
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 1AvZk4wGkdoJLtl&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4w
+ GkdoJLtl&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bronwyn
+DTSTART:20270205T010000Z
+DTEND:20270205T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-d94e052a9ccb24cf@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Gentlemen's Gambit.\nTick
+ ets: https://www.ticketmaster.com/bronwyn-boston-massachusetts-02-04-2027/
+ event/0100653CA4F8B4E2\nDetails: https://crossroadspresents.com/pages/more
+ -info-event?eventid=vv177Z_KGkw0X5Kx&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_KG
+ kw0X5Kx&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bella Poarch Presents Picnic at the Cemetery Tour
+DTSTART:20270206T010000Z
+DTEND:20270206T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-25a90146290fbcd4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/bella-poarch-presents-picnic-at-the-boston-massachusetts-02-05-202
+ 7/event/01006542EECE3E15\nDetails: https://crossroadspresents.com/pages/mo
+ re-info-event?eventid=vv1AvZk4eGkdmSNz4&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4e
+ GkdmSNz4&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bob Marley's B-Day / Reggae Winter Splash '27 ft Mighty Mystic
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-c3d49e74fc2da67e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nWith Different Strokez\, DJ Maltese
+  and Weepin' & a Wailin'.\nTickets: https://www.ticketmaster.com/bob-marle
+ ys-bday-reggae-winter-splash-boston-massachusetts-02-06-2027/event/0100653
+ 89E7E19D7\nDetails: https://crossroadspresents.com/pages/more-info-event?e
+ ventid=vv1A8vPCaGACL-E9&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1A8vPCa
+ GACL-E9&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Lemonheads: The Love Chant Tour
+DTSTART:20270211T013000Z
+DTEND:20270211T033000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-81b71c2d29895f65@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:30 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/the-lemonheads-the-love-chant-tour-boston-massachusetts-02-10-2027/even
+ t/0100652A99F0DC61\nDetails: https://crossroadspresents.com/pages/more-inf
+ o-event?eventid=vv177Z_3Gkn_Hus-&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kn_Hus-&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Reprise - Recreating Iconic Phish Shows
+DTSTART:20270212T010000Z
+DTEND:20270212T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-2a4fb9b12bc25a9e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/reprise-recreating-iconic-phish-shows-18-boston-massachusetts-02-11-202
+ 7/event/0100656DD6562130\nDetails: https://crossroadspresents.com/pages/mo
+ re-info-event?eventid=vv177Z_pGkMp4x7Y&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kMp4x7Y&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bo Staloch: The Too Big\, Too Big Tour
+DTSTART:20270213T010000Z
+DTEND:20270213T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-10558e7ac429bf6b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Ryman\, Fenway Recordings
+  Sessions and DJ Carbo.\nTickets: https://www.ticketmaster.com/bo-staloch-
+ the-too-big-too-boston-massachusetts-02-12-2027/event/0100652FD6C06A18\nDe
+ tails: https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z
+ _3GkTpYkIb&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kTpYkIb&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jon Spencer
+DTSTART:20270214T010000Z
+DTEND:20270214T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-193ae134da4be084@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nWith DJ Carbo and Fenway Recordings
+  Sessions.\nTickets: https://www.ticketmaster.com/jon-spencer-18-boston-ma
+ ssachusetts-02-13-2027/event/01006538CDEC1437\nDetails: https://crossroads
+ presents.com/pages/more-info-event?eventid=vv1AvZkfzGkduDv8M&venueid=KovZp
+ apwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfz
+ GkduDv8M&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Asaf Avidan
+DTSTART:20270216T010000Z
+DTEND:20270216T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-a151dc0f15c6d181@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/asaf-avidan-18-boston-massachusetts-02-15-2027/event/01006569F277326F\n
+ Details: https://crossroadspresents.com/pages/more-info-event?eventid=vv1A
+ vZk4tGkdwqSaR&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4t
+ GkdwqSaR&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sorcha Richardson - As Part of the Fenway Recordings Sessions
+DTSTART:20270218T010000Z
+DTEND:20270218T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-55216f5298eeaf6b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Fenway Recordings Session
+ s and DJ Carbo.\nTickets: https://www.ticketmaster.com/sorcha-richardson-a
+ s-part-of-the-boston-massachusetts-02-17-2027/event/01006576DAD8C6C7\nDeta
+ ils: https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4
+ UGkdQUGh6&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4U
+ GkdQUGh6&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Claud and the Live Music
+DTSTART:20270219T010000Z
+DTEND:20270219T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-5af3864bb97d30af@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Evil Adeline.\nTickets: h
+ ttps://www.ticketmaster.com/claud-and-the-live-music-boston-massachusetts-
+ 02-18-2027/event/0100652AA169F80D\nDetails: https://crossroadspresents.com
+ /pages/more-info-event?eventid=vv177Z_3Gkn-QLOu&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kn-QLOu&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Miranda Rae & Zuri with special guest Cedric Brazle
+DTSTART:20270221T010000Z
+DTEND:20270221T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-f60fbeb028cf9ba4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Zuri and Cedric Brazle.\n
+ Tickets: https://www.ticketmaster.com/miranda-rae-zuri-with-special-guest-
+ boston-massachusetts-02-20-2027/event/01006588AEABA4A8\nDetails: https://c
+ rossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFGkemnB3I&venu
+ eid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpF
+ GkemnB3I&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:galdive & rum.gold: A Friend Tour
+DTSTART:20270224T010000Z
+DTEND:20270224T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-ea07cafb5c666097@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith rum.gold.\nTickets: https
+ ://www.ticketmaster.com/galdive-rumgold-a-friend-tour-boston-massachusetts
+ -02-23-2027/event/01006562D197D3B4\nDetails: https://crossroadspresents.co
+ m/pages/more-info-event?eventid=vv1AvZk4xGkdoPWCV&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4x
+ GkdoPWCV&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:High June
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-b74b6462ac049148@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Cadalay.\nTickets: https:
+ //www.ticketmaster.com/high-june-boston-massachusetts-02-24-2027/event/010
+ 0658BCFE1862D\nDetails: https://crossroadspresents.com/pages/more-info-eve
+ nt?eventid=vv177Z_bGkR2zbbc&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bG
+ kR2zbbc&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Protect: Ball Hog For Life
+DTSTART:20270226T010000Z
+DTEND:20270226T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-693e552fd73fba1b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/protect-ball-hog-for-life-boston-massachusetts-02-25-2027/event/01
+ 006587C14A9F86\nDetails: https://crossroadspresents.com/pages/more-info-ev
+ ent?eventid=vv1AvZkp6Gkdv3tXk&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkp6
+ Gkdv3tXk&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Romare
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-b5d9e6e8b92d24be@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/romare-18-boston-massachusetts-02-27-2027/event/01006531DAC11475\nDetai
+ ls: https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfs
+ GkdQYoog&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfs
+ GkdQYoog&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Katherine Li: I love you\, or whatever Tour
+DTSTART:20270303T010000Z
+DTEND:20270303T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-5e322fa3b953bfbf@show-aggregator
+SEQUENCE:0
+CATEGORIES:comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/katherine-li-i-love-you-or-boston-massachusetts-03-02-2027/event/0
+ 1006558DBB2278D\nDetails: https://crossroadspresents.com/pages/more-info-e
+ vent?eventid=vv1AvZk4bGkdhixru&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4b
+ Gkdhixru&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Death From Above 1979: Private Lives Tour
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-273a5a3d54ba7c41@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nRescheduled from Dec. 3\, 2026
+ \; previously purchased tickets will be honored. With Wine Lips\, Fenway R
+ ecordings Sessions and DJ Carbo.\nTickets: https://www.ticketmaster.com/de
+ ath-from-above-1979-private-lives-boston-massachusetts-03-03-2027/event/01
+ 0064A6ADE97E8E\nDetails: https://crossroadspresents.com/pages/more-info-ev
+ ent?eventid=vvG17Z_1QcB9BC&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_1Q
+ cB9BC&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Adam Doleac
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-ae6f3ceb59b02827@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/adam-doleac-boston-massachusetts-03-05-2027/event/01006587BA4490F6
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 1AvZkp6GkeBoadU&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkp6
+ GkeBoadU&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Millington Plus Suckerpunch!
+DTSTART:20270307T000000Z
+DTEND:20270307T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-955f4039add1e226@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:00 PM\nAges: All ages\nWith Suckerpunch.\nTickets: ht
+ tps://www.ticketmaster.com/millington-plus-suckerpunch-boston-massachusett
+ s-03-06-2027/event/01006563BD69A0A8\nDetails: https://crossroadspresents.c
+ om/pages/more-info-event?eventid=vv1AvZk4NGkeWQQeI&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4N
+ GkeWQQeI&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kami Kehoe: Love Is A Weapon Tour 2027
+DTSTART:20270308T003000Z
+DTEND:20270308T023000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-7f5de566352cdf17@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:30 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/kami-kehoe-love-is-a-weapon-boston-massachusetts-03-07-2027/event/
+ 0100658BD27F8F64\nDetails: https://crossroadspresents.com/pages/more-info-
+ event?eventid=vv177Z_bGkR3LzW0&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bG
+ kR3LzW0&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gabriel Jacoby - gutta child tour
+DTSTART:20270310T010000Z
+DTEND:20270310T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-2959202add679732@show-aggregator
+SEQUENCE:0
+CATEGORIES:comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Tiger Lewis.\nTickets: ht
+ tps://www.ticketmaster.com/gabriel-jacoby-gutta-child-tour-boston-massachu
+ setts-03-09-2027/event/0100656CD7A9176F\nDetails: https://crossroadspresen
+ ts.com/pages/more-info-event?eventid=vv177Z_pGkS9noqR&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kS9noqR&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All My Friends Tour With Pivot Gang
+DTSTART:20270312T010000Z
+DTEND:20270312T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-21fa69b7c646474a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/all-my-friends-tour-with-pivot-boston-massachusetts-03-11-2027/eve
+ nt/01006566D5665AD8\nDetails: https://crossroadspresents.com/pages/more-in
+ fo-event?eventid=vv1AvZk4JGkd4_Plb&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4J
+ Gkd4_Plb&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaitlin Butts : The Hello\, Honky Tonk Tour w/ support from Ava Ha
+ ll
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-64ce61c1abecdcb3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Ava Hall.\nTickets: https
+ ://www.ticketmaster.com/kaitlin-butts-the-hello-honky-tonk-boston-massachu
+ setts-03-12-2027/event/0100656CD35F0F54\nDetails: https://crossroadspresen
+ ts.com/pages/more-info-event?eventid=vv177Z_pGkSK9YWf&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kSK9YWf&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Amira Elfeky: It Was Only A Dream Tour
+DTSTART:20270315T000000Z
+DTEND:20270315T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-525516f3c78bb976@show-aggregator
+SEQUENCE:0
+CATEGORIES:comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith My Upside Down.\nTickets:
+  https://www.ticketmaster.com/amira-elfeky-it-was-only-a-boston-massachuse
+ tts-03-14-2027/event/0100656BB9ACC878\nDetails: https://crossroadspresents
+ .com/pages/more-info-event?eventid=vv177Z_pGkmylG-z&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kmylG-z&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Andrea Bejar
+DTSTART:20270317T000000Z
+DTEND:20270317T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-a69a57ae01620eb4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/andrea-bejar-boston-massachusetts-03-16-2027/event/0100657BCA25EEC
+ A\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=v
+ v177Z_9GkR1arD1&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_9G
+ kR1arD1&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Himra
+DTSTART:20270318T000000Z
+DTEND:20270318T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-804777417bd58323@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/himra-boston-massachusetts-03-17-2027/event/01006572DF6440FB\nDeta
+ ils: https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4
+ wGkdL_7dD&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4w
+ GkdL_7dD&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tommy Lefroy - As Part of The Fenway Recordings Sessions
+DTSTART:20270319T000000Z
+DTEND:20270319T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-310bd68396e5e6f8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Horsepower\, DJ Carbo and
+  Fenway Recordings Sessions.\nTickets: https://www.ticketmaster.com/tommy-
+ lefroy-as-part-of-the-boston-massachusetts-03-18-2027/event/0100654CD89BDE
+ B2\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=
+ vv177Z_fGkSbJWBw&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kSbJWBw&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jack & Jack
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-462300c7ea380366@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/jack-jack-boston-massachusetts-03-19-2027/event/0100654ED13A2D9D\n
+ Details: https://crossroadspresents.com/pages/more-info-event?eventid=vv17
+ 7Z_fGkDoCxUq&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kDoCxUq&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Midrift - As Part of the Fenway Recordings Sessions
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-18a81d2e7d7bff45@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:00 PM\nAges: All ages\nWith Modern Color\, Bleary Eye
+ d\, DJ Carbo and Fenway Recordings Sessions.\nTickets: https://www.ticketm
+ aster.com/midrift-as-part-of-the-fenway-boston-massachusetts-03-21-2027/ev
+ ent/0100656AC47DDAB6\nDetails: https://crossroadspresents.com/pages/more-i
+ nfo-event?eventid=vv177Z_pGkl7LqnU&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kl7LqnU&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Sampson
+DTSTART:20270325T000000Z
+DTEND:20270325T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-91d9e6cc76d86d0a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/alex-sampson-boston-massachusetts-03-24-2027/event/0100654EE1D15F4
+ A\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=v
+ v177Z_fGkD-V4W1&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kD-V4W1&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marcy Playground & Wheatus
+DTSTART:20270326T000000Z
+DTEND:20270326T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-5d5cfa67f85379f5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nWith Wheatus.\nTickets: https://www
+ .ticketmaster.com/marcy-playground-wheatus-18-boston-massachusetts-03-25-2
+ 027/event/01006563B04B8919\nDetails: https://crossroadspresents.com/pages/
+ more-info-event?eventid=vv1AvZk4NGkeY3z0_&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4N
+ GkeY3z0_&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shayfer James - Distress Call\, Andromeda Tour 2027 w/ Candi Carpe
+ nter
+DTSTART:20270331T000000Z
+DTEND:20270331T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-c452349f72ed7ffc@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Candi Carpenter.\nTickets
+ : https://www.ticketmaster.com/shayfer-james-distress-call-andromeda-tour-
+ boston-massachusetts-03-30-2027/event/01006576DF42CEF8\nDetails: https://c
+ rossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4UGkdL8iDz&venu
+ eid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4U
+ GkdL8iDz&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arthur Hill
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-09b15f65ee50980d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/arthur-hill-boston-massachusetts-03-31-2027/event/01006519955E97EA
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 16vZkf_P4ZA21F25&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv16vZkf_
+ P4ZA21F25&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Temper City: Self Aware Tour
+DTSTART:20270409T000000Z
+DTEND:20270409T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-d445846ae5322939@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Fifteen0eight.\nTickets: 
+ https://www.ticketmaster.com/temper-city-self-aware-tour-boston-massachuse
+ tts-04-08-2027/event/01006556D02E76E5\nDetails: https://crossroadspresents
+ .com/pages/more-info-event?eventid=vv1AvZk4pGkd85EhP&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4p
+ Gkd85EhP&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Will Linley - Could This Be Forever?
+DTSTART:20270410T000000Z
+DTEND:20270410T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-d1b965707c1ad7fc@show-aggregator
+SEQUENCE:0
+CATEGORIES:comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nMoved from Cafe 939\; Cafe 939
+  tickets will be honored.\nTickets: https://www.ticketmaster.com/will-linl
+ ey-could-this-be-forever-boston-massachusetts-04-09-2027/event/01006583C5F
+ DFB9A\nDetails: https://crossroadspresents.com/pages/more-info-event?event
+ id=vv1AvZkpdGkdATLmQ&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpd
+ GkdATLmQ&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rec Hall
+DTSTART:20270411T000000Z
+DTEND:20270411T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-d1fd16f3ec64bc70@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nWith Key Found.\nTickets: http
+ s://www.ticketmaster.com/rec-hall-boston-massachusetts-04-10-2027/event/01
+ 00655ECA175B38\nDetails: https://crossroadspresents.com/pages/more-info-ev
+ ent?eventid=vv177Z_4GkD1Agiz&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4G
+ kD1Agiz&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Greyson Chance Presents: Love Odyssey: The Boystown Tour
+DTSTART:20270412T000000Z
+DTEND:20270412T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-c7d8bd05c6b2ea6a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/greyson-chance-presents-love-odyssey-the-boston-massachusetts-04-1
+ 1-2027/event/010065829F877977\nDetails: https://crossroadspresents.com/pag
+ es/more-info-event?eventid=vv1A8vPOtGA2-MPM&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1A8vPOt
+ GA2-MPM&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ASH - 1977 30th Anniversary Tour - North America 2027
+DTSTART:20270413T000000Z
+DTEND:20270413T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-0158c6cf186ddffb@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/ash-1977-30th-anniversary-tour-north-boston-massachusetts-04-12-2027/ev
+ ent/0100656DD11C15BE\nDetails: https://crossroadspresents.com/pages/more-i
+ nfo-event?eventid=vv177Z_pGkMo6vpX&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kMo6vpX&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:We Three
+DTSTART:20270417T000000Z
+DTEND:20270417T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-9c8ccb09d1d47e13@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/we-three-boston-massachusetts-04-16-2027/event/01006549D11240FF\nD
+ etails: https://crossroadspresents.com/pages/more-info-event?eventid=vv1Av
+ Zk4aGkdo70dT&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4a
+ Gkdo70dT&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:James McMurtry and the Martial Law Review
+DTSTART:20270418T000000Z
+DTEND:20270418T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-3f0dd2e2990b053e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nWith Bettysoo.\nTickets: https://ww
+ w.ticketmaster.com/james-mcmurtry-and-the-martial-law-boston-massachusetts
+ -04-17-2027/event/01006576D017B4F6\nDetails: https://crossroadspresents.co
+ m/pages/more-info-event?eventid=vv1AvZk4UGkd8ADKU&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4U
+ Gkd8ADKU&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:deca joins
+DTSTART:20270419T000000Z
+DTEND:20270419T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-d760cd6ebe7dbd19@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/deca-joins-18-boston-massachusetts-04-18-2027/event/0100654FD1FE48AC\nD
+ etails: https://crossroadspresents.com/pages/more-info-event?eventid=vv177
+ Z_fGkToT0xi&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kToT0xi&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rio Romeo: Personal Slot Machine Tour
+DTSTART:20270420T000000Z
+DTEND:20270420T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-760c041c4ab7e507@show-aggregator
+SEQUENCE:0
+CATEGORIES:comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/rio-romeo-personal-slot-machine-tour-boston-massachusetts-04-19-20
+ 27/event/0100656AE3CE2888\nDetails: https://crossroadspresents.com/pages/m
+ ore-info-event?eventid=vv177Z_pGklNSxxF&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ klNSxxF&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:An Evening With Shadowgrass
+DTSTART:20270421T000000Z
+DTEND:20270421T020000Z
+DTSTAMP:20261223T180927Z
+UID:brighton-music-hall-h-77d38c0cd6e928e5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/an-evening-with-shadowgrass-18-boston-massachusetts-04-20-2027/event/01
+ 0065639F836BD6\nDetails: https://crossroadspresents.com/pages/more-info-ev
+ ent?eventid=vv1A8vPbyGA2OURp&venueid=KovZpapwne
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1A8vPby
+ GA2OURp&venueid=KovZpapwne
+END:VEVENT
+END:VCALENDAR

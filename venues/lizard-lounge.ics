@@ -1,0 +1,583 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Lizard Lounge, 1667 Massachusetts Ave, Camb
+ ridge, MA 02138.
+NAME:Lizard Lounge
+X-WR-CALNAME:Lizard Lounge
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/lizard-lounge.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Sol Fyah Christmas : A Jazzy Reggae Night With Safiya
+DTSTART:20261224T010000Z
+DTEND:20261224T040000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50660@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nJoin us for a festive evening of jazzy reggae v
+ ibes with Safiya\, where music takes you on a magical journey through the 
+ holidays! Dec 23rd! $ 15/$20 Door Doors 7 Warm up your winter with a night
+  of Caribbean fire\, soulful grooves\, and Christmas magic—Safiya style.
+  Sol Fyah Christmas is an island-inspired holiday concert blending neo-sou
+ l\, reggae\, jazz\, and classic Caribbean favorites\, all wrapped in festi
+ ve warmth and joyful energy.\nTickets: https://www.eventbrite.com/e/sol-fy
+ ah-christmas-a-jazzy-reggae-night-with-safiya-tickets-2003834282280\nDetai
+ ls: https://lizardloungeclub.com/event/sol-fyah-christmas-a-jazzy-reggae-n
+ ight-with-safiya-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/sol-fyah-christmas-a-jazzy-reggae-n
+ ight-with-safiya-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lizard Lounge Poetry Jam-Blake Newman Group
+DTSTART:20261228T000000Z
+DTEND:20261228T030000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51146@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10.00 - $30.00\nThe Lizard Lounge Poetry Jam features 
+ the Blake Newman Group\, the trio that backs our poets as the featured art
+ ists Dec 27th. $10 $30 Reserved Table For 2 The trio that backs up our poe
+ ts every week will be our featured artists this week. Bernaldo Cruz \, kno
+ wn by many as BJ\, is a Rhode Island–based saxophonist and multi-instrum
+ entalist with over a decade of experience on his instrument.\nTickets: htt
+ ps://www.eventbrite.com/e/lizard-lounge-poetry-jam-blake-newman-group-tick
+ ets-2005692660740\nDetails: https://lizardloungeclub.com/event/lizard-loun
+ ge-poetry-jam-blake-newman-group-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-blake-newm
+ an-group-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wailer Wednesdays with The Duppy Conquerors
+DTSTART:20261231T010000Z
+DTEND:20261231T040000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50742@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $12.00\nThe Duppy Conquerors bring their celebration of
+  the music of Bob Marley to the Lizard Lounge Dec 30th EVENT IS 21+ $12/$1
+ 5 DOOR The quintessential Bob Marley tribute band – the Duppy Conquerors
+  – is a rich collection of high-caliber musicians playing in tribute to 
+ the music of Bob Marley. Nominated for a Boston Music Award\, this 10-piec
+ e ensemble of veteran musicians embodies a soulful authenticity that honor
+ s the artist and his timeless collection.\nTickets: https://www.eventbrite
+ .com/e/wailer-wednesdays-with-the-duppy-conquerors-tickets-2004824136962\n
+ Details: https://lizardloungeclub.com/event/wailer-wednesdays-with-the-dup
+ py-conquerors-9/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/wailer-wednesdays-with-the-duppy-co
+ nquerors-9/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ward Hayden & The Outliers NYE
+DTSTART:20270101T010000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50337@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $50.00\nWard Hayden & The Outliers ring in the new year
+  with their celebration of the life\, legacy and music of Hank Williams Bo
+ ston is one of America’s great music towns. But among the various styles
+  the city is known for that have launched many musical acts to success and
+  stardom\, country music wasn’t a truly thriving genre there\, that’s 
+ until singer\, songwriter and guitarist Ward Hayden and his band The Outli
+ ers (formerly known as Girls Guns & Glory) sang and played their distincti
+ ve take on C&W...\nTickets: https://www.eventbrite.com/e/ward-hayden-the-o
+ utliers-nye-tickets-2003914352773\nDetails: https://lizardloungeclub.com/e
+ vent/ward-hayden-the-outliers-nye/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/ward-hayden-the-outliers-nye/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ward Hayden & The Outliers New Years Day
+DTSTART:20270101T210000Z
+DTEND:20270102T000000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50336@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35.00\nWard Hayden & The Outliers ring in the new year
+  with their celebration of the life\, legacy and music of Hank Williams Bo
+ ston is one of America’s great music towns. But among the various styles
+  the city is known for that have launched many musical acts to success and
+  stardom\, country music wasn’t a truly thriving genre there\, that’s 
+ until singer\, songwriter and guitarist Ward Hayden and his band The Outli
+ ers (formerly known as Girls Guns & Glory) sang and played their distincti
+ ve take on C&W...\nTickets: https://www.eventbrite.com/e/ward-hayden-the-o
+ utliers-new-years-day-tickets-2003915604517\nDetails: https://lizardlounge
+ club.com/event/ward-hayden-the-outliers-new-years-day/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/ward-hayden-the-outliers-new-years-
+ day/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ward Hayden & The Outliers New Years Day-Late Show
+DTSTART:20270102T010000Z
+DTEND:20270102T033000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50666@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35.00\nWard Hayden & The Outliers ring in the new year
+  with their celebration of the life\, legacy and music of Hank Williams Bo
+ ston is one of America’s great music towns. But among the various styles
+  the city is known for that have launched many musical acts to success and
+  stardom\, country music wasn’t a truly thriving genre there\, that’s 
+ until singer\, songwriter and guitarist Ward Hayden and his band The Outli
+ ers (formerly known as Girls Guns & Glory) sang and played their distincti
+ ve take on C&W...\nTickets: https://www.eventbrite.com/e/ward-hayden-the-o
+ utliers-new-years-day-late-show-tickets-2004499003479\nDetails: https://li
+ zardloungeclub.com/event/ward-hayden-the-outliers-new-years-day-late-show/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/ward-hayden-the-outliers-new-years-
+ day-late-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kabir Sen & The Krush Factory
+DTSTART:20270103T020000Z
+DTEND:20270103T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-48451@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nMC Kabir and Krush Factory at the Lizard Lounge
+  for their monthly first Saturday residency! $15/$20 Doors 8 Emcee\, multi
+ -instrumentalist\, and songwriter Kabir Sen is a veteran musician\, hip ho
+ p artist\, producer\, and music teacher who has released songs with a wide
+  range of established artists (Blackalicious\, J-Live\, Esoteric\, Mr. Lif
+ \, Akrobatik\, Lyrics Born\, EDO G\, Ryan Montbleau and many others).\nTic
+ kets: https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199
+ 7088345000\nDetails: https://lizardloungeclub.com/event/mc-kabir-with-krus
+ h-factory-22/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/mc-kabir-with-krush-factory-22/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dead To The Core
+DTSTART:20270108T010000Z
+DTEND:20270108T033000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51257@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nDead To The Core Live at the Lizard Lounge Janu
+ ary 7th $15 adv/$20 door Doors at 7 Dead to the Core is Sam Bouve (Bass)\,
+  Sean Galbraith (Guitar)\, and Phil Todisco (Guitar & Pedal Steel). This c
+ ollective of North Shore original artists\, songwriters\, and producers ca
+ me together in 2020 to honor the timeless catalog of the Grateful Dead wit
+ h a fresh and innovative approach.\nTickets: https://www.eventbrite.com/e/
+ dead-to-the-core-tickets-2006086054391\nDetails: https://lizardloungeclub.
+ com/event/dead-to-the-core-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/dead-to-the-core-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Ghouls/Tyler and the Names/Our Home the Aviary
+DTSTART:20270109T010000Z
+DTEND:20270109T033000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51299@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nGet ready for a wild mix of sounds and vibes wi
+ th The Ghouls\, Tyler and the Names and Our Home the Aviary live at the Li
+ zard Lounge Jan 8th! $15/$20 Doors 7 Hailing from Lowell\, MA. The Ghouls 
+ are an alt-rock outfit\, taking inspiration from bands such as The Strokes
+ \, Radiohead\, and Weezer.\nTickets: https://www.eventbrite.com/e/the-ghou
+ lstyler-and-the-namesour-home-the-aviary-tickets-2006280417737\nDetails: h
+ ttps://lizardloungeclub.com/event/the-ghouls-tyler-and-the-names-our-home-
+ the-aviary/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/the-ghouls-tyler-and-the-names-our-
+ home-the-aviary/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“Fully Supported” Brothers McCann\, Jim Larkin & Spotted Tiger
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50747@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20.00\nBrothers McCann\, Jim Larkin & Spotted Tiger pr
+ esent "Fully Celebrated". $20/25 doors Doors 7 Brothers McCann creates dyn
+ amic palettes of sound\, weaving sweeping three-part harmonies over rustic
+  folk-rock. Mike\, Pat and Erik nurture the heart of their New England mus
+ ical upbringing with three unique songwriting styles on rotating display.
+ \nTickets: https://www.eventbrite.com/e/fully-supported-brothers-mccann-ji
+ m-larkin-spotted-tiger-tickets-2004828213154\nDetails: https://lizardloung
+ eclub.com/event/fully-supported-brothers-mccann-jim-larkin-spotted-tiger/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/fully-supported-brothers-mccann-jim
+ -larkin-spotted-tiger/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Early Show
+DTSTART:20270115T000000Z
+DTEND:20270115T030000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50748@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.00 - $80.00\nDuke Levine & The Super Sweet Sound of
+  the 70's Return to the Lizard Lounge Jan 14th Do ors 6 Take a stroll down
+  the bong-lined sidewalks of Duke Levine’s musical youth. His all-star b
+ and is gonna help him travel back to a time when The Lord’s Prayer\, Str
+ auss\, Isaac Hayes and Charlie Daniels were all on the Top 40. Instrumenta
+ l arrangements of a bunch of tunes you know\, a couple you maybe never hea
+ rd\, and a few you may have wanted to forget.\nTickets: https://www.eventb
+ rite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-show-ticket
+ s-2004826301436\nDetails: https://lizardloungeclub.com/event/duke-levine-t
+ he-super-sweet-sounds-of-the-70s-early-show-3/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
+ of-the-70s-early-show-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Late Show
+DTSTART:20270115T023000Z
+DTEND:20270115T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51155@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.00 - $80.00\nDuke Levine & The Super Sweet Sound of
+  the 70’s Return to the Lizard Lounge Jan 14th Do ors 9 Take a stroll do
+ wn the bong-lined sidewalks of Duke Levine’s musical youth. His all-star
+  band is gonna help him travel back to a time when The Lord’s Prayer\, S
+ trauss\, Isaac Hayes and Charlie Daniels were all on the Top 40. Instrumen
+ tal arrangements of a bunch of tunes you know\, a couple you maybe never h
+ eard\, and a few you may have wanted to forget.\nTickets: https://www.even
+ tbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-show-late
+ -show-tickets-2005725656431\nDetails: https://lizardloungeclub.com/event/d
+ uke-levine-the-super-sweet-sounds-of-the-70s-early-show-late-show/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
+ of-the-70s-early-show-late-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ohm Foam/Dead Flowers/Dolata
+DTSTART:20270116T010000Z
+DTEND:20270116T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51089@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nOhm Foam\, The Dead Flowers and Dolata at the L
+ izard Lounge January 15th! Doors 7 $15/$20 door Ohm Foam is an instrumenta
+ l\, psychedelic\, space-power trio whose earthly home is Boston\, MA. Cons
+ isting of Charlie Gargano (guitar)\, Renee Goudreau (bass)\, and Billy Lev
+ a (drums)\, their sound has been described as “cosmic fungal rock” —
+  wailing guitar solos over layered\, otherworldly backing loops\, primal d
+ rum and bass grooves\, and psyched-out improv passages.\nTickets: https://
+ www.eventbrite.com/e/ohm-foamdead-flowersdolata-tickets-2005574010855\nDet
+ ails: https://lizardloungeclub.com/event/ohm-foam-dead-flowers-dolata-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/ohm-foam-dead-flowers-dolata-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Britt Connors/Pace Jay
+DTSTART:20270117T010000Z
+DTEND:20270117T033000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51258@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20.00\nBritt Connors returns to the Lizard Lounge with
+  Pace Jay Jan 16th! $20/$25 door Doors 7 Britt Connors grew up surrounded 
+ by music of all kinds: the folk\, rock\, and jazz of her parents\, the cla
+ ssical of her grandparents\, and the pop of 80’s and 90’s radio. As su
+ ch\, the music she writes and plays is as eclectic as her background.\nTic
+ kets: https://www.eventbrite.com/e/britt-connorspace-jay-tickets-200609628
+ 8000\nDetails: https://lizardloungeclub.com/event/britt-connors-pace-jay/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/britt-connors-pace-jay/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Early Show
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50749@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.00 - $80.00\nDuke Levine & The Super Sweet Sound of
+  the 70’s Return to the Lizard Lounge Jan 21st Do ors 6 Take a stroll do
+ wn the bong-lined sidewalks of Duke Levine’s musical youth. His all-star
+  band is gonna help him travel back to a time when The Lord’s Prayer\, S
+ trauss\, Isaac Hayes and Charlie Daniels were all on the Top 40. Instrumen
+ tal arrangements of a bunch of tunes you know\, a couple you maybe never h
+ eard\, and a few you may have wanted to forget.\nTickets: https://www.even
+ tbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-show-tick
+ ets-2004826374655\nDetails: https://lizardloungeclub.com/event/duke-levine
+ -the-super-sweet-sounds-of-the-70s-early-show-4/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
+ of-the-70s-early-show-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Late Show
+DTSTART:20270122T023000Z
+DTEND:20270122T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51157@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.00 - $80.00\nDuke Levine & The Super Sweet Sound of
+  the 70's Return to the Lizard Lounge Jan 21st Do ors 9 Take a stroll down
+  the bong-lined sidewalks of Duke Levine’s musical youth. His all-star b
+ and is gonna help him travel back to a time when The Lord’s Prayer\, Str
+ auss\, Isaac Hayes and Charlie Daniels were all on the Top 40. Instrumenta
+ l arrangements of a bunch of tunes you know\, a couple you maybe never hea
+ rd\, and a few you may have wanted to forget.\nTickets: https://www.eventb
+ rite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-late-show-tickets
+ -2005726037571\nDetails: https://lizardloungeclub.com/event/duke-levine-th
+ e-super-sweet-sounds-of-the-70s-late-show-3/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
+ of-the-70s-late-show-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Thunder Road All Stars
+DTSTART:20270123T010000Z
+DTEND:20270123T040000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51421@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20.00\nThe Thunder Road All Stars live at the Lizard L
+ ounge Jan 22nd! $20/25 door Doors 7 The Thunder Road Allstars is a celebra
+ tion of the Grateful Dead\, a reunion of friends and a salute to a special
+  time and place. Dave Becker\, Justin Lopes\, Milt Reder\, Brian Sayers\, 
+ Jeff Vetstein\, and Brendan Tommaney come together again\, to reaffirm the
+  spirit of brotherhood\, creativity\, and community forged from Thunder Ro
+ ad’s beloved Wednesday residency.\nTickets: https://www.eventbrite.com/e
+ /the-thunder-road-all-stars-tickets-2006854408559\nDetails: https://lizard
+ loungeclub.com/event/the-thunder-road-all-stars/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/the-thunder-road-all-stars/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Early Show
+DTSTART:20270129T000000Z
+DTEND:20270129T030000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50750@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.00 - $80.00\nDuke Levine & The Super Sweet Sound of
+  the 70's Return to the Lizard Lounge Jan 28 Do ors 6 Take a stroll down t
+ he bong-lined sidewalks of Duke Levine’s musical youth. His all-star ban
+ d is gonna help him travel back to a time when The Lord’s Prayer\, Strau
+ ss\, Isaac Hayes and Charlie Daniels were all on the Top 40. Instrumental 
+ arrangements of a bunch of tunes you know\, a couple you maybe never heard
+ \, and a few you may have wanted to forget.\nTickets: https://www.eventbri
+ te.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-show-tickets-
+ 2004826462919\nDetails: https://lizardloungeclub.com/event/duke-levine-the
+ -super-sweet-sounds-of-the-70s-early-show-5/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
+ of-the-70s-early-show-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Late Show
+DTSTART:20270129T023000Z
+DTEND:20270129T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51158@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30.00 - $80.00\nDuke Levine & The Super Sweet Sound of
+  the 70's Return to the Lizard Lounge Jan 28 Do ors 9 Take a stroll down t
+ he bong-lined sidewalks of Duke Levine’s musical youth. His all-star ban
+ d is gonna help him travel back to a time when The Lord’s Prayer\, Strau
+ ss\, Isaac Hayes and Charlie Daniels were all on the Top 40. Instrumental 
+ arrangements of a bunch of tunes you know\, a couple you maybe never heard
+ \, and a few you may have wanted to forget.\nTickets: https://www.eventbri
+ te.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-late-show-tickets-2
+ 005726187018\nDetails: https://lizardloungeclub.com/event/duke-levine-the-
+ super-sweet-sounds-of-the-70s-late-show-4/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
+ of-the-70s-late-show-4/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pressure Cooker at the Lizard Lounge!
+DTSTART:20270131T020000Z
+DTEND:20270131T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-50996@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nPressure Cooker bring a mix of reggae and ska t
+ o the Lizard stage January 30th. $15 adv/$20 door Pressure Cooker is a nin
+ e piece reggae/ska/rocksteady band from Boston. The group writes\, records
+ \, and performs original songs in the styles of 1960s and 1970s Jamaican m
+ usic. The group formed in 1997. Pressure Cooker has released seven full-le
+ ngth CDs.\nTickets: https://www.eventbrite.com/e/pressure-cooker-at-the-li
+ zard-lounge-tickets-2005417572945\nDetails: https://lizardloungeclub.com/e
+ vent/pressure-cooker-at-the-lizard-lounge/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/pressure-cooker-at-the-lizard-loung
+ e/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kabir Sen & The Krush Factory
+DTSTART:20270207T020000Z
+DTEND:20270207T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-48452@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nMC Kabir and Krush Factory at the Lizard Lounge
+  for their monthly first Saturday residency! $15/$20 Doors 8 Emcee\, multi
+ -instrumentalist\, and songwriter Kabir Sen is a veteran musician\, hip ho
+ p artist\, producer\, and music teacher who has released songs with a wide
+  range of established artists (Blackalicious\, J-Live\, Esoteric\, Mr. Lif
+ \, Akrobatik\, Lyrics Born\, EDO G\, Ryan Montbleau and many others).\nTic
+ kets: https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199
+ 7088346003\nDetails: https://lizardloungeclub.com/event/mc-kabir-with-krus
+ h-factory-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/mc-kabir-with-krush-factory-23/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Legends of Mary
+DTSTART:20270219T010000Z
+DTEND:20270219T030000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-51320@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nLegends of Mary return to the Lizard Lounge Feb
+  18th! $15/$20 door Doors 7 Legends of Mary is an all-star tribute to the 
+ Jerry Garcia side project: legion of Mary. The group brings together some 
+ of the foremost Grateful Dead musicians in the Boston music scene to pay t
+ ribute to the fiery spiritual predecessor of the Jerry Garcia Band.\nTicke
+ ts: https://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402\nDe
+ tails: https://lizardloungeclub.com/event/legends-of-mary-3/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/legends-of-mary-3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kabir Sen & The Krush Factory
+DTSTART:20270307T020000Z
+DTEND:20270307T043000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-48453@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nMC Kabir and Krush Factory at the Lizard Lounge
+  for their monthly first Saturday residency! $15/$20 Doors 8 Emcee\, multi
+ -instrumentalist\, and songwriter Kabir Sen is a veteran musician\, hip ho
+ p artist\, producer\, and music teacher who has released songs with a wide
+  range of established artists (Blackalicious\, J-Live\, Esoteric\, Mr. Lif
+ \, Akrobatik\, Lyrics Born\, EDO G\, Ryan Montbleau and many others).\nTic
+ kets: https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199
+ 7088347006\nDetails: https://lizardloungeclub.com/event/mc-kabir-with-krus
+ h-factory-24/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/mc-kabir-with-krush-factory-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kabir Sen & The Krush Factory
+DTSTART:20270404T010000Z
+DTEND:20270404T033000Z
+DTSTAMP:20261223T180927Z
+UID:lizard-lounge-s-48454@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15.00\nMC Kabir and Krush Factory at the Lizard Lounge
+  for their monthly first Saturday residency! $15/$20 Doors 8 Emcee\, multi
+ -instrumentalist\, and songwriter Kabir Sen is a veteran musician\, hip ho
+ p artist\, producer\, and music teacher who has released songs with a wide
+  range of established artists (Blackalicious\, J-Live\, Esoteric\, Mr. Lif
+ \, Akrobatik\, Lyrics Born\, EDO G\, Ryan Montbleau and many others).\nTic
+ kets: https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199
+ 7088348009\nDetails: https://lizardloungeclub.com/event/mc-kabir-with-krus
+ h-factory-25/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/mc-kabir-with-krush-factory-25/
+END:VEVENT
+END:VCALENDAR

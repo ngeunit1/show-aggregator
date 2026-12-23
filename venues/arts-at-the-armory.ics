@@ -1,0 +1,1496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Arts at the Armory, 191 Highland Ave, Somer
+ ville, MA 02143.
+NAME:Arts at the Armory
+X-WR-CALNAME:Arts at the Armory
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/arts-at-the-armory.i
+ cs
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20261226T150000Z
+DTEND:20261226T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20361-artsatthearmory.org-a9062a6f50f6@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-19-2026-12-26/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-19-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270102T150000Z
+DTEND:20270102T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20362-artsatthearmory.org-dcee4bd25b51@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-26-2027-01-02/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-26-2027-01-02/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GottaBal! Dance
+DTSTART:20270103T210000Z
+DTEND:20270104T010000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20402-artsatthearmory.org-539f87db7ed9@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Dance
+CREATED:20261223T180927Z
+DESCRIPTION:Monthly DJ’d dance event! We are a diverse and inclusive com
+ munity of dancers united by our love of Swing dance. Balboa originated in 
+ Southern California in the 1930s\, and it’s danced to faster tempos than
+  Lindy Hop. You will need separate shoes for dancing. Leather or suede sol
+ es are perfect. Thanks! This event is FREE!\nDetails: https://artsatthearm
+ ory.org/events/gottabal-dance-22/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/gottabal-dance-22/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smut Slam
+DTSTART:20270106T003000Z
+DTEND:20270106T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20411-artsatthearmory.org-dc7261a2c189@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Literary Art
+CREATED:20261223T180927Z
+DESCRIPTION:What's a SMUT SLAM? I'm so glad you asked! It's a fast-paced s
+ torytelling open mic based on REAL life\, REAL lust\, REAL sex. Consenting
+  Slammers sign up on the night of to tell a 5-minute dirty story\, based o
+ n their real lives\, and a lucky 8-10 names will be drawn at random. A pan
+ el of celebrity judges will be on hand to evaluate your stories\, and best
+ ow the top three Slammers with a sack of sexy swag from Good Vibrations Ha
+ rvard Square .\nDetails: https://artsatthearmory.org/events/smut-slam-3-20
+ 26-09-01-2027-01-05/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/smut-slam-3-2026-09-01-2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Vortex Ecstatic Dance - Reset
+DTSTART:20270109T000000Z
+DTEND:20270109T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-19487-artsatthearmory.org-09d1d3fe24ef@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Dance,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Join us for an invitation to RESET — Release. Renew. Reawake
+ n. Get tickets now! $('#getTixButton').click(function() { fbq('track'\, 'P
+ urchase'\, {currency: "USD"\, value: 0.00})\; })\; A new year. A new begin
+ ning. What if instead of making another resolution\, you gave yourself per
+ mission to let go\, move freely\, and reconnect with the possibilities wit
+ hin you? Join us for a magical evening of ecstatic dance\, mystery\, conne
+ ction\, and transformation.\nDetails: https://artsatthearmory.org/events/v
+ ortex-ecstatic-dance-reset/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/vortex-ecstatic-dance-reset/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Nova Comedy Collective Presents: Nebula Night
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20429-artsatthearmory.org-8399ff692649@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Nova Comedy Collective presents Nebula Night\, featuring local
+  talent from Boston’s comedy\, music\, arts scene\, and beyond.\nDetails
+ : https://artsatthearmory.org/events/the-nova-comedy-collective-presents-n
+ ebula-night-2027-01-08/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-nova-comedy-collective-presents
+ -nebula-night-2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270109T150000Z
+DTEND:20270109T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20363-artsatthearmory.org-58037d211737@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-02-2027-01-09/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-02-2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yaiza Senent Valero Exhibit Reception
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20467-artsatthearmory.org-d67b87bc65f9@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Exhibit
+CREATED:20261223T180927Z
+DESCRIPTION:Join us at the Opening Reception for the new art exhibition by
+  Yaiza Senent. Artist Statement: This art collection seeks to embrace the 
+ beauty of the world around us. In an age when digitalization and artificia
+ l creation increasingly shape our lives\, this work invites us to return t
+ o the natural world\, to that which exists beyond any technological interv
+ ention. It is a reflection on the harmony and beauty inherent in life itse
+ lf.\nDetails: https://artsatthearmory.org/events/yaiza-senent-exhibit-rece
+ ption/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/yaiza-senent-exhibit-reception/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bill Blumenreich Presents Payne Lindsey
+DTSTART:20270113T233000Z
+DTEND:20270114T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20317-artsatthearmory.org-7737d0b42120@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Get tickets now! Payne Lindsey is a filmmaker and the creator 
+ and host of Up and Vanished\, the investigative podcast with more than 600
+  million downloads. His debut season brought national attention to the dis
+ appearance of Tara Grinstead\, with two arrests made as the series unfolde
+ d. A co-founder of Tenderfoot TV\, Lindsey is also known for Radio Rental
+ \, Atlanta Monster\, and High Strange. Originally from Atlanta\, he now ca
+ lls Boston home.\nDetails: https://artsatthearmory.org/events/bill-blumenr
+ eich-presents-payne-lindsey/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/bill-blumenreich-presents-payne-lin
+ dsey/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:POP Presents: New Jazz Underground Live
+DTSTART:20270114T233000Z
+DTEND:20270115T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20468-artsatthearmory.org-042f3178d12f@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Hard bop meets hip-hop\, up close. New Jazz Underground plays 
+ one night in the Boston area. At the 2025 Newport Jazz Festival\, Christia
+ n McBride introduced New Jazz Underground as “one of the hottest new gro
+ ups in all of jazz right now.” Get tickets now! $('#getTixButton').click
+ (function() { fbq('track'\, 'Purchase'\, {currency: "USD"\, value: 0.00})
+ \; })\; Bassist and composer Sebastian Rios\, saxophonist and vocalist Abd
+ ias Armenteros\, and drummer T.J.\nDetails: https://artsatthearmory.org/ev
+ ents/pop-presents-new-jazz-underground-live/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/pop-presents-new-jazz-underground-l
+ ive/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pub Sing
+DTSTART:20270115T000000Z
+DTEND:20270115T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20441-artsatthearmory.org-73da7dba7405@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Join in with chorus songs that are easy to learn and fun to si
+ ng\nDetails: https://artsatthearmory.org/events/pub-sing-6-2027-01-14/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/pub-sing-6-2027-01-14/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:IMPROV COMEDY: an evening of
+DTSTART:20270116T003000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20469-artsatthearmory.org-5c35848e1178@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:One evening. Four acts of IMPROV COMEDY Hosted by Chris & Zack
+ \nDetails: https://artsatthearmory.org/events/improv-comedy-an-evening-of-
+ 2027-01-15/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/improv-comedy-an-evening-of-2027-01
+ -15/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20423-artsatthearmory.org-8849c93fcaa3@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:The Passim Program Boston Celtic Music Festival (BCMFest) retu
+ rns to venues across Cambridge and Somerville. Now in its 24th year\, BCMF
+ est celebrates the rich traditions of Celtic music\, song\, and dance from
+  Greater Boston’s Irish\, Scottish\, Cape Breton\, and other Celtic comm
+ unities. Friday’s performance will feature the Scottish award winning Tr
+ aditional band\, Gnoss with Adam Hendey Band opening. Get tickets now!\nDe
+ tails: https://artsatthearmory.org/events/boston-celtic-music-festival/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/boston-celtic-music-festival/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270116T150000Z
+DTEND:20270116T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20364-artsatthearmory.org-7b9bd5d285d1@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-09-2027-01-16/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-09-2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Bowery Presents Jean-Michel Blais
+DTSTART:20270117T000000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20244-artsatthearmory.org-aa4824cae3b8@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:The Bowery Presents Jean-Michel Blais Get tickets! $('#getTixB
+ utton').click(function() { fbq('track'\, 'Purchase'\, {currency: "USD"\, v
+ alue: 0.00})\; })\; Doors open at 7:00 PM Show begins at 8:00 PM Arts at t
+ he Armory serves delicious locally sourced food and drink at the Performan
+ ce Hall bar when doors open (usually one hour before the show). Please arr
+ ive early to enjoy dinner and drinks before the event. The full menu can b
+ e viewed HERE.\nDetails: https://artsatthearmory.org/events/jean-michael-b
+ lais/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/jean-michael-blais/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cirque Us Benefit Show
+DTSTART:20270117T200000Z
+DTEND:20270117T213000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-18680-artsatthearmory.org-a6b648a76059@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Circus,Dance,Performance Hall,Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Cirque Us Benefit Show Get tickets now! $('#getTixButton').cli
+ ck(function() { fbq('track'\, 'Purchase'\, {currency: "USD"\, value: 0.00}
+ )\; })\; Come join Cirque Us for a night of high-flying fun! Featuring the
+  best circus artists from across the country\, Cirque Us cabarets are sure
+  to keep you on the edge of your seats. The next Cirque Us cabaret will se
+ rve as our 2027 benefit show to fundraise for our 2027 season.\nDetails: h
+ ttps://artsatthearmory.org/events/cirque-us/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/cirque-us/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cirque Us Benefit Show
+DTSTART:20270117T230000Z
+DTEND:20270118T003000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20424-artsatthearmory.org-8fa5d8ad7799@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Circus,Dance,Performance Hall,Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Cirque Us Benefit Show Get tickets now! $('#getTixButton').cli
+ ck(function() { fbq('track'\, 'Purchase'\, {currency: "USD"\, value: 0.00}
+ )\; })\; Come join Cirque Us for a night of high-flying fun! Featuring the
+  best circus artists from across the country\, Cirque Us cabarets are sure
+  to keep you on the edge of your seats. The next Cirque Us cabaret will se
+ rve as our 2027 benefit show to fundraise for our 2027 season.\nDetails: h
+ ttps://artsatthearmory.org/events/cirque-us-benefit-show/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/cirque-us-benefit-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atomic Comedy Indie Improv Night
+DTSTART:20270122T003000Z
+DTEND:20270122T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20453-artsatthearmory.org-1be23406fffd@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:An independently-produced\, monthly improv show featuring new 
+ and veteran local talent. Come see what’s blowing up!\nDetails: https://
+ artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-2027-01-21/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-
+ 2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270123T150000Z
+DTEND:20270123T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20365-artsatthearmory.org-d5a1c3b03a86@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-16-2027-01-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-16-2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Magic Show For Sports Fans: The Game Changing Magic Tour
+DTSTART:20270123T231500Z
+DTEND:20270124T014500Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20465-artsatthearmory.org-bb2ea081b0b2@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Comedy,Performance Hall,Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Experience The Fastest Growing Live Magic Show In The Country!
+  Get tickets now! $('#getTixButton').click(function() { fbq('track'\, 'Pur
+ chase'\, {currency: "USD"\, value: 0.00})\; })\; Fresh off of 3 World Tour
+ s as The Savannah Bananas Magician\, 70+ TV appearances (FOX\, NBC\, CBS\,
+  ESPN\, &amp\; more)\, and Off-Broadway Performances\, join award-winning 
+ magician (and massive sports fan) Jake Schwartz for high-octane and hilari
+ ous MAGIC - packed with sports-fandom inside jokes\, mind-blowing tricks\,
+  and a...\nDetails: https://artsatthearmory.org/events/the-game-changing-m
+ agic-tour/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-game-changing-magic-tour/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cutie Pie Comedy Presents | IUI: Improv Under the Influence
+DTSTART:20270124T003000Z
+DTEND:20270124T020000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20427-artsatthearmory.org-9a411569dcab@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Ever wondered how comedians performed after a few drinks\, or 
+ joints\, or maybe a combination of both? Well that specific and silly ques
+ tion is about to have an answer! Come on out to see Boston's brightest imp
+ rovisers dim a bulb (or two) at IUI: Improv Under the Influence. This come
+ dy improvisation event pits different teams\, and vastly different states 
+ of consciousness\, against one another. Only one can leave a winner\, so m
+ ake sure you come out and vote for your favorite lit team of the night!\nD
+ etails: https://artsatthearmory.org/events/cutie-pie-comedy-presents-iui-i
+ mprov-under-the-influence-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/cutie-pie-comedy-presents-iui-impro
+ v-under-the-influence-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lady Ray and Her Jazz Birds
+DTSTART:20270124T220000Z
+DTEND:20270125T000000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20224-artsatthearmory.org-5d4142717ea6@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Enjoy the sultry voice of Raynel Shepard\, aka Lady Ray\, with
+  her fabulous troupe of instrumentalists\, as she lends a unique interpret
+ ation to favorite jazz standards.\nDetails: https://artsatthearmory.org/ev
+ ents/lady-ray-and-her-jazz-birds-8/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/lady-ray-and-her-jazz-birds-8/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Moth: Boston StorySLAM: THREE'S A CROWD
+DTSTART:20270126T233000Z
+DTEND:20270127T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-15767-artsatthearmory.org-8edd17fb38f6@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Literary Art,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Five-minute stories about being the third wheel\, the other wo
+ man\, the mediator in a heated dispute\, the only child\, the trois in the
+  ménage. Sometimes it takes three to tango. Detail the dynamics of your t
+ hreesome…Snap\, Crackle and Pop or The Good\, The Bad and the Ugly? Stor
+ ies involving an isosceles\, Bermuda or percussive triangle also welcome
+ … Party on\, Polygon! Get tickets now!\nDetails: https://artsatthearmory
+ .org/events/the-moth-boston-storyslam-2027-01-26/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-moth-boston-storyslam-2027-01-2
+ 6/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Strummerville Ukulele Club
+DTSTART:20270127T233000Z
+DTEND:20270128T020000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20472-artsatthearmory.org-f10512115c3d@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Event Type,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Grab your uke and join us as we sing and strum the hits! All l
+ evels welcome\, from beginners to seasoned hands.\nDetails: https://artsat
+ thearmory.org/events/strummerville-2026-11-25-2026-12-23-2027-01-27/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/strummerville-2026-11-25-2026-12-23
+ -2027-01-27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270130T150000Z
+DTEND:20270130T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20366-artsatthearmory.org-2b28a64e5bf0@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-23-2027-01-30/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-23-2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Live Nation Presents Nurse Georgie Carroll
+DTSTART:20270131T000000Z
+DTEND:20270131T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20425-artsatthearmory.org-692097a3c619@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Comedy,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Back by (medical) demand – award-winning comedian\, bestsell
+ ing author\, and real-life nurse Georgie Carroll is scrubbing in for a mas
+ sive international tour with her wildly popular solo show\, Infectious. Ge
+ t tickets now! $('#getTixButton').click(function() { fbq('track'\, 'Purcha
+ se'\, {currency: "USD"\, value: 0.00})\; })\; Following her Britain’s Go
+ t Talent semi-finalist run and a string of sold-out shows for Sista Flo 2.
+ 0 (75\,000+ tickets sold)\, Georgie is ready to triage audiences across th
+ e globe...\nDetails: https://artsatthearmory.org/events/nurse-georgie-carr
+ oll/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/nurse-georgie-carroll/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free Movement Workshop with Boston Dance Theater
+DTSTART:20270131T180000Z
+DTEND:20270131T193000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20389-artsatthearmory.org-84f98246abea@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Dance,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Prior to the evening performance of Unfurling\, Boston Dance T
+ heater will lead a free movement workshop at 1:00pm in the Mezzanine area 
+ of the Performance Hall. Register now! $('#getTixButton').click(function()
+  { fbq('track'\, 'Purchase'\, {currency: "USD"\, value: 0.00})\; })\;\nDet
+ ails: https://artsatthearmory.org/events/dance-workshop-by-boston-dance-th
+ eater/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/dance-workshop-by-boston-dance-thea
+ ter/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arts at the Armory Spotlight Series Presents Boston Dance Theater
+DTSTART:20270131T220000Z
+DTEND:20270201T010000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20245-artsatthearmory.org-8ca8439bad8e@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Dance,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Boston Dance Theater presents their original contemporary piec
+ e\, "Unfurling\," an original\, nature-inspired dance performance to the S
+ potlight Series stage. Get tickets now! $('#getTixButton').click(function(
+ ) { fbq('track'\, 'Purchase'\, {currency: "USD"\, value: 0.00})\; })\; Unf
+ urling is a site-responsive performance created by the artists of Boston D
+ ance Theater in collaboration with visual artist Kim Radochia.\nDetails: h
+ ttps://artsatthearmory.org/events/spotlight-series-boston-dance-theater/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/spotlight-series-boston-dance-theat
+ er/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smut Slam
+DTSTART:20270203T003000Z
+DTEND:20270203T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20412-artsatthearmory.org-8ba26cfbb00e@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Literary Art
+CREATED:20261223T180927Z
+DESCRIPTION:What's a SMUT SLAM? I'm so glad you asked! It's a fast-paced s
+ torytelling open mic based on REAL life\, REAL lust\, REAL sex. Consenting
+  Slammers sign up on the night of to tell a 5-minute dirty story\, based o
+ n their real lives\, and a lucky 8-10 names will be drawn at random. A pan
+ el of celebrity judges will be on hand to evaluate your stories\, and best
+ ow the top three Slammers with a sack of sexy swag from Good Vibrations Ha
+ rvard Square .\nDetails: https://artsatthearmory.org/events/smut-slam-3-20
+ 26-09-01-2027-01-05-2027-02-02/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/smut-slam-3-2026-09-01-2027-01-05-2
+ 027-02-02/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270206T150000Z
+DTEND:20270206T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20367-artsatthearmory.org-9365da1b1ad1@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-30-2027-02-06/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-30-2027-02-06/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston miniFEST
+DTSTART:20270206T221500Z
+DTEND:20270207T040000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20409-artsatthearmory.org-7a2bc6ff6e07@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Community,Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Bridging The Music Presents: Boston miniFEST! Bridging The Mus
+ ic is headed to Massachusetts for an evening of music\, art &amp\; communi
+ ty in a festival-style atmosphere! Come support top-notch local and tourin
+ g acts\, visual artists and more! Get tickets now!\nDetails: https://artsa
+ tthearmory.org/events/boston-minifest/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/boston-minifest/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pub Sing
+DTSTART:20270212T000000Z
+DTEND:20270212T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20442-artsatthearmory.org-bd74246f79bf@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Join in with chorus songs that are easy to learn and fun to si
+ ng\nDetails: https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027
+ -02-11/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027-02-11/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Arts at the Armory Spotlight Series Presents Blind Boys of Alabama
+DTSTART:20270213T000000Z
+DTEND:20270213T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-17646-artsatthearmory.org-9a4a417d2b08@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:6x Grammy Winners return to Somerville\, celebrating Stevie Wo
+ nder’s “Songs in the Key of Life” Get tickets now! Arts at the Armor
+ y is thrilled to welcome back gospel legends Blind Boys of Alabama to the 
+ Spotlight Series on Friday\, February 12\, 2027. This special presentation
+  pairs many of Stevie Wonder’s classic songs with beloved selections fro
+ m the Blind Boys’ own celebrated repertoire\, blending gospel\, soul\, a
+ nd Americana in a joyful performance that honors both musical legacies.\nD
+ etails: https://artsatthearmory.org/events/spotlight-series-blind-boys-of-
+ alabama/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/spotlight-series-blind-boys-of-alab
+ ama/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Nova Comedy Collective Presents: Nebula Night
+DTSTART:20270213T010000Z
+DTEND:20270213T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20430-artsatthearmory.org-83f69d49c687@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Nova Comedy Collective presents Nebula Night\, featuring local
+  talent from Boston’s comedy\, music\, arts scene\, and beyond.\nDetails
+ : https://artsatthearmory.org/events/the-nova-comedy-collective-presents-n
+ ebula-night-2027-01-08-2027-02-12/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-nova-comedy-collective-presents
+ -nebula-night-2027-01-08-2027-02-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270213T150000Z
+DTEND:20270213T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20368-artsatthearmory.org-c96b2cfd3af6@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-06-2027-02-13/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-06-2027-02-13/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GottaBal! Dance
+DTSTART:20270214T210000Z
+DTEND:20270215T010000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20403-artsatthearmory.org-19f8543bcf5f@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Dance
+CREATED:20261223T180927Z
+DESCRIPTION:Monthly DJ’d dance event! We are a diverse and inclusive com
+ munity of dancers united by our love of Swing dance. Balboa originated in 
+ Southern California in the 1930s\, and it’s danced to faster tempos than
+  Lindy Hop. You will need separate shoes for dancing. Leather or suede sol
+ es are perfect. Thanks! This event is FREE!\nDetails: https://artsatthearm
+ ory.org/events/gottabal-dance-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/gottabal-dance-23/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atomic Comedy Indie Improv Night
+DTSTART:20270219T003000Z
+DTEND:20270219T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20454-artsatthearmory.org-7743dee3e212@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:An independently-produced\, monthly improv show featuring new 
+ and veteran local talent. Come see what’s blowing up!\nDetails: https://
+ artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-2027-01-21-2
+ 027-02-18/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-
+ 2027-01-21-2027-02-18/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270220T150000Z
+DTEND:20270220T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20369-artsatthearmory.org-72d09f90c635@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-13-2027-02-20/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-13-2027-02-20/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SOLD OUT] MassConcerts Presents Dan and Peggy Reeder
+DTSTART:20270221T000000Z
+DTEND:20270221T033000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20426-artsatthearmory.org-146090767c04@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nThis show is SOLD OUT! Dan and Peggy Reeder on tour
+  with Christian Lee Hutson Get tickets now! Doors open at 7:00 PM Show beg
+ ins at 8:00 PM Arts at the Armory serves delicious locally sourced food an
+ d drink at the Performance Hall bar when doors open (usually one hour befo
+ re the show). Please arrive early to enjoy dinner and drinks before the ev
+ ent. The full menu can be viewed HERE. Check out Parking/Directions and FA
+ Qs for more information about our venue.\nDetails: https://artsatthearmory
+ .org/events/massconcerts-presents-dan-and-peggy-reeder/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/massconcerts-presents-dan-and-peggy
+ -reeder/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Moth: Boston StorySLAM
+DTSTART:20270223T233000Z
+DTEND:20270224T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-15768-artsatthearmory.org-3a21184150b1@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Literary Art,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Join us the fourth Tuesday of each month for the Boston Moth S
+ torySLAM! This community-focused\, open-mic storytelling competition is op
+ en to anyone can share a story on the night’s theme (changes every month
+ ). Get tickets now! $('#getTixButton').click(function() { fbq('track'\, 'P
+ urchase'\, {currency: "USD"\, value: 0.00})\; })\; 6:30pm Doors Open | 7:3
+ 0pm Stories Begin *Seating is not guaranteed and is available on a first-c
+ ome\, first-served basis.\nDetails: https://artsatthearmory.org/events/the
+ -moth-boston-storyslam-2027-02-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-moth-boston-storyslam-2027-02-2
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Strummerville Ukulele Club
+DTSTART:20270224T233000Z
+DTEND:20270225T020000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20473-artsatthearmory.org-43f6a202ffd8@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Event Type,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Grab your uke and join us as we sing and strum the hits! All l
+ evels welcome\, from beginners to seasoned hands.\nDetails: https://artsat
+ thearmory.org/events/strummerville-2026-11-25-2026-12-23-2027-01-27-2027-0
+ 2-24/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/strummerville-2026-11-25-2026-12-23
+ -2027-01-27-2027-02-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270227T150000Z
+DTEND:20270227T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20370-artsatthearmory.org-202e1eca69ac@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-20-2027-02-27/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-20-2027-02-27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smut Slam
+DTSTART:20270303T003000Z
+DTEND:20270303T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20413-artsatthearmory.org-cd031bbbf18c@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Literary Art
+CREATED:20261223T180927Z
+DESCRIPTION:What's a SMUT SLAM? I'm so glad you asked! It's a fast-paced s
+ torytelling open mic based on REAL life\, REAL lust\, REAL sex. Consenting
+  Slammers sign up on the night of to tell a 5-minute dirty story\, based o
+ n their real lives\, and a lucky 8-10 names will be drawn at random. A pan
+ el of celebrity judges will be on hand to evaluate your stories\, and best
+ ow the top three Slammers with a sack of sexy swag from Good Vibrations Ha
+ rvard Square .\nDetails: https://artsatthearmory.org/events/smut-slam-3-20
+ 26-09-01-2027-01-05-2027-02-02-2027-03-02/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/smut-slam-3-2026-09-01-2027-01-05-2
+ 027-02-02-2027-03-02/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270306T150000Z
+DTEND:20270306T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20371-artsatthearmory.org-7d7b9c0027d7@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-27-2027-03-06/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-27-2027-03-06/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bill Blumenreich Presents Brains On Live: Your Brain is Magic
+DTSTART:20270306T233000Z
+DTEND:20270307T020000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20484-artsatthearmory.org-2343f61e607d@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Comedy,Education,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Brains On is hitting the road with a hilarious science-themed 
+ show that takes the audience on an adventure through our brains. Molly Blo
+ om\, Marc Sanchez\, and Sanden Totten will be there with magic tricks\, da
+ nce moves\, out-of-body experiences\, mystery sounds\, and even a game sho
+ w! All the while\, kids (and their grown-ups) learn how our brains take a 
+ handful of signals from the eyes and ears and turn them into a vibrant pic
+ ture of the world. This is a kid-friendly show! Get tickets now!\nDetails:
+  https://artsatthearmory.org/events/bill-blumenreich-presents-brains-on-li
+ ve-your-brain-is-magic/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/bill-blumenreich-presents-brains-on
+ -live-your-brain-is-magic/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GottaBal! Dance
+DTSTART:20270307T210000Z
+DTEND:20270308T010000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20404-artsatthearmory.org-7866c7f6ca48@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Dance
+CREATED:20261223T180927Z
+DESCRIPTION:Monthly DJ’d dance event! We are a diverse and inclusive com
+ munity of dancers united by our love of Swing dance. Balboa originated in 
+ Southern California in the 1930s\, and it’s danced to faster tempos than
+  Lindy Hop. You will need separate shoes for dancing. Leather or suede sol
+ es are perfect. Thanks! This event is FREE!\nDetails: https://artsatthearm
+ ory.org/events/gottabal-dance-24/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/gottabal-dance-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pub Sing
+DTSTART:20270312T000000Z
+DTEND:20270312T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20443-artsatthearmory.org-e5c2ff377d32@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Join in with chorus songs that are easy to learn and fun to si
+ ng\nDetails: https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027
+ -02-11-2027-03-11/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027-02-11-20
+ 27-03-11/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bill Blumenreich Presents Mike Rice
+DTSTART:20270312T233000Z
+DTEND:20270313T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20485-artsatthearmory.org-7ade27867318@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Comedy,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:There's a cruelty to Mike Rice\, a wickedness. In this show Mi
+ ke talks about doing psychedelics with his brother\, an entanglement with 
+ a Spanish Sausage Dog named Nino\, and many other such rotten adventures. 
+ Get tickets now! $('#getTixButton').click(function() { fbq('track'\, 'Purc
+ hase'\, {currency: "USD"\, value: 0.00})\; })\; Mike Rice regularly headli
+ nes clubs around the UK and Ireland\, has performed stand-up comedy twice 
+ on Irish National television (RTE) as Part of ‘The Ray Darcy Show’ (De
+ c...\nDetails: https://artsatthearmory.org/events/bill-blumenreich-present
+ s-mike-rice/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/bill-blumenreich-presents-mike-rice
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Nova Comedy Collective Presents: Nebula Night
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20431-artsatthearmory.org-296066ff4c62@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Nova Comedy Collective presents Nebula Night\, featuring local
+  talent from Boston’s comedy\, music\, arts scene\, and beyond.\nDetails
+ : https://artsatthearmory.org/events/the-nova-comedy-collective-presents-n
+ ebula-night-2027-01-08-2027-02-12-2027-03-12/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-nova-comedy-collective-presents
+ -nebula-night-2027-01-08-2027-02-12-2027-03-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270313T150000Z
+DTEND:20270313T180000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20372-artsatthearmory.org-3d73478824f2@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-06-2027-03-13/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-06-2027-03-13/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MassConcerts Presents Valencia Grace
+DTSTART:20270316T230000Z
+DTEND:20270317T023000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20188-artsatthearmory.org-207a5c738e2e@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Music,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Get tickets now! Doors open at 7:00 PM Show begins at 8:00 PM 
+ VALENCIA GRACE is a British-born\, transatlantic-raised artist redefining 
+ modern pop through a dark\, theatrical lens. As an independent artist\, Va
+ lencia has entered a bold new creative chapter\, collaborating with produc
+ er CJ Baran (MARINA\, Melanie Martinez\, Nessa Barrett) to craft a sound t
+ hat fuses noir-inspired storytelling\, synth-driven dance production\, and
+  an operatic edge.\nDetails: https://artsatthearmory.org/events/massconcer
+ ts-presents-valencia-grace/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/massconcerts-presents-valencia-grac
+ e/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atomic Comedy Indie Improv Night
+DTSTART:20270318T233000Z
+DTEND:20270319T013000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20455-artsatthearmory.org-2f250e23b87e@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:An independently-produced\, monthly improv show featuring new 
+ and veteran local talent. Come see what’s blowing up!\nDetails: https://
+ artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-2027-01-21-2
+ 027-02-18-2027-03-18/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-
+ 2027-01-21-2027-02-18-2027-03-18/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270320T140000Z
+DTEND:20270320T170000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20373-artsatthearmory.org-ab05870e8d82@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-13-2027-03-20/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-13-2027-03-20/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Moth: Boston StorySLAM
+DTSTART:20270323T223000Z
+DTEND:20270324T013000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-15769-artsatthearmory.org-5eee42f58a2a@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Literary Art,Performance Hall
+CREATED:20261223T180927Z
+DESCRIPTION:Join us the fourth Tuesday of each month for the Boston Moth S
+ torySLAM! This community-focused\, open-mic storytelling competition is op
+ en to anyone can share a story on the night’s theme (changes every month
+ ). Get tickets now! $('#getTixButton').click(function() { fbq('track'\, 'P
+ urchase'\, {currency: "USD"\, value: 0.00})\; })\; 6:30pm Doors Open | 7:3
+ 0pm Stories Begin *Seating is not guaranteed and is available on a first-c
+ ome\, first-served basis.\nDetails: https://artsatthearmory.org/events/the
+ -moth-boston-storyslam-2027-03-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-moth-boston-storyslam-2027-03-2
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Strummerville Ukulele Club
+DTSTART:20270324T223000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20474-artsatthearmory.org-a6ac9742c9d6@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Event Type,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Grab your uke and join us as we sing and strum the hits! All l
+ evels welcome\, from beginners to seasoned hands.\nDetails: https://artsat
+ thearmory.org/events/strummerville-2026-11-25-2026-12-23-2027-01-27-2027-0
+ 2-24-2027-03-24/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/strummerville-2026-11-25-2026-12-23
+ -2027-01-27-2027-02-24-2027-03-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270327T140000Z
+DTEND:20270327T170000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20374-artsatthearmory.org-ea9f41efc883@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-20-2027-03-27/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-20-2027-03-27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270403T140000Z
+DTEND:20270403T170000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20375-artsatthearmory.org-3b4e72f7da64@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-27-2027-04-03/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-27-2027-04-03/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Smut Slam
+DTSTART:20270406T233000Z
+DTEND:20270407T013000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20414-artsatthearmory.org-2e7999746a23@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Literary Art
+CREATED:20261223T180927Z
+DESCRIPTION:What's a SMUT SLAM? I'm so glad you asked! It's a fast-paced s
+ torytelling open mic based on REAL life\, REAL lust\, REAL sex. Consenting
+  Slammers sign up on the night of to tell a 5-minute dirty story\, based o
+ n their real lives\, and a lucky 8-10 names will be drawn at random. A pan
+ el of celebrity judges will be on hand to evaluate your stories\, and best
+ ow the top three Slammers with a sack of sexy swag from Good Vibrations Ha
+ rvard Square .\nDetails: https://artsatthearmory.org/events/smut-slam-3-20
+ 26-09-01-2027-01-05-2027-02-02-2027-03-02-2027-04-06/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/smut-slam-3-2026-09-01-2027-01-05-2
+ 027-02-02-2027-03-02-2027-04-06/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:OLD GODS OF APPALACHIA: VOICES IN THE DARK
+DTSTART:20270407T223000Z
+DTEND:20270408T010000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20466-artsatthearmory.org-91039ba0207d@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Performance Hall,Podcast
+CREATED:20261223T180927Z
+DESCRIPTION:Get tickets now! $('#getTixButton').click(function() { fbq('tr
+ ack'\, 'Purchase'\, {currency: "USD"\, value: 0.00})\; })\; Old Gods of Ap
+ palachia is an award-winning and critically-acclaimed audio drama podcast 
+ produced by Asheville\, NC based DeepNerd Media. Old Gods of Appalachia wa
+ s the first professional podcast nominated for a World Fantasy Award in 20
+ 22\, has received numerous Audioverse Awards\, and won Best Overall Podcas
+ t in the 2021 DiscoverPod Awards.\nDetails: https://artsatthearmory.org/ev
+ ents/old-gods-of-appalachia-voices-in-the-dark/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/old-gods-of-appalachia-voices-in-th
+ e-dark/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pub Sing
+DTSTART:20270408T230000Z
+DTEND:20270409T020000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20444-artsatthearmory.org-27b7ccdc32fb@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Join in with chorus songs that are easy to learn and fun to si
+ ng\nDetails: https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027
+ -02-11-2027-03-11-2027-04-08/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027-02-11-20
+ 27-03-11-2027-04-08/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Nova Comedy Collective Presents: Nebula Night
+DTSTART:20270410T000000Z
+DTEND:20270410T020000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20432-artsatthearmory.org-6a48bab6005c@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Nova Comedy Collective presents Nebula Night\, featuring local
+  talent from Boston’s comedy\, music\, arts scene\, and beyond.\nDetails
+ : https://artsatthearmory.org/events/the-nova-comedy-collective-presents-n
+ ebula-night-2027-01-08-2027-02-12-2027-03-12-2027-04-09/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/the-nova-comedy-collective-presents
+ -nebula-night-2027-01-08-2027-02-12-2027-03-12-2027-04-09/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270410T140000Z
+DTEND:20270410T170000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20376-artsatthearmory.org-1655be2848bf@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-03-2027-04-10/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-03-2027-04-10/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atomic Comedy Indie Improv Night
+DTSTART:20270415T233000Z
+DTEND:20270416T013000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20456-artsatthearmory.org-d6bf7da4b322@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:An independently-produced\, monthly improv show featuring new 
+ and veteran local talent. Come see what’s blowing up!\nDetails: https://
+ artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-2027-01-21-2
+ 027-02-18-2027-03-18-2027-04-15/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/atomic-comedy-indie-improv-night-2-
+ 2027-01-21-2027-02-18-2027-03-18-2027-04-15/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rick & Friends
+DTSTART:20270417T140000Z
+DTEND:20270417T170000Z
+DTSTAMP:20261223T180927Z
+UID:arts-at-the-armory-s-20377-artsatthearmory.org-710aa6a35c0e@show-aggre
+ gator
+SEQUENCE:0
+CATEGORIES:Cafe,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Dave\, Ben & Rick play music at the Somerville Armory Cafe Sat
+ urdays from 10 am - 1 pm!\nDetails: https://artsatthearmory.org/events/ric
+ k-friends-3-2026-04-18-2026-04-25-2026-05-02-2026-05-09-2026-05-16-2026-05
+ -23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026
+ -07-11-2026-07-18-2026-07-25-2026-0-10-2027-04-17/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Arts at the Armory\, 191 Highland Ave\, Somerville\, MA 02143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
+ 5-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-0
+ 6-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-202
+ 6-0-10-2027-04-17/
+END:VEVENT
+END:VCALENDAR

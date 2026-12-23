@@ -1,0 +1,2496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Comedy Studio, 5 John F. Kennedy St, Ca
+ mbridge, MA 02138.
+NAME:The Comedy Studio
+X-WR-CALNAME:The Comedy Studio
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/comedy-studio.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Wednesday's Rising Stars Showcase
+DTSTART:20261224T003000Z
+DTEND:20261224T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7bb766034749cdef@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. The Comedy Studio
+  has long been the launchpad for fresh talent\, sending comedians to natio
+ nal stages and beyond. Now\, we’re taking things to the next level! Catc
+ h a lineup of Boston’s rising stars—future headliners delivering a nig
+ ht of unforgettable laughs. You’ll see comics who’ve appeared on HBO\,
+  Netflix\, late-night TV\, and more right before they blow up.\nTickets: h
+ ttps://www.thecomedystudio.com/checkout/5861ddbb-1e28-4f84-9902-7beddf7cf5
+ ea
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/5861ddbb-1e28-4f84-9902-7bedd
+ f7cf5ea
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Chosen Show w/ host Dan Crohn
+DTSTART:20261224T230000Z
+DTEND:20261225T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9989bd0be592b9e0@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $50\n18+ w/ 2-Item Suggested Minimum. Doors at 5pm / Sh
+ ow at 6pm. Please Arrive Early to Guarantee Seating and Food. Dan Crohn ho
+ sts the chosen few for a night of comedy and Chinese food on Christmas Eve
+ ! Come Join us for a Christmas Eve with laughter\, friends and food (veget
+ arian options as well) from The Hong Kong. It's a Comedy Studio tradition!
+ \nTickets: https://www.thecomedystudio.com/checkout/5cda0126-4cc4-4d8c-98b
+ f-90200e9e5799
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/5cda0126-4cc4-4d8c-98bf-90200
+ e9e5799
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20261227T001500Z
+DTEND:20261227T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-ee5cd4cfc830f3c5@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $26\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Get ready for a night of laughs at Comedy Gold\, 
+ where some of the best comedic talent around Boston and beyond takes the s
+ tage. This show features a lineup of seasoned stand-up comedians\, each wi
+ th a unique style and perspective. From clever one-liners to outrageous st
+ ories\, Comedy Gold promises an evening full of sharp wit and belly laughs
+ .\nTickets: https://www.thecomedystudio.com/checkout/224ba776-2fe3-43f0-84
+ 07-b5f1aacffcc5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/224ba776-2fe3-43f0-8407-b5f1a
+ acffcc5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Night
+DTSTART:20261227T023000Z
+DTEND:20261227T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-76874f1e40f697e5@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $26\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Night Show is the definitive lat
+ e-night comedy experience in Boston\, where the jokes are as fresh as the 
+ craft cocktails. Featuring a new\, uncensored lineup of the city's sharpes
+ t stand-up and sketch comics each week\, we specialize in the kind of high
+ -energy\, no-holds-barred comedy that only comes out after dark.\nTickets:
+  https://www.thecomedystudio.com/checkout/62bd0695-3a4c-4038-80dc-f31206ee
+ 6501
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/62bd0695-3a4c-4038-80dc-f3120
+ 6ee6501
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Let's Not Die: A Live D&D Comedy Performance
+DTSTART:20261227T190000Z
+DTEND:20261227T203000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-1cf2b9d882a8e5f1@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10 – $20\nAll Ages w/ 2-Item Suggested Minimum. Live
+  Dungeons & Dragons with comedians! Tess Dion\, the game master\, will gui
+ de comedians through a one-shot. This one-shot takes place in Cambridge\, 
+ that is home to a hidden realm of magic\, where the extraordinary coexists
+  with the ordinary. Come and experience this live game\, and perhaps\, giv
+ e (polite or funny) advice or just enjoy the afternoon watching the highs
+ \, lows and see how they avoid certain death with a beverage and snack in 
+ your hand!\nTickets: https://www.thecomedystudio.com/checkout/bb7bdccb-3ed
+ 2-43b0-9ff7-09320819e827
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/bb7bdccb-3ed2-43b0-9ff7-09320
+ 819e827
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaboom! Comedy & Variety
+DTSTART:20261228T000000Z
+DTEND:20261228T013000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-fd4fec276995c098@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $26\n18+ w/ 2-Item Suggested Minimum. Enjoy jaw
+ -dropping performances\, astonishing physical feats\, and laugh out loud c
+ omedy- it’s a nite you won’t forget! You’ll marvel at extraordinary 
+ talents you’d expect to find in Vegas\, not anywhere near here! Many sea
+ ts are within an arm’s reach of these death-defying performers\, but rea
+ ch for them\, or you could end up with an acrobat in your Scorpion bowl! P
+ ut on by globe trotting performers Alex Feldman & Colin Campbell.\nTickets
+ : https://www.thecomedystudio.com/checkout/192e1f59-3c2d-4938-8bf1-7b390f9
+ 63cce
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/192e1f59-3c2d-4938-8bf1-7b390
+ f963cce
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: The New Year's Eve Comedy Showcase
+DTSTART:20270101T003000Z
+DTEND:20270101T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-d7a5b194d72daf1f@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35\n18+ w/ 2-Item Suggested Minimum. Get ready for a n
+ ight of laughs at The New Year's Eve Comedy Show\, where some of the best 
+ comedic talent around Boston and beyond takes the stage for a special NYE 
+ showcase. This show features a lineup of seasoned stand-up comedians\, eac
+ h with a unique style and perspective. From clever one-liners to outrageou
+ s stories\, This show promises an evening full of sharp wit and belly laug
+ hs.\nTickets: https://www.thecomedystudio.com/checkout/9a93ac7f-d726-4cc1-
+ a6c4-aa9d4d532015
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/9a93ac7f-d726-4cc1-a6c4-aa9d4
+ d532015
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: The New Year's Eve Comedy Showcase
+DTSTART:20270101T030000Z
+DTEND:20270101T043000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-d41848ab22a880ef@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35\n18+ w/ 2-Item Suggested Minimum. Get ready for a n
+ ight of laughs at The New Year's Eve Comedy Show\, where some of the best 
+ comedic talent around Boston and beyond takes the stage for a special NYE 
+ showcase. This show features a lineup of seasoned stand-up comedians\, eac
+ h with a unique style and perspective. From clever one-liners to outrageou
+ s stories\, This show promises an evening full of sharp wit and belly laug
+ hs.\nTickets: https://www.thecomedystudio.com/checkout/7a5fa968-3f38-4910-
+ bf75-192e8d5109b6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/7a5fa968-3f38-4910-bf75-192e8
+ d5109b6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: 100 First Jokes
+DTSTART:20270102T010000Z
+DTEND:20270102T023000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-d12c8341cb0a072e@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 7pm / Sh
+ ow at 8pm. Please Arrive Early to Guarantee Seating. Join us on January 1s
+ t\, 8pm for The Comedy Studio's annual 100 First Jokes hosted by Brieana W
+ oodward. Yep\, 100 comics come out to tell their first new joke of 2027. I
+ t's always a blast and you never know what you'll hear to start of the new
+  year. The Bar Our Bar opens 1 hour before early shows and 20 minutes befo
+ re late shows. So come early and grab a drink with us!\nTickets: https://w
+ ww.thecomedystudio.com/checkout/b59d74c3-24a7-426c-8e95-5695ea5483d4
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b59d74c3-24a7-426c-8e95-5695e
+ a5483d4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270103T001500Z
+DTEND:20270103T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7735ef0b1281d655@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/1333ecc4-58b5-4cf6-a
+ 286-cfff1a24c830
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/1333ecc4-58b5-4cf6-a286-cfff1
+ a24c830
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Show
+DTSTART:20270103T023000Z
+DTEND:20270103T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f00d181e3c38d607@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Show is the definitive late-nigh
+ t comedy experience in Boston\, where the jokes are as fresh as the craft 
+ cocktails. Featuring a new\, uncensored lineup of the city's sharpest stan
+ d-up comics that specialize in the kind of high-energy\, no-holds-barred c
+ omedy that only comes out after dark. It’s loose\, it’s loud\, and it
+ ’s the perfect way to finish your night with a laugh-induced ab workout.
+ \nTickets: https://www.thecomedystudio.com/checkout/543aac16-8f14-407c-b2e
+ a-d93099cf10e6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/543aac16-8f14-407c-b2ea-d9309
+ 9cf10e6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Dan Crohn
+DTSTART:20270103T230000Z
+DTEND:20270104T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-d4095b829ae06ebf@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a weekly headliner. 
+ So grab a drink\, a snack\, settle in\, and let the best comedians in the 
+ city deliver the perfect end to your weekend. No Sunday Scaries Here! Dan 
+ Crohn was named one of the top 100 comics for Season 9 of Last Comic Stand
+ ing.\nTickets: https://www.thecomedystudio.com/checkout/e1b7c69a-aaf5-4849
+ -912b-9a300fce8e8d
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/e1b7c69a-aaf5-4849-912b-9a300
+ fce8e8d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wednesday's Rising Stars Comedy Showcase
+DTSTART:20270107T003000Z
+DTEND:20270107T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-315546b528302295@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. PLease Arrive Early to Guarantee Seating. The Comedy Studio
+  has long been the launchpad for fresh talent\, sending comedians to natio
+ nal stages and beyond. Now\, we’re taking things to the next level! Catc
+ h a lineup of Boston’s rising stars—future headliners delivering a nig
+ ht of unforgettable laughs. You’ll see comics who’ve appeared on HBO\,
+  Netflix\, late-night TV\, and more right before they blow up.\nTickets: h
+ ttps://www.thecomedystudio.com/checkout/7bfab7cc-404a-49d8-872a-bbbb79d7b8
+ 54
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/7bfab7cc-404a-49d8-872a-bbbb7
+ 9d7b854
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Certified Fresh Comedy
+DTSTART:20270108T003000Z
+DTEND:20270108T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-ebdd1e747df5835a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm. P
+ lease Arrive Early to Guarantee Seating. Certified Fresh \, lovingly curat
+ ed by Jeff Zamaria ( LFM Comedy ) takes place every Thursday and showcases
+  a dynamic mix of Boston’s emerging talent and seasoned comedians. Wheth
+ er discovering new faces or catching a set from someone on the verge of st
+ ardom\, the night promises laughter from start to finish.\nTickets: https:
+ //www.thecomedystudio.com/checkout/71dc76ac-a4ca-4b11-905a-802213464331
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/71dc76ac-a4ca-4b11-905a-80221
+ 3464331
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Roast Battle Boston w/ hosts Logan O'Brien & Katy Co
+ ughlin
+DTSTART:20270108T023000Z
+DTEND:20270108T033000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-08d233bb37a11c61@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Join hosts Logan O'Brien and Katy Coughlin as some of Boston
+ ’s best comedians come together for a head-to-head roast battle. Come\, 
+ watch friends become enemies for the night in a hilarious verbal sparring 
+ match. The audience is part of the fun\, as you’ll help us decide who th
+ e winner of each battle is. Bring your friends and you thick skin. It's go
+ nna be a good old fashioned comedy battle.\nTickets: https://www.thecomedy
+ studio.com/checkout/31749c31-b656-40f0-8a1a-912de78cadd4
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/31749c31-b656-40f0-8a1a-912de
+ 78cadd4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270109T001500Z
+DTEND:20270109T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-04a242444a1ab8e8@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/b2aac873-15f0-4962-b
+ 992-810fcd5b5112
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b2aac873-15f0-4962-b992-810fc
+ d5b5112
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Show
+DTSTART:20270109T023000Z
+DTEND:20270109T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-e20a088b40ddac69@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Show is the definitive late-nigh
+ t comedy experience in Boston\, where the jokes are as fresh as the craft 
+ cocktails. Featuring a new\, uncensored lineup of the city's sharpest stan
+ d-up comics that specialize in the kind of high-energy\, no-holds-barred c
+ omedy that only comes out after dark. It’s loose\, it’s loud\, and it
+ ’s the perfect way to finish your night with a laugh-induced ab workout.
+ \nTickets: https://www.thecomedystudio.com/checkout/aff251d2-74ad-48e3-8e7
+ 2-5e0620b7c0b8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/aff251d2-74ad-48e3-8e72-5e062
+ 0b7c0b8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270110T001500Z
+DTEND:20270110T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-54c99adc37de409a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/30baa5d9-75a8-4530-a
+ f00-c1c761fda8d6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/30baa5d9-75a8-4530-af00-c1c76
+ 1fda8d6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Show
+DTSTART:20270110T023000Z
+DTEND:20270110T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-bfe6afe26deef254@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Show is the definitive late-nigh
+ t comedy experience in Boston\, where the jokes are as fresh as the craft 
+ cocktails. Featuring a new\, uncensored lineup of the city's sharpest stan
+ d-up comics that specialize in the kind of high-energy\, no-holds-barred c
+ omedy that only comes out after dark. It’s loose\, it’s loud\, and it
+ ’s the perfect way to finish your night with a laugh-induced ab workout.
+ \nTickets: https://www.thecomedystudio.com/checkout/29d8d94f-7e30-42b2-a4c
+ 5-22103748e7aa
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/29d8d94f-7e30-42b2-a4c5-22103
+ 748e7aa
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Brian Longwell
+DTSTART:20270110T230000Z
+DTEND:20270111T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-c1627675c9199e60@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a different weekly h
+ eadliner. So grab a drink\, a snack\, settle in\, and let the best comedia
+ ns in the city deliver the perfect end to your weekend. No Sunday Scaries 
+ Here!\nTickets: https://www.thecomedystudio.com/checkout/601fc614-00dc-47c
+ f-bedf-7c6a9214167d
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/601fc614-00dc-47cf-bedf-7c6a9
+ 214167d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Liam McGurk
+DTSTART:20270114T003000Z
+DTEND:20270114T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-09c745daa6656d14@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Liam McGurk lives
+  in Boston (technically Everett)\, Massachusetts\, and has been doing come
+ dy for as long as he can remember. His first bit was holding a Wiffle Ball
+  bat upside down when he was three at a family gathering. That was the fir
+ st time he remembers getting yuks. In 2019\, he won Laugh Boston’s Funni
+ est comedian in Massachusetts. In 2025 he won the Boston Comedy Festival.
+ \nTickets: https://www.thecomedystudio.com/checkout/626d433d-1cc8-46d5-ae8
+ f-21e134eece89
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/626d433d-1cc8-46d5-ae8f-21e13
+ 4eece89
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Nick Youssef
+DTSTART:20270115T003000Z
+DTEND:20270115T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-e267ac9792b43be4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Nick Youssef is a LA/NY based comedian\, writer\,
+  actor and host of The According To Nick Youssef podcast. Nick’s comedy 
+ has been featured on Hulu\, NBCs Last Call\, @Midnight\, Viceland’s ‘F
+ unny How?’ and podcasts such as The Joe Rogan Experience and WTF with Ma
+ rc Maron. Nick's first two standup albums debuted in the top 5 of the Appl
+ e comedy charts and are obnoxiously available on vinyl.\nTickets: https://
+ www.thecomedystudio.com/checkout/d9f32e0b-ac86-4cba-818d-1311f2b23634
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/d9f32e0b-ac86-4cba-818d-1311f
+ 2b23634
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270116T001500Z
+DTEND:20270116T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-1cbdf817bc6aef10@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/d02b00f7-e73b-4dd5-9
+ 3f1-207fc5a0e554
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/d02b00f7-e73b-4dd5-93f1-207fc
+ 5a0e554
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Show
+DTSTART:20270116T023000Z
+DTEND:20270116T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f922b39f17fb6c06@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Show is the definitive late-nigh
+ t comedy experience in Boston\, where the jokes are as fresh as the craft 
+ cocktails. Featuring a new\, uncensored lineup of the city's sharpest stan
+ d-up comics that specialize in the kind of high-energy\, no-holds-barred c
+ omedy that only comes out after dark. It’s loose\, it’s loud\, and it
+ ’s the perfect way to finish your night with a laugh-induced ab workout.
+ \nTickets: https://www.thecomedystudio.com/checkout/d5896112-c74c-444b-a6e
+ f-ad920d8bce00
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/d5896112-c74c-444b-a6ef-ad920
+ d8bce00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270117T001500Z
+DTEND:20270117T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-6f06626dfefb9bb1@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/c2efb414-62fb-4758-9
+ 92b-78f93d0d5b83
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/c2efb414-62fb-4758-992b-78f93
+ d0d5b83
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Carmen Lagala
+DTSTART:20270117T023000Z
+DTEND:20270117T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-150518fef5ecd597@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Carmen Lagala is a whimsical ADHD–laden punchline tornado. 
+ Spinning toward unspoken truths\, her comedy is a tea of confessions steep
+ ed overnight with equal notes of gritty New York City (home for 12 years) 
+ and sweet Vermont maple (born and raised).\nTickets: https://www.thecomedy
+ studio.com/checkout/a4a79427-75fd-4c00-bbaf-8a09b8ac003c
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/a4a79427-75fd-4c00-bbaf-8a09b
+ 8ac003c
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS & Blonde Medicine present: Andrew Mayer's Live Special Taping
+DTSTART:20270117T230000Z
+DTEND:20270118T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-84f24fc76c74f02d@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 5pm / Sh
+ ow at 6pm. Please Arrive Early to Guarantee Seating. Andrew Mayer is a Bos
+ ton-based stand-up comedian\, performing in clubs and festivals across the
+  country since 2004. He has previously won the Boston Comedy Festival\, an
+ d has been a featured performer in the Edinburgh Fringe Festival\, Bridget
+ own Comedy Festival and Seattle International Comedy Competition.\nTickets
+ : https://www.thecomedystudio.com/checkout/4d27ed34-ea9f-403d-a756-673b70b
+ d261c
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/4d27ed34-ea9f-403d-a756-673b7
+ 0bd261c
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ish Gupta
+DTSTART:20270121T003000Z
+DTEND:20270121T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-e8f9ba528111b835@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 6:30pm /
+  Show at 7:30pm. Please Arrive Early to Guarantee Seating. Ish Gupta is an
+  NYC based comedian originally hailing from Newtown CT that performs all o
+ ver the country. He’s been a regular at The Comedy Studio for a few year
+ s\, and can also be seen at New York Comedy Club and on Don't Tell Comedy.
+  He’s also competed in roast battles at The Comedy Cellar\, and has writ
+ ten for The Hard Times.\nTickets: https://www.thecomedystudio.com/checkout
+ /296d4bd6-431a-4c85-9bfa-4f5f39ac367f
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/296d4bd6-431a-4c85-9bfa-4f5f3
+ 9ac367f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Peter Wong
+DTSTART:20270122T003000Z
+DTEND:20270122T020000Z
+DTSTAMP:20261223T220052Z
+UID:comedy-studio-h-007c8beb1ea27922@show-aggregator
+SEQUENCE:0
+CREATED:20261223T220052Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Bar Item Suggested Minimum. Doors at 630p
+ m / Show at 730pm. Please Arrive Early to Guarantee Seating. Peter Wong is
+  a New York comedian. He has appeared on Tosh.0\, Funny or Die\, Nateland
+ \, SiriusXM\, and in the 2025 horror film Ick . He's performed at the New 
+ York Comedy Festival and Laughing Skull Comedy Festival and is a regular a
+ t New York Comedy Club. His stand-up and comedy sketches have amassed mill
+ ions of views online\, and his comedy special\, Don't Move \, is available
+  on YouTube.\nTickets: https://www.thecomedystudio.com/checkout/eab77932-4
+ be7-48dc-bd89-d38519e8f056
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/eab77932-4be7-48dc-bd89-d3851
+ 9e8f056
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Certified Fresh Comedy
+DTSTART:20270122T003000Z
+DTEND:20270122T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-16549633455eea35@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Certified Fresh\,
+  lovingly curated by Jeff Zamaria ( LFM Comedy ) takes place every Thursda
+ y and showcases a dynamic mix of Boston’s emerging talent and seasoned c
+ omedians. Whether discovering new faces or catching a set from someone on 
+ the verge of stardom\, the night promises laughter from start to finish.\n
+ Tickets: https://www.thecomedystudio.com/checkout/025fac3b-ee8d-4d25-9c6a-
+ 271342bea2b2
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/025fac3b-ee8d-4d25-9c6a-27134
+ 2bea2b2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270123T001500Z
+DTEND:20270123T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-5cd7d16e8e2611a7@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/605f1158-7c51-4070-b
+ 2fc-725f30f7259d
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/605f1158-7c51-4070-b2fc-725f3
+ 0f7259d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Peter Wong
+DTSTART:20270123T023000Z
+DTEND:20270123T040000Z
+DTSTAMP:20261223T220052Z
+UID:comedy-studio-h-7d423a50682c1004@show-aggregator
+SEQUENCE:1
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Peter Wong is a New York comedian. He has appeared on Tosh.0
+ \, Funny or Die\, Nateland\, SiriusXM\, and in the 2025 horror film Ick . 
+ He's performed at the New York Comedy Festival and Laughing Skull Comedy F
+ estival and is a regular at New York Comedy Club. His stand-up and comedy 
+ sketches have amassed millions of views online\, and his comedy special\, 
+ Don't Move \, is available on YouTube.\nTickets: https://www.thecomedystud
+ io.com/checkout/47081abf-9c92-4982-b829-0cfddcc70d9c
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/47081abf-9c92-4982-b829-0cfdd
+ cc70d9c
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270124T001500Z
+DTEND:20270124T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-3b8c82c265a524ae@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/1fa6953c-ca8a-44ea-b
+ 173-518000fee1b8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/1fa6953c-ca8a-44ea-b173-51800
+ 0fee1b8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: James Goff
+DTSTART:20270124T023000Z
+DTEND:20270124T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7d7413e5627b089f@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. James Goff is an actor\, comedian\, and writer James Goff was
+  born and raised in the South Bronx of New York City. James has demonstrat
+ ed the unique ability to bridge the gap between any audience\, and connect
+  with them on a level that makes them feel they've known him for years.\nT
+ ickets: https://www.thecomedystudio.com/checkout/c8077a81-7453-4c8f-9941-5
+ e20b7032442
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/c8077a81-7453-4c8f-9941-5e20b
+ 7032442
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Courtney Reynolds
+DTSTART:20270124T230000Z
+DTEND:20270125T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9a2947cf203cc24d@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a different weekly h
+ eadliner. So grab a drink\, a snack\, settle in\, and let the best comedia
+ ns in the city deliver the perfect end to your weekend. No Sunday Scaries 
+ Here!\nTickets: https://www.thecomedystudio.com/checkout/8c0e2dfd-38a7-465
+ 2-ad5c-b88de5e50560
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/8c0e2dfd-38a7-4652-ad5c-b88de
+ 5e50560
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Maz Ismael
+DTSTART:20270128T003000Z
+DTEND:20270128T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f4e3e7c3465e32ae@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Maz Ismael is an 
+ Egyptian standup comic based in Boston\, blending dark humor with sharp cu
+ ltural commentary on life in the US vs. Egypt. As seen at the Boston Comed
+ y Festival\, Alaska B4udie\, and Rogue Island Comedy Festival\, he’s a r
+ egular at The Comedy Studio and Empire Comedy Club\, and has opened for mu
+ ltiple touring comics\, including Adrianne Iapalucci\, Ian Lara and Nasser
+  Al-Rayes.\nTickets: https://www.thecomedystudio.com/checkout/df26c431-882
+ 5-4967-a69c-9fb2d9aaacef
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/df26c431-8825-4967-a69c-9fb2d
+ 9aaacef
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Laughocaine Comedy w/ Bert Walpack
+DTSTART:20270129T003000Z
+DTEND:20270129T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f1dfab0c171aeeb7@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Molars\, scalers\, cotton 
+ rolls\, and dentures\; prepare to crack up with “Laughocaine”\, the de
+ ntal comedy show starring Bert Walpack \, DMD! By day\, Bert manages his d
+ ental practice\, drills out deca\,y and numbs with needles\; but by night
+ \, he wields a microphone to deliver hilarious stories from the world of d
+ entistry.\nTickets: https://www.thecomedystudio.com/checkout/bd939c06-deae
+ -4d28-aa02-4e43b1b60595
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/bd939c06-deae-4d28-aa02-4e43b
+ 1b60595
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kill Tiny
+DTSTART:20270129T023000Z
+DTEND:20270129T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-83944a0f79d55b9d@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm. HEY
+  NOW! Join us for the Kill Tiny Show\, LIVE! featuring an incredible lineu
+ p of comedians and a unique twist—open mic one-minute sets where brave c
+ omics take the stage to be roasted and toasted by a panel of three hilario
+ us comic all-stars. Don’t miss out—see you there! The Bar Our Bar open
+ s 1 hour before early shows and 20 minutes before late shows. So come earl
+ y and grab a drink with us!\nTickets: https://www.thecomedystudio.com/chec
+ kout/6a52f846-2e58-41f0-861e-a6efbe89a8f7
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/6a52f846-2e58-41f0-861e-a6efb
+ e89a8f7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270130T001500Z
+DTEND:20270130T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7933b63e8c0a3f2c@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/83a87180-09d4-49de-b
+ f02-81d95096f195
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/83a87180-09d4-49de-bf02-81d95
+ 096f195
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Show
+DTSTART:20270130T023000Z
+DTEND:20270130T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-5e5e944b89d37c81@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Show is the definitive late-nigh
+ t comedy experience in Boston\, where the jokes are as fresh as the craft 
+ cocktails. Featuring a new\, uncensored lineup of the city's sharpest stan
+ d-up comics that specialize in the kind of high-energy\, no-holds-barred c
+ omedy that only comes out after dark. It’s loose\, it’s loud\, and it
+ ’s the perfect way to finish your night with a laugh-induced ab workout.
+ \nTickets: https://www.thecomedystudio.com/checkout/83d403bd-c4de-4422-8cc
+ 8-7aa5a8a2150f
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/83d403bd-c4de-4422-8cc8-7aa5a
+ 8a2150f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270131T001500Z
+DTEND:20270131T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-b59490496a902efd@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where the best comedic talent around Bosto
+ n and beyond takes the stage. You never know who may show up. From clever 
+ one-liners to outrageous stories\, Comedy Gold promises an evening full of
+  sharp wit and belly laughs. Whether you’re a die-hard comedy fan or jus
+ t looking for a great time out\, this show will have something for everyon
+ e.\nTickets: https://www.thecomedystudio.com/checkout/078f1a14-ddc3-4efb-8
+ 763-0545f9a40bca
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/078f1a14-ddc3-4efb-8763-0545f
+ 9a40bca
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Show
+DTSTART:20270131T023000Z
+DTEND:20270131T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-2d15eb81d300602d@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Need a nightcap o
+ f pure\, unadulterated hilarity? The Late Show is the definitive late-nigh
+ t comedy experience in Boston\, where the jokes are as fresh as the craft 
+ cocktails. Featuring a new\, uncensored lineup of the city's sharpest stan
+ d-up comics that specialize in the kind of high-energy\, no-holds-barred c
+ omedy that only comes out after dark. It’s loose\, it’s loud\, and it
+ ’s the perfect way to finish your night with a laugh-induced ab workout.
+ \nTickets: https://www.thecomedystudio.com/checkout/dd5e7bf1-d664-4ddd-a0d
+ c-951ecda282a5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/dd5e7bf1-d664-4ddd-a0dc-951ec
+ da282a5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Andrew Della Volpe
+DTSTART:20270131T230000Z
+DTEND:20270201T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-bfece4d46f8dbf2d@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a different weekly h
+ eadliner. So grab a drink\, a snack\, settle in\, and let the best comedia
+ ns in the city deliver the perfect end to your weekend. No Sunday Scaries 
+ Here!\nTickets: https://www.thecomedystudio.com/checkout/b0a318b9-9a93-4f0
+ 8-8cd1-e5845c0550c4
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b0a318b9-9a93-4f08-8cd1-e5845
+ c0550c4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Jason Cordova
+DTSTART:20270204T003000Z
+DTEND:20270204T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9d4f68a030f88048@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Jason Cordova is 
+ a Boston-based stand-up comedian with nearly two decades of experience tur
+ ning brutally honest observations\, everyday chaos\, and uncomfortable tru
+ ths into comedy that hits hard without ever feeling forced. Jason has shar
+ ed the stage with some of comedy’s biggest names and recently earned a s
+ trong response performing as a featured comedian for at Netflix Is A Joke 
+ Fest.\nTickets: https://www.thecomedystudio.com/checkout/44a3c71b-b68e-450
+ 2-b632-62355f4c9837
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/44a3c71b-b68e-4502-b632-62355
+ f4c9837
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: The Roast of Mark Zuckerberg
+DTSTART:20270205T003000Z
+DTEND:20270205T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-d7e5baa159b152b2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Join us at The Comedy Studio for the Roast of Mar
+ k Zuckerberg! Cambridge’s favorite millennial billionaire is finally get
+ ting what he deserves- a roast! Join us for the Roast of Mark Zuckerberg T
+ hursday July 16\, for a comedy show featuring a cast of characters\, local
+  Cambridge comedians\, and special guests taking shots roasting the CEO of
+  Facebook\, Instagram\, META\, Threads\, and whatever app he’s launching
+  next quarter.\nTickets: https://www.thecomedystudio.com/checkout/4c812e54
+ -57d9-473b-ba68-6a2883c971c6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/4c812e54-57d9-473b-ba68-6a288
+ 3c971c6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Roast Battle Boston w/ hosts Logan O'Brien & Katy Co
+ ughlin
+DTSTART:20270205T023000Z
+DTEND:20270205T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-220d553bd80db94e@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Join hosts Logan O'Brien and Katy Coughlin as some of Boston
+ ’s best comedians come together for a head-to-head roast battle. Come\, 
+ watch friends become enemies for the night in a hilarious verbal sparring 
+ match. The audience is part of the fun\, as you’ll help us decide who th
+ e winner of each battle is. Bring your friends and you thick skin. It's go
+ nna be a good old fashioned comedy battle.\nTickets: https://www.thecomedy
+ studio.com/checkout/9ca199e5-88f7-4313-857c-c18e51cf2430
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/9ca199e5-88f7-4313-857c-c18e5
+ 1cf2430
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270206T001500Z
+DTEND:20270206T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-5b9d093f9db6c27f@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where some of the best comedic talent arou
+ nd Boston and beyond takes the stage. This show features a lineup of seaso
+ ned stand-up comedians\, each with a unique style and perspective. From cl
+ ever one-liners to outrageous stories\, Comedy Gold promises an evening fu
+ ll of sharp wit and belly laughs.\nTickets: https://www.thecomedystudio.co
+ m/checkout/fe0ccba1-5d51-446a-9d94-0983a06ceb7f
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/fe0ccba1-5d51-446a-9d94-0983a
+ 06ceb7f
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Night
+DTSTART:20270206T023000Z
+DTEND:20270206T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-2d59a10c562868d2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Need a nightcap of pure\, unadulterated hilarity? The Late Ni
+ ght Show is the definitive late-night comedy experience in Boston\, where 
+ the jokes are as fresh as the craft cocktails. Featuring a new\, uncensore
+ d lineup of the city's sharpest stand-up and sketch comics each week\, we 
+ specialize in the kind of high-energy\, no-holds-barred comedy that only c
+ omes out after dark.\nTickets: https://www.thecomedystudio.com/checkout/76
+ 1e3b68-4434-4121-b287-2223946035b1
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/761e3b68-4434-4121-b287-22239
+ 46035b1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ophira Eisenberg
+DTSTART:20270207T001500Z
+DTEND:20270207T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-fc6245c37418d9b2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $26\n18+ w/ 2-Item Suggested Minimum. Ophira Eisenberg 
+ is a stand-up Comedian\, Writer\, and Podcast Host (NPR\, CBS\, The Moth\,
+  HBO\, Comedy Central\, iHeart) who headlines theaters and comedy venues a
+ cross the world\, tours regularly with the Moth Mainstage \, and hosts the
+  weekly parenting-comedy podcast Parenting is a Joke (Webby Finalist for B
+ est Host). Her new comedy special\, produced by Lewis Black/Stark Raving B
+ lack Productions\, will be streaming in Spring 2026.\nTickets: https://www
+ .thecomedystudio.com/checkout/3ab3d85f-9b00-4876-a9ba-d6882b104df8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/3ab3d85f-9b00-4876-a9ba-d6882
+ b104df8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ophira Eisenberg
+DTSTART:20270207T023000Z
+DTEND:20270207T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-d582d9944c112645@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $26\n18+ w/ 2-Item Suggested Minimum. Ophira Eisenberg 
+ is a stand-up Comedian\, Writer\, and Podcast Host (NPR\, CBS\, The Moth\,
+  HBO\, Comedy Central\, iHeart) who headlines theaters and comedy venues a
+ cross the world\, tours regularly with the Moth Mainstage \, and hosts the
+  weekly parenting-comedy podcast Parenting is a Joke (Webby Finalist for B
+ est Host). Her new comedy special\, produced by Lewis Black/Stark Raving B
+ lack Productions\, will be streaming in Spring 2026.\nTickets: https://www
+ .thecomedystudio.com/checkout/db9adc71-c6bf-4fae-bd2a-de3161e41cbd
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/db9adc71-c6bf-4fae-bd2a-de316
+ 1e41cbd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Brad Upton
+DTSTART:20270207T230000Z
+DTEND:20270208T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-20c503578863d7b7@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30\n18+ w/ 2-Item Suggested Minimum. Doors at 5pm / Sh
+ ow at 6pm. Please Arrive Early to Guarantee Seating. With a career spannin
+ g over 40 years\, comedy veteran Brad Upton is just getting started. The f
+ ormer fourth grade teacher and part-time track coach is seeing a resurgenc
+ e unlike anyone else. His 2019 Dry Bar comedy special\, “Boomer Triggers
+  Gen-Z Snowflakes” with 26 million views on YouTube\, is the 2nd most vi
+ ewed comedy special on the planet.\nTickets: https://www.thecomedystudio.c
+ om/checkout/0165c15a-ed9b-4ea4-8bf7-c4381d93500a
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/0165c15a-ed9b-4ea4-8bf7-c4381
+ d93500a
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Deanna Ortiz: Funny Slut
+DTSTART:20270211T003000Z
+DTEND:20270211T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-8c25d8ab37ec47e7@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Deanna Ortiz used
+  to think her job was just posting thirst traps for pornstars. Turns out\,
+  it was also therapy… with a 401(k). In Funny Slut \, Deanna tells the h
+ ilarious and unexpectedly heartfelt story of working in social media for t
+ he adult entertainment industry\, where she learned to embrace chaos\, con
+ fidence\, and her inner hot girl all while replying “Thanks\, babe!” t
+ o strangers in...\nTickets: https://www.thecomedystudio.com/checkout/2aaea
+ dc7-6c7a-44ed-9a6d-eed66baa0d01
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/2aaeadc7-6c7a-44ed-9a6d-eed66
+ baa0d01
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Drunk Black History w/ host Gordon Baker-Bone
+DTSTART:20270212T003000Z
+DTEND:20270212T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-30e6b20135a188bf@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Join Gordon Baker-Bone and special guests for a l
+ ively night of drinks and jokes where they delve into overlooked heroes an
+ d lesser-known narratives from Black history! The Drunk Black History Show
+  blends humor and storytelling in a fun\, engaging way. It features a tale
+ nted lineup of comedians and special guests who share inspiring stories ab
+ out overlooked heroes and lesser-known stories from Black history.\nTicket
+ s: https://www.thecomedystudio.com/checkout/ce8db006-59e3-4200-bcb4-05f256
+ 496e54
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/ce8db006-59e3-4200-bcb4-05f25
+ 6496e54
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270213T001500Z
+DTEND:20270213T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-c56a1e575174b457@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doorst at 615pm /
+  Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a 
+ night of laughs at Comedy Gold\, where some of the best comedic talent aro
+ und Boston and beyond takes the stage. This show features a lineup of seas
+ oned stand-up comedians\, each with a unique style and perspective. From c
+ lever one-liners to outrageous stories\, Comedy Gold promises an evening f
+ ull of sharp wit and belly laughs.\nTickets: https://www.thecomedystudio.c
+ om/checkout/b5ff7ecc-ed67-4671-a7e4-4ebf0b12de32
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b5ff7ecc-ed67-4671-a7e4-4ebf0
+ b12de32
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Night
+DTSTART:20270213T023000Z
+DTEND:20270213T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-896e10f66e57d0f8@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm Need a nightcap of pure\, unadulterated hilarity? The Late Nig
+ ht Show is the definitive late-night comedy experience in Boston\, where t
+ he jokes are as fresh as the craft cocktails. Featuring a new\, uncensored
+  lineup of the city's sharpest stand-up and sketch comics each week\, we s
+ pecialize in the kind of high-energy\, no-holds-barred comedy that only co
+ mes out after dark.\nTickets: https://www.thecomedystudio.com/checkout/569
+ d43bc-519e-4228-83a7-35664df905e3
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/569d43bc-519e-4228-83a7-35664
+ df905e3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Velentine's Weekend w/ Ted Alexandro
+DTSTART:20270214T001500Z
+DTEND:20270214T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-04b5468fd1b3b3b5@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has
+  been a comedian for twenty years. Time Out NY called Ted “One of the fu
+ nniest comedians working today.” Ted has performed on David Letterman\, 
+ Conan O’Brien\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-
+ hour specials on Comedy Central\, as well as opening for Louis C.K. at Car
+ negie Hall.\nTickets: https://www.thecomedystudio.com/checkout/412bb05b-7f
+ 7f-4a38-8b50-a8f799e5634e
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/412bb05b-7f7f-4a38-8b50-a8f79
+ 9e5634e
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Velentine's Weekend w/ Ted Alexandro
+DTSTART:20270214T023000Z
+DTEND:20270214T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-783fbb48043848be@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has
+  been a comedian for twenty years. Time Out NY called Ted “One of the fu
+ nniest comedians working today.” Ted has performed on David Letterman\, 
+ Conan O’Brien\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-
+ hour specials on Comedy Central\, as well as opening for Louis C.K. at Car
+ negie Hall.\nTickets: https://www.thecomedystudio.com/checkout/9e91827e-80
+ dd-432d-a677-3b1e29ead944
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/9e91827e-80dd-432d-a677-3b1e2
+ 9ead944
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Velentine's Weekend w/ Ted Alexandro
+DTSTART:20270214T220000Z
+DTEND:20270214T233000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-8fd787847039a857@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has
+  been a comedian for twenty years. Time Out NY called Ted “One of the fu
+ nniest comedians working today.” Ted has performed on David Letterman\, 
+ Conan O’Brien\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-
+ hour specials on Comedy Central\, as well as opening for Louis C.K. at Car
+ negie Hall.\nTickets: https://www.thecomedystudio.com/checkout/5600f598-10
+ 50-4719-bdb0-5553be6c92b2
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/5600f598-1050-4719-bdb0-5553b
+ e6c92b2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Certified Fresh Comedy
+DTSTART:20270219T003000Z
+DTEND:20270219T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f0ff034663e92168@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730. Please Arrive Early to Guarantee Seating. Certified Fresh \, 
+ lovingly curated by Jeff Zamaria ( LFM Comedy ) takes place every Thursday
+  and showcases a dynamic mix of Boston’s emerging talent and seasoned co
+ medians. Whether discovering new faces or catching a set from someone on t
+ he verge of stardom\, the night promises laughter from start to finish.\nT
+ ickets: https://www.thecomedystudio.com/checkout/318ccb97-bb9d-4bee-9446-2
+ 3c7f12856dd
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/318ccb97-bb9d-4bee-9446-23c7f
+ 12856dd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Joey Dardano
+DTSTART:20270221T001500Z
+DTEND:20270221T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9903ce91f13e33cd@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm Show / Doors at 9pm for the 930pm Show. Joey Dardano is an act
+ or\, comedian\, singer and writer based out of Brooklyn. Growing up in a C
+ uban/Italian family in South Florida\, he attended theatre programs at pre
+ stigious middle and high schools\, crooning ballads and landing double pir
+ ouettes (sometimes).\nTickets: https://www.thecomedystudio.com/checkout/f7
+ 5bffb8-ae4e-4bd7-b820-249cebfca858
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/f75bffb8-ae4e-4bd7-b820-249ce
+ bfca858
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Joey Dardano
+DTSTART:20270221T023000Z
+DTEND:20270221T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-a9c2bf7e1ded7ee2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm Show / Doors at 9pm for the 930pm Show. Joey Dardano is an act
+ or\, comedian\, singer and writer based out of Brooklyn. Growing up in a C
+ uban/Italian family in South Florida\, he attended theatre programs at pre
+ stigious middle and high schools\, crooning ballads and landing double pir
+ ouettes (sometimes).\nTickets: https://www.thecomedystudio.com/checkout/ce
+ 10e9f0-85dc-4daf-baab-ac417b571754
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/ce10e9f0-85dc-4daf-baab-ac417
+ b571754
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: David Nihill: Work In Progress/New Material and Stor
+ ies Night
+DTSTART:20270222T000000Z
+DTEND:20270222T013000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-2322f7cbcae85a23@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25 – $29\n18+ w/ 2-Item Suggested Minimum. Doors at 
+ 6pm / Show at 7pm. Please Arrive Early to Guarantee Seating Leaving Dublin
+ \, Ireland where he was born and raised until the age of 22\, David got dr
+ unkon travel and never quite hit sobriety of it. He has lived and worked i
+ n twelve countries andvisited over eighty.\nTickets: https://www.thecomedy
+ studio.com/checkout/e8aa368a-edc1-46da-b3cb-a69f13efea09
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/e8aa368a-edc1-46da-b3cb-a69f1
+ 3efea09
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Al Park
+DTSTART:20270225T003000Z
+DTEND:20270225T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-bb3da6a23846d14c@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Al Park has quick
+ ly emerged as a rising talent on the national comedy scene\, winning the B
+ oston and Cleveland Comedy Festivals\, and reaching the finals in the pres
+ tigious Seattle International Comedy Competition in the same year.\nTicket
+ s: https://www.thecomedystudio.com/checkout/eaf90b19-951a-4ea5-b516-70ca40
+ 604277
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/eaf90b19-951a-4ea5-b516-70ca4
+ 0604277
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cam MacNeil & Associates
+DTSTART:20270226T003000Z
+DTEND:20270226T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f121e021c768d589@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Cam MacNeil is a 
+ Cambridge based\, Massachusetts raised stand-up comedian. He is a two time
+  champion of the Gong Show in Boston and a four time winner of Somerville
+ ’s Burren comedy contest. He started performing stand-up comedy in 2009 
+ as a high school student. In July of 2012\, at age 19 Cam became the young
+ est comic-in-resident in The Comedy Studio’s history.\nTickets: https://
+ www.thecomedystudio.com/checkout/59fe381c-7c65-49e7-a1bd-b21a34855ce0
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/59fe381c-7c65-49e7-a1bd-b21a3
+ 4855ce0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kill Tiny
+DTSTART:20270226T023000Z
+DTEND:20270226T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-0cd3a0f641631525@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm. HEY
+  NOW! Join us for the Kill Tiny Show\, LIVE! featuring an incredible lineu
+ p of comedians and a unique twist—open mic one-minute sets where brave c
+ omics take the stage to be roasted and toasted by a panel of three hilario
+ us comic all-stars. Don’t miss out—see you there! The Bar Our Bar open
+ s 1 hour before early shows and 20 minutes before late shows. So come earl
+ y and grab a drink with us!\nTickets: https://www.thecomedystudio.com/chec
+ kout/f29fe0d6-0ddc-4f1c-80af-f2855d5cf9f9
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/f29fe0d6-0ddc-4f1c-80af-f2855
+ d5cf9f9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270227T001500Z
+DTEND:20270227T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-85561d6e47e7c0cc@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where some of the best comedic talent arou
+ nd Boston and beyond takes the stage. This show features a lineup of seaso
+ ned stand-up comedians\, each with a unique style and perspective. From cl
+ ever one-liners to outrageous stories\, Comedy Gold promises an evening fu
+ ll of sharp wit and belly laughs.\nTickets: https://www.thecomedystudio.co
+ m/checkout/3bde7f6e-2987-4081-9aec-19c34c791a36
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/3bde7f6e-2987-4081-9aec-19c34
+ c791a36
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Night
+DTSTART:20270227T023000Z
+DTEND:20270227T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f935bd441e805916@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Need a nightcap of pure\, unadulterated hilarity? The Late Ni
+ ght Show is the definitive late-night comedy experience in Boston\, where 
+ the jokes are as fresh as the craft cocktails. Featuring a new\, uncensore
+ d lineup of the city's sharpest stand-up and sketch comics each week\, we 
+ specialize in the kind of high-energy\, no-holds-barred comedy that only c
+ omes out after dark.\nTickets: https://www.thecomedystudio.com/checkout/52
+ 2abd42-b285-4b5d-b6e1-eb663d426971
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/522abd42-b285-4b5d-b6e1-eb663
+ d426971
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Adam Cayton-Holland
+DTSTART:20270228T001500Z
+DTEND:20270228T014500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-fe9b93d2cf9dc521@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30\n18+ w/ 2-Item Suggested Minimum. Adam Cayton-Holla
+ nd is a nationally touring comic who has appeared on Conan \, Corden \, Co
+ medy Central \, and a bunch of other great stuff that starts with the lett
+ er "C." Along with his cohorts in the comedy troupe\, The Grawlix\, he cre
+ ated\, wrote\, and starred on the TV show\, Those Who Can't\, which aired 
+ for three seasons.\nTickets: https://www.thecomedystudio.com/checkout/9250
+ 5244-a0f3-43aa-831e-dff96df592f8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/92505244-a0f3-43aa-831e-dff96
+ df592f8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Adam Cayton-Holland
+DTSTART:20270228T023000Z
+DTEND:20270228T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-3ea085547cc130ec@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30\n18+ w/ 2-Item Suggested Minimum. Adam Cayton-Holla
+ nd is a nationally touring comic who has appeared on Conan \, Corden \, Co
+ medy Central \, and a bunch of other great stuff that starts with the lett
+ er "C." Along with his cohorts in the comedy troupe\, The Grawlix\, he cre
+ ated\, wrote\, and starred on the TV show\, Those Who Can't\, which aired 
+ for three seasons.\nTickets: https://www.thecomedystudio.com/checkout/7275
+ 1fd9-d6e4-46b7-bfb7-aec69d8e3824
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/72751fd9-d6e4-46b7-bfb7-aec69
+ d8e3824
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Holly Johnston
+DTSTART:20270228T230000Z
+DTEND:20270301T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-b8fee68d4202615b@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a different weekly h
+ eadliner. So grab a drink\, a snack\, settle in\, and let the best comedia
+ ns in the city deliver the perfect end to your weekend. No Sunday Scaries 
+ Here!\nTickets: https://www.thecomedystudio.com/checkout/d5c2a4d0-91e0-424
+ 6-aa00-11a13ac5f4f6
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/d5c2a4d0-91e0-4246-aa00-11a13
+ ac5f4f6
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Elyssa Penson
+DTSTART:20270304T003000Z
+DTEND:20270304T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-892fdedba9bcabd5@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Elyssa Penson is a stand-up comedian and engineer based in 
+ Boston\, MA. She was the winner of the 2026 Boston Comedy Festival and a f
+ inalist in the 2023 Philly's Phunniest Competition at Helium Comedy Club. 
+ Her unique style of comedy combines personal stories about being raised by
+  her grandparents\, short anecdotes about being an engineer\, and brutal o
+ ne-liners that no one sees coming.\nTickets: https://www.thecomedystudio.c
+ om/checkout/8522c6c4-afbf-46a0-9dda-901be994b084
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/8522c6c4-afbf-46a0-9dda-901be
+ 994b084
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Bill Squire
+DTSTART:20270305T003000Z
+DTEND:20270305T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-032216d996be9158@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating In 2004\, at age 22\, Bill Squire was just your re
+ gular old excommunicated Mormon Missionary trying to find his way through 
+ life. Returning from a two-year-long Mormon mission in the Philippines\, B
+ ill found his voice on stage\, traveling the country telling jokes as he r
+ elentlessly pursued stage time. Bill has several Comedy Specials and Album
+ s that have been viewed and listened to millions of times.\nTickets: https
+ ://www.thecomedystudio.com/checkout/5a761ef6-464e-4052-a44b-ab8d457014b3
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/5a761ef6-464e-4052-a44b-ab8d4
+ 57014b3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Roast Battle Boston w/ hosts Logan O'Brien & Katy Co
+ ughlin
+DTSTART:20270305T023000Z
+DTEND:20270305T040000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9b09efe79f448d9a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Join hosts Logan O'Brien and Katy Coughlin as some of Boston
+ ’s best comedians come together for a head-to-head roast battle. Come\, 
+ watch friends become enemies for the night in a hilarious verbal sparring 
+ match. The audience is part of the fun\, as you’ll help us decide who th
+ e winner of each battle is. Bring your friends and you thick skin. It's go
+ nna be a good old fashioned comedy battle.\nTickets: https://www.thecomedy
+ studio.com/checkout/0a460087-ca50-4ba1-b05d-fdfd9062cf48
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/0a460087-ca50-4ba1-b05d-fdfd9
+ 062cf48
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Alex Giampapa
+DTSTART:20270307T230000Z
+DTEND:20270308T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-b4bab494bea48a14@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a different weekly h
+ eadliner. So grab a drink\, a snack\, settle in\, and let the best comedia
+ ns in the city deliver the perfect end to your weekend. No Sunday Scaries 
+ Here!\nTickets: https://www.thecomedystudio.com/checkout/45869e3e-6dfc-41f
+ 2-af02-231779ff1c38
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/45869e3e-6dfc-41f2-af02-23177
+ 9ff1c38
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Colin Armstrong
+DTSTART:20270312T003000Z
+DTEND:20270312T020000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f6c01c4679e55a5d@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. PLease Arrive Ear
+ ly to Guarantee Seating. Colin Armstrong is quickly becoming one of comedy
+ 's names to watch. Born and raised in New Jersey\, Colin's sharp\, relatab
+ le humor has earned him a devoted following. His viral comedy videos have 
+ amassed tens of millions of views across social media.\nTickets: https://w
+ ww.thecomedystudio.com/checkout/1b68191d-b37a-4347-ae7b-48cf624d3ea5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/1b68191d-b37a-4347-ae7b-48cf6
+ 24d3ea5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AJ Hapenny's Birthday Comedy Show
+DTSTART:20270314T220000Z
+DTEND:20270314T233000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7d276d77de15068e@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 5pm / Sh
+ ow at 6pm. Please Arrive Early to Guarantee Seating. Celebrate AJ Hapenny 
+ ’s birthday with a night of stand-up featuring comics he’s shared the 
+ stage with over the years and some of his former comedy students. Known fo
+ r sharp wordplay\, quick wit\, and making the audience part of the show\, 
+ AJ has built a following of more than 200\,000 on social media and perform
+ s regularly across the Northeast.\nTickets: https://www.thecomedystudio.co
+ m/checkout/e8557fcb-8fb2-42ad-b302-bfceea2201f3
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/e8557fcb-8fb2-42ad-b302-bfcee
+ a2201f3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Myth of Saint Patrick
+DTSTART:20270317T233000Z
+DTEND:20270318T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7388bda006a257f2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Who is St. Patric
+ k? WHAT is St. Patrick? Did he REALLY drive out snakes and turn the devil 
+ into a fox? You don’t know who Saint Patrick is\, and apparently\, neith
+ er do we. Journey along as we stumble through the myths\, Catholicism\, an
+ d facts of the original Irish rockstar through wry and bawdy songs and per
+ haps a few pints along the way. Directed by Jill Tokac.\nTickets: https://
+ www.thecomedystudio.com/checkout/855ef7d4-5d6c-4900-88d1-0ba10a129c3b
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/855ef7d4-5d6c-4900-88d1-0ba10
+ a129c3b
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Desi Comedy Fest
+DTSTART:20270318T233000Z
+DTEND:20270319T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-988ea93c496e3c09@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Desi Comedy Fest
+ \, America's largest South Asian comedy festival\, returns to Boston as pa
+ rt of its second annual East Coast tour. Festival founders Samson Koletkar
+  and Abhay Nadkarni bring together a lineup of the best South Asian comedi
+ ans working in America. One night. Somebody’s about to become your new f
+ avorite. All performances are in English.\nTickets: https://www.thecomedys
+ tudio.com/checkout/f5eb96ca-2cd6-4bd3-a00d-4fb6453c2792
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/f5eb96ca-2cd6-4bd3-a00d-4fb64
+ 53c2792
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270319T231500Z
+DTEND:20270320T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-f618d155958cf8f4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where some of the best comedic talent arou
+ nd Boston and beyond takes the stage. This show features a lineup of seaso
+ ned stand-up comedians\, each with a unique style and perspective. From cl
+ ever one-liners to outrageous stories\, Comedy Gold promises an evening fu
+ ll of sharp wit and belly laughs.\nTickets: https://www.thecomedystudio.co
+ m/checkout/5ac45d69-5a51-48fb-a54b-536a4a6214c7
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/5ac45d69-5a51-48fb-a54b-536a4
+ a6214c7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Night
+DTSTART:20270320T013000Z
+DTEND:20270320T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-531290d1d3f9e425@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Need a nightcap of pure\, unadulterated hilarity? The Late Ni
+ ght Show is the definitive late-night comedy experience in Boston\, where 
+ the jokes are as fresh as the craft cocktails. Featuring a new\, uncensore
+ d lineup of the city's sharpest stand-up and sketch comics each week\, we 
+ specialize in the kind of high-energy\, no-holds-barred comedy that only c
+ omes out after dark.\nTickets: https://www.thecomedystudio.com/checkout/b8
+ 72ad3c-ebdb-4fcb-8ea2-18eb774c7ba5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b872ad3c-ebdb-4fcb-8ea2-18eb7
+ 74c7ba5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Pandji Pragiwaksono
+DTSTART:20270320T231500Z
+DTEND:20270321T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-35f03a1741816d51@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25 – $35\n18+ w/ 2-Item Suggested Minimum. Doors at 
+ 615pm / Show at 715pm. Please Arrive Early to Guarantee Seating. Pandji Pr
+ agiwaksono is an Indonesian stand-up comedian and entertainment innovator 
+ who dominated his home country's comedy scene before taking on the global 
+ stage. His 2025 special Mens Rea became the biggest comedy special in Indo
+ nesian history\, sparking thousands of protests and direct government resp
+ onse.\nTickets: https://www.thecomedystudio.com/checkout/58dc33a4-8991-416
+ 8-8321-b5500d6248d8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/58dc33a4-8991-4168-8321-b5500
+ d6248d8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Dylan Brody: Thinking Allowed
+DTSTART:20270324T233000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-e89dcbe70a80119a@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Dylan Brody is an
+  internationally acclaimed humorist\, storyteller\, author\, playwright an
+ d filmmaker. He brings his latest show THINKING ALLOWED to the Comedy Stud
+ io as he sharpens it down for a recording of his next streaming special.\n
+ Tickets: https://www.thecomedystudio.com/checkout/52b998b1-e1a5-406f-9a09-
+ d5bc7d4bc2d7
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/52b998b1-e1a5-406f-9a09-d5bc7
+ d4bc2d7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Brandie Posey
+DTSTART:20270325T233000Z
+DTEND:20270326T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-95e72d841576f5de@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Brandie Posey is originally from Annapolis\, Mary
+ land\, is a stand up comedian\, writer and producer who now calls LA's com
+ edy scene home. She has been featured as a performer at the Bentzen Ball\,
+  New York Comedy Festival\, RIOT Comedy Festival\, San Francisco Sketchfes
+ t\, FEST in Gainesville\, Bridgetown Comedy Festival\, High Plains in Denv
+ er\, among many others.\nTickets: https://www.thecomedystudio.com/checkout
+ /0be82865-1851-41b3-8367-e8425e212941
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/0be82865-1851-41b3-8367-e8425
+ e212941
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kill Tiny
+DTSTART:20270326T013000Z
+DTEND:20270326T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-c0b58ca06d697675@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm. HEY
+  NOW! Join us for the Kill Tiny Show\, LIVE! featuring an incredible lineu
+ p of comedians and a unique twist—open mic one-minute sets where brave c
+ omics take the stage to be roasted and toasted by a panel of three hilario
+ us comic all-stars. Don’t miss out—see you there! The Bar Our Bar open
+ s 1 hour before early shows and 20 minutes before late shows. So come earl
+ y and grab a drink with us!\nTickets: https://www.thecomedystudio.com/chec
+ kout/8e93e895-6c17-4776-b156-0088300f42e2
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/8e93e895-6c17-4776-b156-00883
+ 00f42e2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kaboom! Comedy & Variety
+DTSTART:20270328T230000Z
+DTEND:20270329T003000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-eab69098614f0003@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $26\n18+ w/ 2-Item Suggested Minimum. Enjoy jaw
+ -dropping performances\, astonishing physical feats\, and laugh out loud c
+ omedy- it’s a nite you won’t forget! You’ll marvel at extraordinary 
+ talents you’d expect to find in Vegas\, not anywhere near here! Many sea
+ ts are within an arm’s reach of these death-defying performers\, but rea
+ ch for them\, or you could end up with an acrobat in your Scorpion bowl! P
+ ut on by globe trotting performers Alex Feldman & Colin Campbell.\nTickets
+ : https://www.thecomedystudio.com/checkout/91bdd9ba-03ff-4cc9-91f1-e6357f9
+ 8f44d
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/91bdd9ba-03ff-4cc9-91f1-e6357
+ f98f44d
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Jon Rudnitsky
+DTSTART:20270331T233000Z
+DTEND:20270401T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9550f995ffa0dcbf@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Jon Rudnitsky is 
+ an actor\, writer\, and comedian who can be seen opposite George Clooney i
+ n the Hulu Series CATCH-22 and CURB YOUR ENTHUSIASM opposite Larry David. 
+ Rudnitsky also starred in Universal Pictures' ALL MY LIFE and performed in
+  the Tyler Perry movie NOBODY’S FOOL\, alongside Tiffany Haddish and Who
+ opi Goldberg.\nTickets: https://www.thecomedystudio.com/checkout/b5ca2c79-
+ 5138-4bc4-bab1-016243fd79db
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b5ca2c79-5138-4bc4-bab1-01624
+ 3fd79db
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Sarah Adelman
+DTSTART:20270401T233000Z
+DTEND:20270402T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-077f30945f3ef3b8@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Sarah Adelman wil
+ l headline The Comedy Studio for one night only on her Office Hours tour! 
+ Sarah is a stand up comedian and award-winning writer born and raised in N
+ YC. She’s opened for Janeane Garofalo\, Judy Gold\, Pete Lee\, and Mohan
+ ad Elsheiky\, and tours nationwide.\nTickets: https://www.thecomedystudio.
+ com/checkout/535d8551-37d5-4c33-a68b-cf27df3d9653
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/535d8551-37d5-4c33-a68b-cf27d
+ f3d9653
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Roast Battle Boston w/ hosts Logan O'Brien & Katy Co
+ ughlin
+DTSTART:20270402T013000Z
+DTEND:20270402T023000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-aee6093000e527c4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Join hosts Logan O'Brien and Katy Coughlin as some of Boston
+ ’s best comedians come together for a head-to-head roast battle. Come\, 
+ watch friends become enemies for the night in a hilarious verbal sparring 
+ match. The audience is part of the fun\, as you’ll help us decide who th
+ e winner of each battle is. Bring your friends and you thick skin. It's go
+ nna be a good old fashioned comedy battle.\nTickets: https://www.thecomedy
+ studio.com/checkout/7087945e-7936-45fa-9d52-fb13fedc5747
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/7087945e-7936-45fa-9d52-fb13f
+ edc5747
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Eddie Pepitone
+DTSTART:20270402T231500Z
+DTEND:20270403T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-c3fae249c5fd30c5@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $26\n18+ w/ 2-Item Suggested Minimum. Eddie Pepitone is
+  a master of the dark art of comedy. Hailed as a modern day cross between 
+ Jackie Gleason\, Don Rickles and Eckhart Tolle. Eddie is a force of nature
+  on stage\, switching between social rage and self-doubt. His shows are an
+  energetic combo of calm and chaos\, blue-collar angst and sardonic enligh
+ tenment. Few comedians working today channel the power of the rant better 
+ than Eddie Pepitone.\nTickets: https://www.thecomedystudio.com/checkout/2f
+ 0420f5-c6d0-43f0-839d-d0f28becba21
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/2f0420f5-c6d0-43f0-839d-d0f28
+ becba21
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Eddie Pepitone
+DTSTART:20270403T013000Z
+DTEND:20270403T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-cd15f7b49f1a6810@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $26\n18+ w/ 2-Item Suggested Minimum. Eddie Pepitone is
+  a master of the dark art of comedy. Hailed as a modern day cross between 
+ Jackie Gleason\, Don Rickles and Eckhart Tolle. Eddie is a force of nature
+  on stage\, switching between social rage and self-doubt. His shows are an
+  energetic combo of calm and chaos\, blue-collar angst and sardonic enligh
+ tenment. Few comedians working today channel the power of the rant better 
+ than Eddie Pepitone.\nTickets: https://www.thecomedystudio.com/checkout/80
+ 03b533-9707-4fc9-ae4a-71cb240b66a5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/8003b533-9707-4fc9-ae4a-71cb2
+ 40b66a5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comedy Gold
+DTSTART:20270403T231500Z
+DTEND:20270404T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-9492dd8953725b80@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Get ready for a n
+ ight of laughs at Comedy Gold\, where some of the best comedic talent arou
+ nd Boston and beyond takes the stage. This show features a lineup of seaso
+ ned stand-up comedians\, each with a unique style and perspective. From cl
+ ever one-liners to outrageous stories\, Comedy Gold promises an evening fu
+ ll of sharp wit and belly laughs.\nTickets: https://www.thecomedystudio.co
+ m/checkout/cbe7d562-28e6-423c-be10-962730501aa5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/cbe7d562-28e6-423c-be10-96273
+ 0501aa5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Late Night
+DTSTART:20270404T013000Z
+DTEND:20270404T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-2b1813422ac7f753@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 9pm / Sh
+ ow at 930pm. Need a nightcap of pure\, unadulterated hilarity? The Late Ni
+ ght Show is the definitive late-night comedy experience in Boston\, where 
+ the jokes are as fresh as the craft cocktails. Featuring a new\, uncensore
+ d lineup of the city's sharpest stand-up and sketch comics each week\, we 
+ specialize in the kind of high-energy\, no-holds-barred comedy that only c
+ omes out after dark.\nTickets: https://www.thecomedystudio.com/checkout/d9
+ 96bb35-0628-4068-9339-c05510de3ef9
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/d996bb35-0628-4068-9339-c0551
+ 0de3ef9
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Will Smalley
+DTSTART:20270404T220000Z
+DTEND:20270404T233000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-a43887894ea7c1eb@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 5pm / Sh
+ ow at 6pm. Please Arrive Early to Guarantee Seating. Wind down your weeken
+ d with "Sunday Best"\, a premier weekly stand-up comedy showcase\, lovingl
+ y curated by Jeff Zamaria (LFM Comedy) \, featuring THE BEST in Boston com
+ edy with a different weekly headliner. So grab a drink\, a snack\, settle 
+ in\, and let the best comedians in New England deliver the perfect end to 
+ your weekend. No Sunday Scaries Here!\nTickets: https://www.thecomedystudi
+ o.com/checkout/0ff953f9-04b1-476e-b5ba-6a9d38b1b6e8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/0ff953f9-04b1-476e-b5ba-6a9d3
+ 8b1b6e8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Shafi Hossain
+DTSTART:20270408T233000Z
+DTEND:20270409T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-a8342d2394c44581@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Shafi Hossain is a New York City-based stand-up c
+ omedian\, writer\, and producer. Originally from Bangladesh\, he moved to 
+ the United States to study chemical engineering before falling in love wit
+ h standup comedy. Now a regular performer at the prestigious Comedy Cellar
+ \, Shafi has established himself as a prominent voice in the NYC comedy sc
+ ene.\nTickets: https://www.thecomedystudio.com/checkout/2934187d-c55e-4ce7
+ -b4a7-b335254bfc62
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/2934187d-c55e-4ce7-b4a7-b3352
+ 54bfc62
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Henry Sir
+DTSTART:20270409T231500Z
+DTEND:20270410T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-593d2a609e8fb7e4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Henry Sir is a Ca
+ nadian comedian and writer based between Canada and New York where he perf
+ orms at the top clubs like The Comedy Cellar and Gotham Comedy Club while 
+ touring North America. Known for his dry wit\, sharp writing and punching-
+ up takes on the state of the world\, he's been featured on Comedy Central
+ \, Just For Laughs New Faces\, Don't Tell Comedy\, and CBC New Wave of Sta
+ nd Up.\nTickets: https://www.thecomedystudio.com/checkout/883eca50-14ab-4c
+ ef-aa30-bd93a1ff6223
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/883eca50-14ab-4cef-aa30-bd93a
+ 1ff6223
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Henry Sir
+DTSTART:20270410T013000Z
+DTEND:20270410T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-7b9083fd84682325@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm / 
+ Show at 715pm. Please Arrive Early to Guarantee Seating. Henry Sir is a Ca
+ nadian comedian and writer based between Canada and New York where he perf
+ orms at the top clubs like The Comedy Cellar and Gotham Comedy Club while 
+ touring North America. Known for his dry wit\, sharp writing and punching-
+ up takes on the state of the world\, he's been featured on Comedy Central
+ \, Just For Laughs New Faces\, Don't Tell Comedy\, and CBC New Wave of Sta
+ nd Up.\nTickets: https://www.thecomedystudio.com/checkout/afbea957-adef-4f
+ 8a-81b5-3475ddb42519
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/afbea957-adef-4f8a-81b5-3475d
+ db42519
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Nathan Macintosh
+DTSTART:20270410T231500Z
+DTEND:20270411T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-a2064525e02edb48@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm Show / Doors at 9pm for the 930pm Show. Energetic\, loud\, and
+  funny\, Nathan Macintosh is a comedian and writer originally from Halifax
+ \, Nova Scotia now living in New York. He has performed on The Tonight Sho
+ w Starring Jimmy Fallon on NBC three times\, two of which received standin
+ g ovations\, and has also appeared on The Late Show With Stephen Colbert o
+ n CBS\, Conan on TBS\, and multiple Just For Laughs Galas.His special ‘M
+ oney Never...\nTickets: https://www.thecomedystudio.com/checkout/556b2976-
+ b1f5-4abc-82b2-41a647087ddc
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/556b2976-b1f5-4abc-82b2-41a64
+ 7087ddc
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Nathan Macintosh
+DTSTART:20270411T013000Z
+DTEND:20270411T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-8976897421820785@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm Show / Doors at 9pm for the 930pm Show. Energetic\, loud\, and
+  funny\, Nathan Macintosh is a comedian and writer originally from Halifax
+ \, Nova Scotia now living in New York. He has performed on The Tonight Sho
+ w Starring Jimmy Fallon on NBC three times\, two of which received standin
+ g ovations\, and has also appeared on The Late Show With Stephen Colbert o
+ n CBS\, Conan on TBS\, and multiple Just For Laughs Galas.His special ‘M
+ oney Never...\nTickets: https://www.thecomedystudio.com/checkout/b4f192aa-
+ c671-4854-980f-3f2d6d0e61a5
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/b4f192aa-c671-4854-980f-3f2d6
+ d0e61a5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Comedy Studio's Comedy Class Showcase
+DTSTART:20270411T190000Z
+DTEND:20270411T203000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-931742f040de4be4@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $10\n18+ w/ 2-Item Suggested Minimum. Doors at 230pm / 
+ Show at 3pm. Please Arrive Early to Guarantee Seating. The Comedy Studio
+ ’s Class Showcase: After eight weeks of classes and workshopping\, the n
+ ewest class of The Comedy Studio Comedy School takes to the stage\, some f
+ or the first time\, to showcase what they’ve created over the past two m
+ onths. Join us for a great afternoon of new comedic talent with some seaso
+ ned local favorites sprinkled in.\nTickets: https://www.thecomedystudio.co
+ m/checkout/8c2a6f6a-e0f1-4fb0-a45b-7ecffedcc3d2
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/8c2a6f6a-e0f1-4fb0-a45b-7ecff
+ edcc3d2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Cam Ohh
+DTSTART:20270411T220000Z
+DTEND:20270411T233000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-1cbee4d26293e815@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy) \, featuring THE BEST in Boston comedy with a different weekly 
+ headliner. So grab a drink\, a snack\, settle in\, and let the best comedi
+ ans in the city deliver the perfect end to your weekend. No Sunday Scaries
+  Here! Cam Ohh is a rising star in the New England comedy scene.\nTickets:
+  https://www.thecomedystudio.com/checkout/fb4ece6a-e6d7-44c9-9daf-6f575aaf
+ d34b
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/fb4ece6a-e6d7-44c9-9daf-6f575
+ aafd34b
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ellen Sugarman
+DTSTART:20270414T233000Z
+DTEND:20270415T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-cf330e3d20b9b4b2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Ellen Sugarman 's
+  comedy has been called both accessible and unique. Her outrageous\, unspa
+ ring takes on everyday topics have won over audiences from the Northeast t
+ o the Southwest and everywhere in between.\nTickets: https://www.thecomedy
+ studio.com/checkout/a6ce9ffa-de46-4c78-944b-b92ce6a8390e
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/a6ce9ffa-de46-4c78-944b-b92ce
+ 6a8390e
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Matt Fulchiron
+DTSTART:20270415T233000Z
+DTEND:20270416T010000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-1afa28fbebfcab1c@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
+ Show at 730pm. Please Arrive Early to Guarantee Seating. Matt Fulchiron is
+  an odd and uniquely hilarious comedian. Matt has been seen on his own Com
+ edy Central special\, Last Comic Standing\, Your Mom’s House Podcast\, T
+ osh.0\, Carson Daly\, and The Late Late Show on CBS. He has toured extensi
+ vely as a headliner\, and also as an opening act for both Tom Segura and D
+ aniel Tosh. Matt has an eccentric comedic style that you’ll have to see 
+ to understand.\nTickets: https://www.thecomedystudio.com/checkout/3c0adcc8
+ -77aa-4f2a-8387-e83a13cac50c
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/3c0adcc8-77aa-4f2a-8387-e83a1
+ 3cac50c
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ruby Setnik
+DTSTART:20270416T231500Z
+DTEND:20270417T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-958b7d124afecbb2@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm show / Doors at 9 for the 930pm Show Ruby Setnik was a standou
+ t in the latest Netflix Introducing showcase\, recorded in Los Angeles May
+  2025. Ruby started her stand up career while she was still in high school
+ . Now 25 years old and "way hotter\," Ruby is described as "charismatic" a
+ nd "unapologetic" in her style of joke telling. Originally from Sacramento
+ \, Ruby has made a name for herself in New York and tours nationwide.\nTic
+ kets: https://www.thecomedystudio.com/checkout/e6934cd2-4fc0-4bd9-9017-5cb
+ 8b2f71a45
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/e6934cd2-4fc0-4bd9-9017-5cb8b
+ 2f71a45
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ruby Setnik
+DTSTART:20270417T013000Z
+DTEND:20270417T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-4b4ce1cab1360aae@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm show / Doors at 9 for the 930pm Show Ruby Setnik was a standou
+ t in the latest Netflix Introducing showcase\, recorded in Los Angeles May
+  2025. Ruby started her stand up career while she was still in high school
+ . Now 25 years old and "way hotter\," Ruby is described as "charismatic" a
+ nd "unapologetic" in her style of joke telling. Originally from Sacramento
+ \, Ruby has made a name for herself in New York and tours nationwide.\nTic
+ kets: https://www.thecomedystudio.com/checkout/a8b174a8-23c3-4fb5-b717-df7
+ 7e1b3c78b
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/a8b174a8-23c3-4fb5-b717-df77e
+ 1b3c78b
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ruby Setnik
+DTSTART:20270417T231500Z
+DTEND:20270418T004500Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-86b05266c9180483@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm show / Doors at 9 for the 930pm Show Ruby Setnik was a standou
+ t in the latest Netflix Introducing showcase\, recorded in Los Angeles May
+  2025. Ruby started her stand up career while she was still in high school
+ . Now 25 years old and "way hotter\," Ruby is described as "charismatic" a
+ nd "unapologetic" in her style of joke telling. Originally from Sacramento
+ \, Ruby has made a name for herself in New York and tours nationwide.\nTic
+ kets: https://www.thecomedystudio.com/checkout/fb424ad2-d6df-44f5-b799-97d
+ cb33c2df8
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/fb424ad2-d6df-44f5-b799-97dcb
+ 33c2df8
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TCS presents: Ruby Setnik
+DTSTART:20270418T013000Z
+DTEND:20270418T030000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-dc61d256a9947076@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Doors at 615pm fo
+ r the 715pm show / Doors at 9 for the 930pm Show Ruby Setnik was a standou
+ t in the latest Netflix Introducing showcase\, recorded in Los Angeles May
+  2025. Ruby started her stand up career while she was still in high school
+ . Now 25 years old and "way hotter\," Ruby is described as "charismatic" a
+ nd "unapologetic" in her style of joke telling. Originally from Sacramento
+ \, Ruby has made a name for herself in New York and tours nationwide.\nTic
+ kets: https://www.thecomedystudio.com/checkout/699e732f-453b-4fda-ae20-633
+ db066dda1
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/699e732f-453b-4fda-ae20-633db
+ 066dda1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Best w/ headliner Katie Arroyo
+DTSTART:20270418T220000Z
+DTEND:20270418T233000Z
+DTSTAMP:20261223T180927Z
+UID:comedy-studio-h-a91c10931e4f72e9@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20\n18+ w/ 2-Item Suggested Minimum. Please Arrive Ear
+ ly to Guarantee Seating. Wind down your weekend with "Sunday Best"\, a pre
+ mier weekly stand-up comedy showcase\, lovingly curated by Jeff Zamaria (L
+ FM Comedy)\, featuring THE BEST in Boston comedy with a different headline
+ r. So grab a drink\, a snack\, settle in\, and let the best comedians in t
+ he city deliver the perfect end to your weekend. No Sunday Scaries Here!\n
+ Tickets: https://www.thecomedystudio.com/checkout/d2b9355e-aadd-42ae-8836-
+ d7ab33e7d895
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.thecomedystudio.com/checkout/d2b9355e-aadd-42ae-8836-d7ab3
+ 3e7d895
+END:VEVENT
+END:VCALENDAR

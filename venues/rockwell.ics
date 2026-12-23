@@ -1,0 +1,1512 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Rockwell, 255 Elm St, Somerville, MA 02
+ 144.
+NAME:The Rockwell
+X-WR-CALNAME:The Rockwell
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/rockwell.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:J.F. Harris
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13355@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $25\nJ.F. Harris This December\, LA’s J.F. Ha
+ rris is bringing his brand new hour to The Rockwell! Including four storie
+ s about the miracle of birth\, engagement disasters\, toxic masculinity\, 
+ and fashion faux passes\, this is a show you do NOT want to miss. J.F. Har
+ ris is a stand-up comedian who made his television debut when Bill Burr ha
+ nd-picked him for The Ringers on Comedy Central\, a lineup Burr called “
+ the best of the new best.” Shortly after\, J.F.\nDetails: https://theroc
+ kwell.org/calendar/j-f-harris/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/j-f-harris/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Sloppy Boys
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-12918@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $25\nThe Sloppy Boys The Sloppy Boys are a Los 
+ Feliz\, California based party rock band comprised of Mike Hanford\, Jeffe
+ rson Dutton\, and Tim Kalpakis from the comedy group The Birthday Boys . I
+ n 2022\, the boys travelled to the legendary Sonic Ranch Studios where the
+ y teamed with super-producer Money Mark (Beastie Boys\, Beck) to record th
+ eir fourth album Sonic Ranch.\nDetails: https://therockwell.org/calendar/t
+ he-sloppy-boys/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/the-sloppy-boys/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010206@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-02/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-02/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:‘SLC Punk’ Watch Party + Unplugged Performances
+DTSTART:20270103T190000Z
+DTEND:20270103T210000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13202@show-aggregator
+SEQUENCE:0
+CATEGORIES:Community,Film,Live Events,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $12 – $20\n‘SLC Punk’ Movie Watch Party + Unplugg
+ ed Performances Featuring Kooked Out\, Anemoia\, & Katie and The Roses + M
+ erch Swap! The Scene Within The Scene Presents its first Movie Watch Party
+ \, Merch Swap and Acoustic Unplugged Series on January 3rd at The Rockwell
+  in Davis Square. Movie: The 1998 cult classic ‘SLC Punk’ Merch Swap: 
+ Bring your merch\, trade\, exchange\, donate with local artists\, musician
+ s and friends. Acoustic unplugged performances by Kooked Out\, Anemoia and
+  Katie and The Roses.\nDetails: https://therockwell.org/calendar/slc-punk-
+ unplugged/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/slc-punk-unplugged/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dock Street Fight Club\, Nate Deslauriers\, The John Wood Band
+DTSTART:20270108T000000Z
+DTEND:20270108T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13558@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nDock Street Fight Club\, Nate Deslauriers
+ \, The John Wood Band ARTIST BIO: The John Wood Band is a s oulful six-pie
+ ce indie rock band out of Wilmington\, NC. Formed at UNCW\, led by songwri
+ ter John Wood. Known for dynamic\, electric sets. The John Wood Band Nate 
+ Deslauriers Dock Street Fight Club Presented by The Rockwell Timeline: DOO
+ RS: 7:00 PM SHOW: 8:00 PM Age Limit: This event is All Ages ID: Valid ID r
+ equired for Alcohol Consumption Start Time: Performances will begin no lat
+ er than 15 minutes...\nDetails: https://therockwell.org/calendar/dsfc-nate
+ -deslauriers-the-john-wood-band/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/dsfc-nate-deslauriers-the-john-wood-b
+ and/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010207@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-08/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-08/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chemystery
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13421@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30 – $40\nBoston Magic Lab Presents: Chemystery Bost
+ on Magic Lab presents: Chemystery — A showcase of some of the best magic
+ ians in the world\, alongside some of New England’s newest & most exciti
+ ng acts! Legendary magicians meet local rising stars. For one night only\,
+  you don’t need to fly to the Magic Castle in Los Angeles or to a Las Ve
+ gas theater. World class magic is coming right to Somerville.\nDetails: ht
+ tps://therockwell.org/calendar/chemystery/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/chemystery/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270111T230000Z
+DTEND:20270112T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010224@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-01-11/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-01-11/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Declaw\, Glass House & Ilway
+DTSTART:20270114T000000Z
+DTEND:20270114T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13480@show-aggregator
+SEQUENCE:0
+CATEGORIES:Indie Rock,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nDeclaw\, Glass House & Ilway Three of Bost
+ on’s finest rock bands unite for the first time. ARTIST BIOS: Declaw –
+  Three piece from Boston playing 90’s inspired songs entirely too loud. 
+ Glass House – Jon\, Mark\, Javi\, and Nick singing and playing guitars\,
+  bass\, and drums. Ilway – the most punctual band in Boston. For fans of
+  doomscrolling and cat pets.\nDetails: https://therockwell.org/calendar/de
+ claw-glass-house-ilway/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/declaw-glass-house-ilway/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010209@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-15/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-15/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zach Schiffman: Flight Risk
+DTSTART:20270116T023000Z
+DTEND:20270116T043000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13484@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $25\nZach Schiffman: Flight Risk Zach Schiffman
+  ( New York Magazine) flies too close to the sun with an hour of stand-up 
+ comedy that will surely get him in trouble somehow. Coming to see this sho
+ w is supporting a man in danger. ARTIST BIO: Zach Schiffman is a comedian 
+ and producer\, currently a writer and editor at New York Magazine. He’s 
+ a fixture in the Brooklyn stand-up scene\, a prominent live-show producer.
+  His comedy has been featured in Vogue\, Brooklyn Magazine\, Wussy Mag\, T
+ heatrely.\nDetails: https://therockwell.org/calendar/zach-schiffman-flight
+ -risk/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/zach-schiffman-flight-risk/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival 2027
+DTSTART:20270116T153000Z
+DTEND:20270116T173000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13410@show-aggregator
+SEQUENCE:0
+CATEGORIES:Community,Live Events,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35\nBoston Celtic Music Festival 2027 The 24th annual 
+ Boston Celtic Music Festival presented by Passim\, known as BCMFest\, retu
+ rns to Club Passim\, Somerville Theatre\, Crystal Ballroom\, Arts at the A
+ rmory\, and The Rockwell January 14-17\, 2027. Presented by Passim\, a Cam
+ bridge-based non-profit that supports a vibrant music community through Cl
+ ub Passim\, the Passim School of Music\, artist grants and outreach initia
+ tives.\nDetails: https://therockwell.org/calendar/boston-celtic-music-fest
+ ival-2027/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/boston-celtic-music-festival-2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010210@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-16/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-16/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:@ — SOLD OUT!
+DTSTART:20270118T000000Z
+DTEND:20270118T033000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13374@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nPrice: $27\n@ with support from Wendy Eisenberg SOC
+ IAL MEDIA: @at.songs Presented by Get To The Gig & MassConcerts Timeline: 
+ Doors 7:00 PM Show 8:00 PM Age Limit: This event is All Ages ID: Valid ID 
+ required for Alcohol Consumption/Entry Start Time: Performances will begin
+  no later than 15 minutes after stated show time. Refund Policy: REFUNDS D
+ ETERMINED BY GET TO THE GIG. ADA Accessibility: The Rockwell is partially 
+ ADA Accessible with an elevator and restrooms in saloon wide enough for wh
+ eelchair use.\nDetails: https://therockwell.org/calendar/at/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/at/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270118T230000Z
+DTEND:20270119T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010225@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-01-18/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-01-18/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grand View Point x Hot Start
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13435@show-aggregator
+SEQUENCE:0
+CATEGORIES:Indie Rock,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nGrand View Point x Hot Start Come hangout 
+ with a couple of Boston’s hottest up-and-coming indie bands. Both Grand 
+ View Point and Hot Start will take you on a ride through a universe of sur
+ f\, grit\, jam\, groove\, and energy. SOCIAL MEDIA: @grandviewpointma / @h
+ otstartband Presented by The Rockwell Timeline: DOORS: 7:00 PM SHOW: 8:00 
+ PM Age Limit: This event is All Ages ID: Valid ID required for Alcohol Con
+ sumption Start Time: Performances will begin no later than 15 minutes afte
+ r stated show time.\nDetails: https://therockwell.org/calendar/grand-view-
+ point-x-hot-start/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/grand-view-point-x-hot-start/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270123T000000Z
+DTEND:20270123T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010211@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-22/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-22/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Collective Impulse: Ensemble Clown
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010266@show-aggregator
+SEQUENCE:0
+CATEGORIES:Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $240 – $320\nCollective Impulse : Ensemble Clown A wo
+ rkshop in radical collaboration. What happens when we stop trying to be in
+ teresting individually and start paying attention to what’s happening be
+ tween us? This workshop explores the possibilities of ensemble clowning—
+ where listening\, shared impulse\, and collective play become the driving 
+ forces of performance. Through physical exercises and group improvisation 
+ we’ll investigate what it means to think\, move\, and create as an ensem
+ ble.\nDetails: https://therockwell.org/calendar/collective-impulse-ensembl
+ e-clown/2027-01-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/collective-impulse-ensemble-clown/202
+ 7-01-23/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010212@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-23/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-23/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Collective Impulse: Ensemble Clown
+DTSTART:20270124T150000Z
+DTEND:20270124T170000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010267@show-aggregator
+SEQUENCE:0
+CATEGORIES:Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $240 – $320\nCollective Impulse : Ensemble Clown A wo
+ rkshop in radical collaboration. What happens when we stop trying to be in
+ teresting individually and start paying attention to what’s happening be
+ tween us? This workshop explores the possibilities of ensemble clowning—
+ where listening\, shared impulse\, and collective play become the driving 
+ forces of performance. Through physical exercises and group improvisation 
+ we’ll investigate what it means to think\, move\, and create as an ensem
+ ble.\nDetails: https://therockwell.org/calendar/collective-impulse-ensembl
+ e-clown/2027-01-24/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/collective-impulse-ensemble-clown/202
+ 7-01-24/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mike Glazer Self Destructs
+DTSTART:20270125T000000Z
+DTEND:20270125T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13457@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nMike Glazer Self Destructs True stories ab
+ out the CIA\, Taylor Swift\, Kanye West\, Olympic roller hockey\, opium ru
+ nning\, and the creator of Netflix’s Is It Cake? A washed-up roller hock
+ ey goalie gets high and sees a double feature of The Exorcist and Taylor S
+ wift’s The Eras Tour movie . That night leads to an adventure involving 
+ Travis Kelce-Swift\, Kanye West\, death threats\, becoming the CIA on Inst
+ agram\, and marrying the creator of Netflix’s hit show Is It Cake?\nDeta
+ ils: https://therockwell.org/calendar/mike-glazer-self-destructs/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/mike-glazer-self-destructs/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270125T230000Z
+DTEND:20270126T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010226@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-01-25/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-01-25/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jean Paul Jean Paul
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+DTSTAMP:20261223T220052Z
+UID:rockwell-s-13561@show-aggregator
+SEQUENCE:1
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nJean Paul Jean Paul With support from The 
+ Shallows\, Public Faces\, and theWorst SOCIAL MEDIA: Jean Paul Jean Paul T
+ he Shallows Presented by The Rockwell Timeline: DOORS: 7:00 PM SHOW: 8:00 
+ PM Age Limit: This event is All Ages ID: Valid ID required for Alcohol Con
+ sumption/Entry Start Time: Performances will begin no later than 15 minute
+ s after stated show time. Refund Policy: All sales are final. No Refunds.
+ \nDetails: https://therockwell.org/calendar/jean-paul-jean-paul-2/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/jean-paul-jean-paul-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010213@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-29/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-29/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270131T000000Z
+DTEND:20270131T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010214@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-01-30/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-01-30/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Side Door: The Canobie Release Show
+DTSTART:20270201T010000Z
+DTEND:20270201T030000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13533@show-aggregator
+SEQUENCE:0
+CATEGORIES:Dance\, Circus\, & Physical Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nSide Door: The Canobie Release Show An unf
+ orgettable evening of performance art\, music\, and surprises. We invite y
+ ou to join us as we attempt to resurrect the past in this strange new age
+ \, celebrating the changes and to fully immerse yourself in the world of t
+ he Side Door *DISCLAIMER:* This show contains nudity. Please be aware of t
+ his prior to the show.\nDetails: https://therockwell.org/calendar/side-doo
+ r-the-canobie-release-show/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/side-door-the-canobie-release-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270201T230000Z
+DTEND:20270202T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010227@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-02-01/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-02-01/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wes Parker
+DTSTART:20270203T000000Z
+DTEND:20270203T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13490@show-aggregator
+SEQUENCE:0
+CATEGORIES:Indie Rock,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $18 – $20\nWes Parker SOCIAL MEDIA: @phat_wes Present
+ ed by Get To The Gig & MassConcerts Timeline: Doors 7:00 PM Show 8:00 PM A
+ ge Limit: This event is All Ages ID: Valid ID required for Alcohol Consump
+ tion Start Time: Performances will begin no later than 15 minutes after st
+ ated show time. Refund Policy: REFUNDS DETERMINED BY GET TO THE GIG. ADA A
+ ccessibility: The Rockwell is partially ADA Accessible with an elevator an
+ d restrooms in saloon wide enough for wheelchair use.\nDetails: https://th
+ erockwell.org/calendar/wes-parker/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/wes-parker/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Andrei Airapetov
+DTSTART:20270204T003000Z
+DTEND:20270204T023000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13523@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $55 – $105\nAndrei Airapetov Andrey Ayrapetov is comi
+ ng to America. Finally! On February 3rd\, stand-up comedian Andrey Ayrapet
+ ov will perform in Boston as part of his first-ever U.S. tour. He’ll be 
+ sharing everything that’s been on his mind lately—life\, people\, mone
+ y\, relationships\, death\, and all those other topics you’re usually be
+ tter off not talking about. It’ll be funny. Sometimes\, it’ll be awkwa
+ rd. And sometimes\, it’ll be hilarious precisely because it’s awkward.
+ \nDetails: https://therockwell.org/calendar/andrei-airapetov/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/andrei-airapetov/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Charles McBee: “You Had To Be There”
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-12638@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $24 – $35\nCharles McBee: “You Had To Be There” S
+ HOW DESCRIPTION: Step into the good old days and laugh your way through th
+ em. Comedian Charles McBee takes the stage for a full hour of sharp\, warm
+ \, and wildly funny stand-up about love\, life\, and everything that made 
+ the 1900s… well\, the 1900s. Audiences can’t stop raving\, and it’s 
+ easy to see why.\nDetails: https://therockwell.org/calendar/charles-mcbee-
+ 2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/charles-mcbee-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010215@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-02-05/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-02-05/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270207T000000Z
+DTEND:20270207T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010216@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-02-06/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-02-06/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Girl Ultra: el Tour de RRRomeo
+DTSTART:20270208T000000Z
+DTEND:20270208T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13283@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $22 – $25\nGirl Ultra: el Tour de RRRomeo mexican cho
+ ry de vanguardia SOCIAL MEDIA: @girlultra Presented by Get To The Gig & Ma
+ ssConcerts Timeline: Doors 7:00 PM Show 8:00 PM Age Limit: This event is A
+ ll Ages ID: Valid ID required for Alcohol Consumption Start Time: Performa
+ nces will begin no later than 15 minutes after stated show time. Refund Po
+ licy: REFUNDS DETERMINED BY GET TO THE GIG.\nDetails: https://therockwell.
+ org/calendar/girl-ultra-el-tour-de-rrromeo/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/girl-ultra-el-tour-de-rrromeo/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270208T230000Z
+DTEND:20270209T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010228@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-02-08/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-02-08/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brown Horse
+DTSTART:20270210T000000Z
+DTEND:20270210T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13438@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $25\nBrown Horse SOCIAL MEDIA: @brownhorse_band
+  Presented by Get To The Gig & MassConcerts Timeline: Doors 7:00 PM Show 8
+ :00 PM Age Limit: This event is All Ages ID: Valid ID required for Alcohol
+  Consumption Start Time: Performances will begin no later than 15 minutes 
+ after stated show time. Refund Policy: REFUNDS DETERMINED BY GET TO THE GI
+ G. ADA Accessibility: The Rockwell is partially ADA Accessible with an ele
+ vator and restrooms in saloon wide enough for wheelchair use.\nDetails: ht
+ tps://therockwell.org/calendar/brown-horse/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/brown-horse/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270213T000000Z
+DTEND:20270213T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010217@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-02-12/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-02-12/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010218@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-02-13/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-02-13/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270215T230000Z
+DTEND:20270216T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010229@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-02-15/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-02-15/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270220T000000Z
+DTEND:20270220T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010219@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-02-19/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-02-19/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bouffon Workshop: Flocking\, Mocking & Madness with Eric Davis & L
+ ia Tamborra
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010190@show-aggregator
+SEQUENCE:0
+CATEGORIES:Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $250\nBouffon Workshop: Flocking\, Mocking & Madness wi
+ th Eric Davis & Lia Tamborra The World laughs at the Clown\, but the Bouff
+ ons laugh at the World! Unleash your inner Bouffon in an explosion of fun 
+ and comedy gold. Imagine a wild-eyed pack of Players\, ecstatic to mock an
+ ything and everything. Ridiculous\, confronting and poetic\, this Satyric 
+ chorus teeters on the seesaw of fun and uncomfortable truth. To begin this
+  journey\, we focus on the role of “The Player”.\nDetails: https://the
+ rockwell.org/calendar/bouffon-workshop-with-eric-davis/2027-02-20/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/bouffon-workshop-with-eric-davis/2027
+ -02-20/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sh!t-Faced Shakespeare: Romeo & Juliet
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010220@show-aggregator
+SEQUENCE:0
+CATEGORIES:Theater
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $32.50 – $37.88\nSh!t-Faced Shakespeare: Romeo & Juli
+ et “Call me but love\, and I’ll be new baptized.” There is no love l
+ ost between the Capulet and Montague families and everyone in Verona knows
+  it. Certainly the only way to mend centuries of bad blood is by having tw
+ o forlorn teenagers from opposite households fall in love with each other
+ \, right? Nothing that a swig (or two) of the finest spirits can’t fix!
+ \nDetails: https://therockwell.org/calendar/sht-faced-shakespeare-romeo-ju
+ liet/2027-02-20/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
+ 27-02-20/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bouffon Workshop: Flocking\, Mocking & Madness with Eric Davis & L
+ ia Tamborra
+DTSTART:20270221T150000Z
+DTEND:20270221T170000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010262@show-aggregator
+SEQUENCE:0
+CATEGORIES:Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $250\nBouffon Workshop: Flocking\, Mocking & Madness wi
+ th Eric Davis & Lia Tamborra The World laughs at the Clown\, but the Bouff
+ ons laugh at the World! Unleash your inner Bouffon in an explosion of fun 
+ and comedy gold. Imagine a wild-eyed pack of Players\, ecstatic to mock an
+ ything and everything. Ridiculous\, confronting and poetic\, this Satyric 
+ chorus teeters on the seesaw of fun and uncomfortable truth. To begin this
+  journey\, we focus on the role of “The Player”.\nDetails: https://the
+ rockwell.org/calendar/bouffon-workshop-with-eric-davis/2027-02-21/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/bouffon-workshop-with-eric-davis/2027
+ -02-21/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Make Fascism Fun Again
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13521@show-aggregator
+SEQUENCE:0
+CATEGORIES:Clown,Comedy,Sketch Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $25\nMake Fascism Fun Again A psycho-sexual fev
+ er dream What do Dad \, The Government and God have in common? And why doe
+ s that make you so horny? Join our Bouffons as they suck the oozing tit of
+  tyranny\, and secrete the glory drunk goo of fascism. Part revival\, part
+  rally\, part pageant\, part nightmare\, Make Fascism Fun Again rummages t
+ hrough our collective appetite for obedience\, and the warm wet promise th
+ at someone else might finally take responsibility.\nDetails: https://thero
+ ckwell.org/calendar/make-fascism-fun-again/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/make-fascism-fun-again/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270222T230000Z
+DTEND:20270223T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010230@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-02-22/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-02-22/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ryan Conner
+DTSTART:20270227T000000Z
+DTEND:20270227T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-12860@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $30\nRyan Conner ARTIST BIO: Ryan Conner is tou
+ ring in support of his new memoir about his family\, 12 Guys Walk Into a K
+ itchen (available everywhere books are sold). Originally from Virginia\, R
+ yan has been on the Late Late Show with James Corden \, and was a Top-10 f
+ inalist on the final season of NBC’s Last Comic Standing \, where judge 
+ Norm MacDonald called his first set “The best I’ve seen in five years.
+ ” Ryan’s special Live from DC is on Amazon and Tubi.\nDetails: https:/
+ /therockwell.org/calendar/ryan-conner/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/ryan-conner/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rebounder – The Downtown People Tour
+DTSTART:20270301T000000Z
+DTEND:20270301T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13546@show-aggregator
+SEQUENCE:0
+CATEGORIES:Indie Rock,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $18 – $22\nRebounder – The Downtown People Tour SOC
+ IAL MEDIA: @reboundernyc Presented by Get To The Gig & MassConcerts Timeli
+ ne: Doors 7:00 PM Show 8:00 PM Age Limit: This event is All Ages ID: Valid
+  ID required for Alcohol Consumption Start Time: Performances will begin n
+ o later than 15 minutes after stated show time. Refund Policy: REFUNDS DET
+ ERMINED BY GET TO THE GIG. ADA Accessibility: The Rockwell is partially AD
+ A Accessible with an elevator and restrooms in saloon wide enough for whee
+ lchair use.\nDetails: https://therockwell.org/calendar/rebounder-the-downt
+ own-people-tour/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/rebounder-the-downtown-people-tour/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Physical Comedy Technique: Acting & Clowning Shake Hands
+DTSTART:20270301T230000Z
+DTEND:20270302T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010231@show-aggregator
+SEQUENCE:0
+CATEGORIES:Acting Class,Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $400 – $500\n8 Week Clown Class with Sheriden Thomas 
+ What makes a good clown can make a better actor—and what makes a good ac
+ tor can make a better clown. Come play with the tools that make comedy wor
+ k. We’ll put timing\, progression\, dynamics\, status\, and physical sto
+ rytelling center stage\, along with a playful glossary of techniques and s
+ ayings gathered over decades of studying\, performing\, directing\, and te
+ aching acting and physical theatre.\nDetails: https://therockwell.org/cale
+ ndar/physical-comedy-technique-acting-clowning-shake-hands/2027-03-01/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/physical-comedy-technique-acting-clow
+ ning-shake-hands/2027-03-01/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Earth to Eve
+DTSTART:20270303T000000Z
+DTEND:20270303T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13350@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $70\nEarth to Eve SOCIAL MEDIA: @earth.to.eve P
+ resented by Get To The Gig & MassConcerts Timeline: Doors 7:00 PM Show 8:0
+ 0 PM VIP Details: One (1) General Admission Ticket Exclusive Private Perfo
+ rmance w/ Earth to Eve Q&A w/ Earth to Eve Meet & Greet w/ Earth to Eve Ph
+ oto Op w/ Earth to Eve Earth to Eve Tote Bag Earth to Eve Button Set Signe
+ d 11×17 Poster Souvenir Laminate w/ Lanyard Early Entry Age Limit: This e
+ vent is All Ages ID: Valid ID required for Alcohol Consumption Start Time:
+  Performances...\nDetails: https://therockwell.org/calendar/earth-to-eve/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/earth-to-eve/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Liz Miele
+DTSTART:20270305T000000Z
+DTEND:20270305T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13342@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25 – $30\nLiz Miele Liz Miele is a stand up comedian
+  who has appeared on Comedy Central\, FOX\, AXS TV\, Hulu\, NPR’s Wait W
+ ait Don’t Tell Me and CBS’s After Midnight. She recently appeared in F
+ OX’s “Best Medicine” and has been featured in The New Yorker\, NY Ti
+ mes\, Runner’s World\, Psychology Today and The Guardian. She regularly 
+ tours internationally and has 6 albums with a combined 8 million views on 
+ YouTube. Her newest special “Space Camp” is out now at youtube.com/liz
+ miele .\nDetails: https://therockwell.org/calendar/liz-miele/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/liz-miele/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Criticals
+DTSTART:20270306T000000Z
+DTEND:20270306T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13482@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music,Rock
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $18 – $20\nThe Criticals SOCIAL MEDIA: @thecriticals 
+ Presented by Get To The Gig & MassConcerts Timeline: Doors 7:00 PM Show 8:
+ 00 PM Age Limit: This event is 21+ ID: Valid ID required for Entry Start T
+ ime: Performances will begin no later than 15 minutes after stated show ti
+ me. Refund Policy: REFUNDS DETERMINED BY GET TO THE GIG. ADA Accessibility
+ : The Rockwell is partially ADA Accessible with an elevator and restrooms 
+ in saloon wide enough for wheelchair use.\nDetails: https://therockwell.or
+ g/calendar/the-criticals/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/the-criticals/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2-Day Clown Intensive w Gemma Soldati
+DTSTART:20270306T143000Z
+DTEND:20270306T163000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010188@show-aggregator
+SEQUENCE:0
+CATEGORIES:Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $200 – $300\n2-Day Clown Intensive w Gemma Soldati Di
+ scover and reunite with your playful spirit and comedic vocabulary in this
+  workshop of fun. Using clown\, physical games\, costume and improvisation
+ \, we’ll explore our imagination\, pleasure\, and our relationship with 
+ an audience. This workshop will help participants unleash their muse and c
+ onfront their doubt.\nDetails: https://therockwell.org/calendar/2-day-clow
+ n-intensive-w-gemma-soldati/2027-03-06/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/2-day-clown-intensive-w-gemma-soldati
+ /2027-03-06/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2-Day Clown Intensive w Gemma Soldati
+DTSTART:20270307T143000Z
+DTEND:20270307T163000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-10010189@show-aggregator
+SEQUENCE:0
+CATEGORIES:Classes,Clown Class
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $200 – $300\n2-Day Clown Intensive w Gemma Soldati Di
+ scover and reunite with your playful spirit and comedic vocabulary in this
+  workshop of fun. Using clown\, physical games\, costume and improvisation
+ \, we’ll explore our imagination\, pleasure\, and our relationship with 
+ an audience. This workshop will help participants unleash their muse and c
+ onfront their doubt.\nDetails: https://therockwell.org/calendar/2-day-clow
+ n-intensive-w-gemma-soldati/2027-03-07/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/2-day-clown-intensive-w-gemma-soldati
+ /2027-03-07/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Worldpeace DMT
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13379@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music,Pop
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $25\nWorldpeace DMT SOCIAL MEDIA: world.peace.d
+ mt Presented by Get To The Gig & MassConcerts Timeline: Doors 7:00 PM Show
+  8:00 PM Age Limit: This event is 21+ ID: Valid ID required for Entry Star
+ t Time: Performances will begin no later than 15 minutes after stated show
+  time. Refund Policy: REFUNDS DETERMINED BY GET TO THE GIG. ADA Accessibil
+ ity: The Rockwell is partially ADA Accessible with an elevator and restroo
+ ms in saloon wide enough for wheelchair use.\nDetails: https://therockwell
+ .org/calendar/worldpeace-dmt/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/worldpeace-dmt/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Max Davidson Does New Material
+DTSTART:20270314T003000Z
+DTEND:20270314T023000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13401@show-aggregator
+SEQUENCE:0
+CATEGORIES:Magic
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $30 – $35\nMax Davidson Does New Material Max Davidso
+ n Does New Material Fresh off a critically acclaimed Edinburgh Fringe Run 
+ (*****Rhys Reviews\, *****Theater Lights Happy Nights\, ****The Theatre Re
+ viewer\, ****Another Hundred Shows)\, Max Davidson returns to Boston with 
+ a brand new show. Expect more mind-reading\, magic\, and storytelling\, bl
+ ended together to create a performance praised as “Genuinely Astonishing
+ ” (The Theatre Reviewer) and “Utterly Mesmerising” (Theater Lights H
+ appy Nights).\nDetails: https://therockwell.org/calendar/max-davidson-does
+ -new-material/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/max-davidson-does-new-material/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DUG
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13471@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $18 – $22\nDUG SOCIAL MEDIA: @dugworld Presented by G
+ et To The Gig & MassConcerts Timeline: Doors 7:00 PM Show 8:00 PM Age Limi
+ t: This event is All Ages ID: Valid ID required for Alcohol Consumption St
+ art Time: Performances will begin no later than 15 minutes after stated sh
+ ow time. Refund Policy: REFUNDS DETERMINED BY GET TO THE GIG. ADA Accessib
+ ility: The Rockwell is partially ADA Accessible with an elevator and restr
+ ooms in saloon wide enough for wheelchair use.\nDetails: https://therockwe
+ ll.org/calendar/dug/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/dug/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Declan J. Donovan
+DTSTART:20270323T230000Z
+DTEND:20270324T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13448@show-aggregator
+SEQUENCE:0
+CATEGORIES:Bedroom Pop,Music,Pop
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $25 – $75\nDeclan J. Donovan SOCIAL MEDIA: @declanjdo
+ novan Presented by Get To The Gig & MassConcerts Timeline: VIP Doors 6:00 
+ PM Doors 7:00 PM Show 8:00 PM VIP Includes: GA Ticket Early entry to the v
+ enue Signed Poster One (1) Merch Item Photo Opportunity Age Limit: This ev
+ ent is All Ages ID: Valid ID required for Alcohol Consumption Start Time: 
+ Performances will begin no later than 15 minutes after stated show time. R
+ efund Policy: REFUNDS DETERMINED BY GET TO THE GIG.\nDetails: https://ther
+ ockwell.org/calendar/declan-j-donovan/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/declan-j-donovan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Melissa Strype
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13551@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Music,Rock
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $25\nMelissa Strype Melissa Strype : Album rele
+ ase comedy show Melissa Strype brings her rock and roll comedy show to The
+  Rockwell on March 24th. READY TO SPRAY is an hour of original music and c
+ omedy that will skyrocket you to extreme levels of empowerment regarding Q
+ ueefs\, discharge\, and more. ARTIST BIO: Melissa Strype is a Comedian bas
+ ed in Los Angeles.\nDetails: https://therockwell.org/calendar/melissa-stry
+ pe/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/melissa-strype/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Under The Rug
+DTSTART:20270328T230000Z
+DTEND:20270329T023000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13566@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $23 – $28\nUnder The Rug with support from Dedric Cla
+ rk The Salesman: Odd alt outfit: almost-too-dark humor\, big irreverence\,
+  lush\, humongous recordings. ^^ NEW SONG OUT NOW! ALBUM “HOW TO KILL TH
+ E WORLD” HERE: https://open.spotify.com/album/5sj1FZlZp8W82hqJ7SJRx5?si=
+ 1c04ff22cd3b4423 SOCIAL MEDIA: https://www.instagram.com/undertherugmusic 
+ Presented by Get To The Gig & MassConcerts Timeline: Doors 7:00 PM Show 8:
+ 00 PM Age Limit: This event is All Ages ID: Valid ID required for Alcohol 
+ Consumption Start...\nDetails: https://therockwell.org/calendar/under-the-
+ rug/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/under-the-rug/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Altbloom / DOUBLECAMP
+DTSTART:20270401T230000Z
+DTEND:20270402T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13347@show-aggregator
+SEQUENCE:0
+CATEGORIES:Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $70\nAltbloom / DOUBLECAMP Camp Bloom Tour SOCI
+ AL MEDIA: @altbloom / @doublecampmusic Presented by Get To The Gig & MassC
+ oncerts Timeline: Doors 7:00 PM Show 8:00 PM VIP Details: One GA ticket 4 
+ song acoustic performance Exclusive VIP Collectible: Signed VIP lanyard Me
+ et & Greet Experience First Access to Merch VIP tickets will be available 
+ to purchase until April 1\, 2027 at 2:00PM ET.\nDetails: https://therockwe
+ ll.org/calendar/altbloom-doublecamp/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/altbloom-doublecamp/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Becca Bastos is SYNCING
+DTSTART:20270409T230000Z
+DTEND:20270410T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13584@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $15 – $20\nBecca Bastos is SYNCING SYNCING is a four-
+ act play that takes the audience through a woman’s cycle\, with Becca pe
+ rsonifying each phase and using comedy\, characters\, and multimedia to ex
+ plore the emotional shifts that move through a woman’s inner world over 
+ the course of a month. It’s funny and honest and unmistakably hers\, and
+  it feels like exactly the kind of story that finds its feet at the Fringe
+ .\nDetails: https://therockwell.org/calendar/becca-bastos-is-syncing/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/becca-bastos-is-syncing/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Two Look-Alikes
+DTSTART:20270411T170000Z
+DTEND:20270411T190000Z
+DTSTAMP:20261223T220052Z
+UID:rockwell-s-13592@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy
+CREATED:20261223T220052Z
+DESCRIPTION:Price: $25 – $30\nThe Two Look-Alikes Presented by The Rockw
+ ell and the Pazzi Lazzi Troupe When two look-alikes cross paths\, chaos is
+  inevitable! Get ready for mistaken identities\, ridiculous mix-ups\, and 
+ the irresistible mischief of Commedia dell’Arte! Improvised by Pazzi Laz
+ zi Troupe from a late 1500s Italian scenario\, this hilarious adventure tr
+ aces its roots to Plautus’ The Menaechmi\, a comic masterpiece that late
+ r inspired Shakespeare and Goldoni.\nDetails: https://therockwell.org/cale
+ ndar/the-two-look-alikes/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/the-two-look-alikes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HELL TO PAY: Book Launch
+DTSTART:20270412T233000Z
+DTEND:20270413T013000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13587@show-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $16 – $34\nHELL TO PAY: Book Launch Side Quest Books 
+ & Games is thrilled to host Kylie Lee Baker on tour for her latest dark co
+ medy horror of demons and roommates: “Hell to Pay”! Join us for an eve
+ ning of conversation\, audience Q&A\, and a meet & greet signing line with
+  Kylie. Please be sure to purchase the entry ticket you want. “Entry Onl
+ y” is access to the event with NO BOOK included.\nDetails: https://thero
+ ckwell.org/calendar/hell-to-pay-book-launch/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/hell-to-pay-book-launch/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeanfi Janssens
+DTSTART:20270413T230000Z
+DTEND:20270414T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13548@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $50 – $80\nJeanfi Janssens Back by popular demand! Af
+ ter his successful 2025 U.S. tour\, Jeanfi Janssens is returning for a bra
+ nd-new North American tour. A regular on Laurent Ruquier’s popular radio
+  show “Les Grosses Têtes”\, Jeanfi brings his hilarious and irreveren
+ t humor to the stage in his stand-up show “Tombé du ciel” (Fallen fro
+ m the Sky)\, a first-class journey through his life\, from his chaotic day
+ s at boarding school with bewildered nuns to unexpected celebrity encounte
+ rs and medical mishaps.\nDetails: https://therockwell.org/calendar/jeanfi-
+ janssens/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/jeanfi-janssens/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Man The Myth The Meatslab
+DTSTART:20270417T230000Z
+DTEND:20270418T010000Z
+DTSTAMP:20261223T180927Z
+UID:rockwell-s-13542@show-aggregator
+SEQUENCE:0
+CATEGORIES:Bedroom Pop,Blues,Music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $20 – $24\nThe Man The Myth The Meatslab SOCIAL MEDIA
+ : @themanthemyththemeatslab Presented by Get To The Gig & MassConcerts Tim
+ eline: Doors 7:00 PM Show 8:00 PM Age Limit: This event is 21+ ID: Valid I
+ D required for Entry Start Time: Performances will begin no later than 15 
+ minutes after stated show time. Refund Policy: REFUNDS DETERMINED BY GET T
+ O THE GIG. ADA Accessibility: The Rockwell is partially ADA Accessible wit
+ h an elevator and restrooms in saloon wide enough for wheelchair use.\nDet
+ ails: https://therockwell.org/calendar/the-man-the-myth-the-meatslab/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/the-man-the-myth-the-meatslab/
+END:VEVENT
+END:VCALENDAR

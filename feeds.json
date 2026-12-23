@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "all",
+  "id": "all",
+  "name": "Greater Boston Shows",
+  "path": "all.ics",
+  "events": 971,
+  "parent": null
+ },
+ {
+  "kind": "region",
+  "id": "greater-boston",
+  "name": "Greater Boston Shows",
+  "path": "regions/greater-boston.ics",
+  "events": 971,
+  "parent": null
+ },
+ {
+  "kind": "city",
+  "id": "somerville",
+  "name": "Somerville Shows",
+  "path": "cities/somerville.ics",
+  "events": 229,
+  "parent": "greater-boston"
+ },
+ {
+  "kind": "venue",
+  "id": "rockwell",
+  "name": "The Rockwell",
+  "path": "venues/rockwell.ics",
+  "events": 64,
+  "parent": "somerville"
+ },
+ {
+  "kind": "venue",
+  "id": "arts-at-the-armory",
+  "name": "Arts at the Armory",
+  "path": "venues/arts-at-the-armory.ics",
+  "events": 64,
+  "parent": "somerville"
+ },
+ {
+  "kind": "venue",
+  "id": "burren",
+  "name": "The Burren",
+  "path": "venues/burren.ics",
+  "events": 98,
+  "parent": "somerville"
+ },
+ {
+  "kind": "venue",
+  "id": "jungle",
+  "name": "The Jungle Community Music Club",
+  "path": "venues/jungle.ics",
+  "events": 3,
+  "parent": "somerville"
+ },
+ {
+  "kind": "city",
+  "id": "cambridge",
+  "name": "Cambridge Shows",
+  "path": "cities/cambridge.ics",
+  "events": 460,
+  "parent": "greater-boston"
+ },
+ {
+  "kind": "venue",
+  "id": "lizard-lounge",
+  "name": "Lizard Lounge",
+  "path": "venues/lizard-lounge.ics",
+  "events": 24,
+  "parent": "cambridge"
+ },
+ {
+  "kind": "venue",
+  "id": "lilypad",
+  "name": "The Lilypad",
+  "path": "venues/lilypad.ics",
+  "events": 125,
+  "parent": "cambridge"
+ },
+ {
+  "kind": "venue",
+  "id": "comedy-studio",
+  "name": "The Comedy Studio",
+  "path": "venues/comedy-studio.ics",
+  "events": 107,
+  "parent": "cambridge"
+ },
+ {
+  "kind": "venue",
+  "id": "club-passim",
+  "name": "Club Passim",
+  "path": "venues/club-passim.ics",
+  "events": 73,
+  "parent": "cambridge"
+ },
+ {
+  "kind": "venue",
+  "id": "sinclair",
+  "name": "The Sinclair",
+  "path": "venues/sinclair.ics",
+  "events": 20,
+  "parent": "cambridge"
+ },
+ {
+  "kind": "venue",
+  "id": "middle-east",
+  "name": "The Middle East",
+  "path": "venues/middle-east.ics",
+  "events": 111,
+  "parent": "cambridge"
+ },
+ {
+  "kind": "city",
+  "id": "boston",
+  "name": "Boston Shows",
+  "path": "cities/boston.ics",
+  "events": 282,
+  "parent": "greater-boston"
+ },
+ {
+  "kind": "venue",
+  "id": "city-winery-boston",
+  "name": "City Winery Boston",
+  "path": "venues/city-winery-boston.ics",
+  "events": 92,
+  "parent": "boston"
+ },
+ {
+  "kind": "venue",
+  "id": "midway-cafe",
+  "name": "Midway Cafe",
+  "path": "venues/midway-cafe.ics",
+  "events": 78,
+  "parent": "boston"
+ },
+ {
+  "kind": "venue",
+  "id": "scullers",
+  "name": "Scullers Jazz Club",
+  "path": "venues/scullers.ics",
+  "events": 19,
+  "parent": "boston"
+ },
+ {
+  "kind": "venue",
+  "id": "paradise-rock-club",
+  "name": "Paradise Rock Club",
+  "path": "venues/paradise-rock-club.ics",
+  "events": 41,
+  "parent": "boston"
+ },
+ {
+  "kind": "venue",
+  "id": "brighton-music-hall",
+  "name": "Brighton Music Hall",
+  "path": "venues/brighton-music-hall.ics",
+  "events": 52,
+  "parent": "boston"
+ }
+]

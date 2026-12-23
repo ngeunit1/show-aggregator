@@ -1,0 +1,1638 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Midway Cafe, 3496 Washington St, Jamaica Pl
+ ain, MA 02130.
+NAME:Midway Cafe
+X-WR-CALNAME:Midway Cafe
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/midway-cafe.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Diamond Blues Jam (Jerry Garcia Band Tribute)
+DTSTART:20261224T003000Z
+DTEND:20261224T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1326-299678-c658a75fc2d1@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30 pm Music 8-11pm 21+ $10 cover **cash only venue*
+ * Every 4th Wednesday at Midway Cafe! Facebook: www.facebook.com/DiamondBl
+ uesJGB/ http://www.facebook.com/DiamondBluesJGB/ Bandcamp: thediamondblues
+ .bandcamp.com http://thediamondblues.bandcamp.com Videos: www.youtube.com/
+ playlist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF http://www.youtube.com/pl
+ aylist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF\nDetails: https://tockify.c
+ om/midwaycafejp/detail/1326/1798072200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1326/1798072200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour w/ Mystical Misfits followed by Scrod!
+DTSTART:20261227T000000Z
+DTEND:20261227T040000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2786-299721-70a47ae05693@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:00 pm Show at 7:30 pm 21+ $10 cover *cash only venu
+ e*\nDetails: https://tockify.com/midwaycafejp/detail/2786/1798329600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2786/1798329600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Black Hats | Love City Dirt | Yikes Amigo | Mel G Lederman
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2793-299733-47cf9e29c835@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover **cash only 
+ venue** Event page: https://partiful.com/e/AT9ZaesiQ8ZSrcNEGode https://pa
+ rtiful.com/e/AT9ZaesiQ8ZSrcNEGode Love City Dirt https://lovecitydirt.band
+ camp.com/album/love-city-dirt https://www.google.com/url?q=https://lovecit
+ ydirt.bandcamp.com/album/love-city-dirt&sa=D&source=calendar&usd=2&usg=AOv
+ Vaw2QxG1WWDrppsXVfsTNV8oh Black Hats https://www.instagram.com/blackhatsba
+ nd...\nDetails: https://tockify.com/midwaycafejp/detail/2793/1798401600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2793/1798401600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vices Inc | Nonsense | Crushdepth | Scrivener (solo)
+DTSTART:20261229T003000Z
+DTEND:20261229T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2776-299750-4b70f310d5f0@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30 pm Show at 8:00 pm 21+ $10 cover (cash only venu
+ e) Event: https://partiful.com/e/nE56m0GPT1w7XboPFrLU https://partiful.com
+ /e/nE56m0GPT1w7XboPFrLU Vices INC www.vicesinc.com https://www.google.com/
+ url?q=http://www.vicesinc.com&sa=D&source=calendar&usd=2&usg=AOvVaw3zZorDU
+ nZaTiMdYs1lMIRN Nonsense https://nonsensema.bandcamp.com/album/uncanny-val
+ ley...\nDetails: https://tockify.com/midwaycafejp/detail/2776/179850420000
+ 0
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2776/1798504200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fenwa Teryen | John Gerard | Ella Adams | Michael Boezi
+DTSTART:20261230T003000Z
+DTEND:20261230T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2791-299765-75c20aacde62@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover (cash only venue)
+  Event page: partiful.com/e/1GTZF661pn3mXZmsXg7Y http://partiful.com/e/1GT
+ ZF661pn3mXZmsXg7Y Fenwa Teryen https://linktr.ee/fenwateryen https://www.g
+ oogle.com/url?q=https://linktr.ee/fenwateryen&sa=D&source=calendar&usd=2&u
+ sg=AOvVaw39aPPhPWZFN_NEzI6IyRQS John Gerard www.johngerard.com https://www
+ .google.com/url?q=http://www.johngerard.com&sa=D&source=calendar&usd=2&usg
+ =AOvVaw2ga6xvf-S3APM-3PsWVRCu Ella Adams...\nDetails: https://tockify.com/
+ midwaycafejp/detail/2791/1798590600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2791/1798590600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alexandra Kirby & Friends | Fran McConville Trio| Eddy Dyer
+DTSTART:20261231T003000Z
+DTEND:20261231T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2788-299779-9e91673b2f9b@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover (cash only venue)
+  Event page: partiful.com/e/ElcBad3PzCdIWj0PSZUi https://partiful.com/e/El
+ cBad3PzCdIWj0PSZUi Alexandra Kirby & Friends https://linktr.ee/alexandraki
+ rby https://linktr.ee/alexandrakirby Fran McConville Trio https://www.yout
+ ube.com/channel/UC6KaN8M9I1T9IYUUuuL56SA https://www.youtube.com/channel/U
+ C6KaN8M9I1T9IYUUuuL56SA Eddy Dyer http://eddydyer.bandcamp.com http://eddy
+ dyer.bandcamp.com\nDetails: https://tockify.com/midwaycafejp/detail/2788/1
+ 798677000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2788/1798677000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NYE Party ft. In Use | Kungiz | The Legion Basement Band | Missing
+  Lynx
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2790-299794-ee2acf9e88d6@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00pm 21+ $15 adv / $20 day of show GET TICKETS: mid
+ waycafe.com/our/details?id=107140 https://midwaycafe.com/our/details?id=10
+ 7140 EVENT PAGE: www.facebook.com/events/1221287213558604/ https://www.fac
+ ebook.com/events/1221287213558604/\nDetails: https://tockify.com/midwaycaf
+ ejp/detail/2790/1798765200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2790/1798765200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour with the Owsley's Owls!
+DTSTART:20270101T233000Z
+DTEND:20270102T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-991-2998077-ee7870b87e27@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:HippieHour
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 PM | 21+ | $10 cover The music of the Grateful D
+ ead & more!\nDetails: https://tockify.com/midwaycafejp/detail/991/17988462
+ 00000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/991/1798846200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boymom
+DTSTART:20270102T023000Z
+DTEND:20270102T043000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2795-299809-5448d5938e01@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
+ e** Boy Mom https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cVU2 https:/
+ /www.google.com/url?q=https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cV
+ U2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaBy7Xvu\nDetails: h
+ ttps://tockify.com/midwaycafejp/detail/2795/1798857000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2795/1798857000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Cretins\, Hammered Saint\, Taken by Vultures\, Disco Volante\,
+  Mister Wonderful
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2774-299820-703165262ce9@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00 pm Show at 3:30 pm ALL AGES $10 cover **cash onl
+ y venue**\nDetails: https://tockify.com/midwaycafejp/detail/2774/179892000
+ 0000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2774/1798920000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Phoenix Freight Company | Space Casino | Ronzio | Tom Springer Ban
+ d
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2779-299823-fcc3c469acdd@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00pm Show at 8:30pm 21+ $10 cover (cash only venue)
+  Event: https://partiful.com/e/9edToJBdml7JG72k7yUm https://partiful.com/e
+ /9edToJBdml7JG72k7yUm Phoenix Freight Company https://www.phoenixfreightco
+ .com/ https://www.google.com/url?q=https://www.phoenixfreightco.com/&sa=D&
+ source=calendar&usd=2&usg=AOvVaw0C_wu9tS1PvpVuUmUwlHq5 Space Casino https:
+ //linktr.ee/spacecasino...\nDetails: https://tockify.com/midwaycafejp/deta
+ il/2779/1798938000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2779/1798938000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
+ !
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-299834-9f94ee84a32c@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:MidwayMatinee
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
+ onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
+ Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
+ //tockify.com/midwaycafejp/detail/1474/1799006400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1474/1799006400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wounded Animal | Max Barrett | Tracy Jack Reed | Richard Crowe
+DTSTART:20270105T003000Z
+DTEND:20270105T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2797-299851-c6db37b81d46@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover (cash only venue)
+  Event page: partiful.com/e/pgSP4u6QC5J4fTbDymMU https://partiful.com/e/pg
+ SP4u6QC5J4fTbDymMU Wounded Animal https://woundedanimal.bandcamp.com/track
+ /the-noble-coyote https://www.google.com/url?q=https://woundedanimal.bandc
+ amp.com/track/the-noble-coyote&sa=D&source=calendar&usd=2&usg=AOvVaw05GXaz
+ sXb89XTejQLWAFDc Tracy Jack Reed https://linktr.ee/tracyjackreed...\nDetai
+ ls: https://tockify.com/midwaycafejp/detail/2797/1799109000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2797/1799109000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bars Over Bars Hip Hop Showcase
+DTSTART:20270106T010000Z
+DTEND:20270106T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1248-299866-f58f60368233@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors 8:00 pm - 21+ - $10 cover Every first Tuesday Bars Over 
+ Bars Presents a hip hop showcase featuring local artists! http://www.faceb
+ ook.com/barsoverbarsmedia\nDetails: https://tockify.com/midwaycafejp/detai
+ l/1248/1799197200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1248/1799197200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wax & Stacks (Boston Compass Vinyl Night)
+DTSTART:20270107T013000Z
+DTEND:20270107T040000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2609-299880-cc660dae8a2e@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:9pm-11pm 21+ Free (cash only bar) More details soon! Boston Co
+ mpass Newspaper www.bostoncompassnewspaper.com https://www.bostoncompassne
+ wspaper.com www.instagram.com/bostoncompassnewspaper/ https://www.instagra
+ m.com/bostoncompassnewspaper/ DJ GroanMan www.instagram.com/DJGroanMan htt
+ ps://www.instagram.com/DJGroanMan\nDetails: https://tockify.com/midwaycafe
+ jp/detail/2609/1799285400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2609/1799285400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour w/ Catfish
+DTSTART:20270108T233000Z
+DTEND:20270109T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2595-299908-678b608152a5@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** The music of The Grateful Dead & more performed by Catfish! https://w
+ ww.instagram.com/catfish_band https://www.google.com/url?q=https://www.ins
+ tagram.com/catfish_band&sa=D&source=calendar&usd=2&usg=AOvVaw27DW5DzRt8cK2
+ T-Bt6GwNl https://www.facebook.com/profile.php?id=100083327169808 https://
+ www.google.com/url?q=https://www.facebook.com/profile.php?id%3D10008332716
+ 9808&sa=D&source=calendar&usd=2&usg=AOvVaw3ppaMZaLK3lub2y6ILFv3y\nDetails:
+  https://tockify.com/midwaycafejp/detail/2595/1799451000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2595/1799451000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Muddy River Junction
+DTSTART:20270109T023000Z
+DTEND:20270109T043000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2773-299910-3d9c768731e6@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30 pm Show at 10:15 pm 21+ $10 cover **Cash only ve
+ nue** Event: partiful.com/e/gV2GWLYibDPU8FRYw5T9 https://partiful.com/e/gV
+ 2GWLYibDPU8FRYw5T9 Muddy River Junction https://www.instagram.com/muddyriv
+ erjunction https://www.google.com/url?q=https://www.instagram.com/muddyriv
+ erjunction&sa=D&source=calendar&usd=2&usg=AOvVaw1pfY231KCbxgNotMw4mDME\nDe
+ tails: https://tockify.com/midwaycafejp/detail/2773/1799461800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2773/1799461800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Blind Joy | The Do Nows | WINGMAMA | IASU
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2787-299920-01bd68ff6552@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30 pm ALL AGES $10 cover **cash only
+  venue** Event page: https://partiful.com/e/wz81ls0gwFDvUC4iubNm https://p
+ artiful.com/e/wz81ls0gwFDvUC4iubNm The Blind Joy https://www.futuresuzi.co
+ m/theblindjoy https://www.google.com/url?q=https://www.futuresuzi.com/theb
+ lindjoy&sa=D&source=calendar&usd=2&usg=AOvVaw1iggsrx3XRqw7OeAXM1uLP The Do
+  Nows https://www.instagram.com/thedonows/...\nDetails: https://tockify.co
+ m/midwaycafejp/detail/2787/1799524800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2787/1799524800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harsh Foxing (Record Release Show) w/ Children of the Flaming Whee
+ l\, Major Stars\, Lane
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2782-299923-ef7a911c3bc0@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00pm Show at 8:30pm 21+ $10 cover (cash only venue)
+  Major Stars https://majorstars.bandcamp.com https://majorstars.bandcamp.c
+ om Lane https://lanetotalwar.bandcamp.com https://www.google.com/url?q=htt
+ ps://lanetotalwar.bandcamp.com&sa=D&source=calendar&usd=2&usg=AOvVaw06LFxa
+ iyqXiLRgGW0nVHlj Children of the Flaming Wheel https://childrenoftheflamin
+ gwheel.bandcamp.com...\nDetails: https://tockify.com/midwaycafejp/detail/2
+ 782/1799542800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2782/1799542800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PUNK ROCKIN' AND PASTIE POPPIN' - Boston's Monthly Bad-ass Burlesq
+ ue Punk Rock Dance Party!!!
+DTSTART:20270112T010000Z
+DTEND:20270112T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-45-29995260-9505aa4691e6@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:PunkRockin&PastiePoppin,burlesque
+CREATED:20261223T180927Z
+DESCRIPTION:$10.00\, Doors at 8:00 PM\, 21+ PUNK ROCKIN' AND PASTIE POPPIN
+ ' https://www.facebook.com/PRPPboston Boston's Monthly Bad-ass Burlesque P
+ unk Rock Dance Party!!! Started by Dinah DeVille in 2013\, PRPP is Boston'
+ s monthly Bad-ass Burlesque Show and Punk Rock Dance Party! The Bloodstain
+ s and a bunch of hot babes invite you to join us for an evening of studded
+  leathers\, ostrich feathers\, and everything in between.\nDetails: https:
+ //tockify.com/midwaycafejp/detail/45/1799715600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/45/1799715600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Topical Popsicle: Improv Comedy Show
+DTSTART:20270112T233000Z
+DTEND:20270113T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2230-299966-13c2aa9b3fb5@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover\nDetails: https://tockify.c
+ om/midwaycafejp/detail/2230/1799796600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2230/1799796600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fully Celebrated Orchestra with Mirror Stars + Hidden Fountains
+DTSTART:20270114T010000Z
+DTEND:20270114T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-384-2999814-3d85e6f1f74f@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:FullyCelebrated
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm | 21+ | $10 cover Fully Celebrated Orchestra 
+ https://youtu.be/VYIZMG0Jqx0 and special guests Hidden Fountains https://w
+ ww.instagram.com/hidden_fountain/ https://www.google.com/url?q=https://www
+ .instagram.com/hidden_fountain/&sa=D&source=calendar&usd=2&usg=AOvVaw27xQe
+ IVJhlNe_kbvkgHioS Mirror Stars mirrorstars.bandcamp.com https://www.google
+ .com/url?q=http://mirrorstars.bandcamp.com&sa=D&source=calendar&usd=2&usg=
+ AOvVaw03Dbfn3XpqvQX1ddasGAbb Event page...\nDetails: https://tockify.com/m
+ idwaycafejp/detail/384/1799888400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/384/1799888400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Third Fridays are DEAD (Hippie hour!)
+DTSTART:20270115T233000Z
+DTEND:20270116T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2105-300009-177fe91bf80c@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover The music of the Grateful D
+ ead & more! www.facebook.com/FirstAndThirdFridaysAreDead/ https://www.face
+ book.com/FirstAndThirdFridaysAreDead/\nDetails: https://tockify.com/midway
+ cafejp/detail/2105/1800055800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2105/1800055800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Black Hats w/ Big Limo
+DTSTART:20270116T023000Z
+DTEND:20270116T043000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2796-300011-29078ed9c199@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
+ e** Event page: partiful.com/e/tRdTathjkOEDMLZMoQpa https://partiful.com/e
+ /tRdTathjkOEDMLZMoQpa Black Hats https://www.instagram.com/blackhatsband h
+ ttps://www.google.com/url?q=https://www.instagram.com/blackhatsband&sa=D&s
+ ource=calendar&usd=2&usg=AOvVaw0D7Aiy79vwgpSRcNSzmAGl Big Limo https://www
+ .facebook.com/profile.php?id=61558085057381...\nDetails: https://tockify.c
+ om/midwaycafejp/detail/2796/1800066600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2796/1800066600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Church & Puppets | Merry Merry | Bri Dee and the Muck Toos | A Day
+  Without Love
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2778-300021-f07df63979e9@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover at the door 
+ (cash only venue) Event page: partiful.com/e/cGtcSlLIHLrol30Sb0sJ https://
+ partiful.com/e/cGtcSlLIHLrol30Sb0sJ Church & Puppets www.instagram.com/chu
+ rchandpuppets/ https://www.instagram.com/churchandpuppets/ Merry Merry ope
+ n.spotify.com/artist/0DDQD9PAifU9MMTSZPk5UU https://open.spotify.com/artis
+ t/0DDQD9PAifU9MMTSZPk5UU A Day Without Love www.adaywithoutlove.com/ https
+ ://www.adaywithoutlove.com/ Bri Dee and the Muck Toos...\nDetails: https:/
+ /tockify.com/midwaycafejp/detail/2778/1800129600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2778/1800129600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sacrosanction | Skeleton Priest | Sweetheart | Ivory Farm | Sub J
+DTSTART:20270117T200000Z
+DTEND:20270117T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2769-300036-a94da0f93447@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00 pm Show at 3:30 pm ALL AGES $10 cover (cash only
+  venue) Event page: partiful.com/e/grXq2eOIL3jvYlmsgSYg https://partiful.c
+ om/e/grXq2eOIL3jvYlmsgSYg Skeleton Priest https://skeletonpriest.bandcamp.
+ com/ https://www.google.com/url?q=https://skeletonpriest.bandcamp.com/&sa=
+ D&source=calendar&usd=2&usg=AOvVaw2lF0Lx6gjqgGaOBJGzcX-r Ivory Farm linktr
+ .ee/ivoryfarm http://linktr.ee/ivoryfarm Sacrosanction https://www.youtube
+ .com/@Sacrosanction-Band...\nDetails: https://tockify.com/midwaycafejp/det
+ ail/2769/1800216000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2769/1800216000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber: Goth & Industrial Night
+DTSTART:20270119T010000Z
+DTEND:20270119T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2494-300053-989d773e9642@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm 21+ $10 cover **cash only venue**\nDetails: h
+ ttps://tockify.com/midwaycafejp/detail/2494/1800320400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2494/1800320400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lovewhip
+DTSTART:20270121T010000Z
+DTEND:20270121T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2783-300082-8a44ba72044c@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00pm Show at 8:30pm 21+ $10 cover (cash only venue)
+  Event page: www.facebook.com/events/1133744152991461 https://www.facebook
+ .com/events/1133744152991461\nDetails: https://tockify.com/midwaycafejp/de
+ tail/2783/1800493200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2783/1800493200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour / The Reckoning Crew
+DTSTART:20270122T233000Z
+DTEND:20270123T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2596-300110-a5ad495c2465@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** Grateful Dead music & more performed by The Reckoning Crew! https://w
+ ww.facebook.com/TheReckoningCrewGD https://www.google.com/url?q=https://ww
+ w.facebook.com/TheReckoningCrewGD&sa=D&source=calendar&usd=2&usg=AOvVaw3CO
+ H8sKE4JlxFCMkdT0ljT\nDetails: https://tockify.com/midwaycafejp/detail/2596
+ /1800660600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2596/1800660600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emo Night w/ Smile Lines (emo & pop punk covers)
+DTSTART:20270123T023000Z
+DTEND:20270123T043000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1924-300111-1b7b70b21c68@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30 pm | 21+ | $10 cover More info: Enjoy pop-punk &
+  emo covers performed live by Smile Lines every 4th Friday at Midway Cafe!
+  https://www.instagram.com/smilelinesboston/ https://www.google.com/url?q=
+ https://www.instagram.com/smilelinesboston/&sa=D&source=calendar&usd=2&usg
+ =AOvVaw0lVE_-Wnsuqos6JwySPr3j https://smilelinesboston.bandcamp.com/ https
+ ://www.google.com/url?q=https://smilelinesboston.bandcamp.com/&sa=D&source
+ =calendar&usd=2&usg=AOvVaw3u5joNRmfbuehJE_NXewlK...\nDetails: https://tock
+ ify.com/midwaycafejp/detail/1924/1800671400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1924/1800671400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gozerian | Proles | DVD Extras | Ratghost
+DTSTART:20270123T200000Z
+DTEND:20270123T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2785-300122-df98040f52f4@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00 pm Show at 3:30 pm ALL AGES $10 cover **cash onl
+ y venue** Event page: partiful.com/e/VlM387M4rp15HEtz9929 https://partiful
+ .com/e/VlM387M4rp15HEtz9929 Gozerian https://www.instagram.com/gozerianban
+ d https://www.google.com/url?q=https://www.instagram.com/gozerianband&sa=D
+ &source=calendar&usd=2&usg=AOvVaw0sD77PN9meAMDKfthTdlqV Proles https://www
+ .instagram.com/we_are_proles?vrfl=OHlteWtlamRodHE4...\nDetails: https://to
+ ckify.com/midwaycafejp/detail/2785/1800734400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2785/1800734400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Screw Cart | Sourpunch | The Wynotts | The Lansburys
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2763-300136-a0f4469b0db1@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00 pm Show at 3:30 pm ALL AGES $10 cover (cash only
+  venue) Screw Cart www.instagram.com/screwcart/ https://www.instagram.com/
+ screwcart/ Sourpunch https://www.instagram.com/sourpunch_isrocknroll/ http
+ s://www.google.com/url?q=https://www.instagram.com/sourpunch_isrocknroll/&
+ sa=D&source=calendar&usd=2&usg=AOvVaw2PPvcJtOAAR-JtHkMvPVPo The Wynotts ht
+ tps://www.facebook.com/thewynotts/...\nDetails: https://tockify.com/midway
+ cafejp/detail/2763/1800820800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2763/1800820800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bund | The Goddamn Brass Band | UpSide
+DTSTART:20270126T003000Z
+DTEND:20270126T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2794-300153-3a8970fef208@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover (cash only venue)
+  BUND www.instagram.com/bund.band https://www.instagram.com/bund.band The 
+ Goddamn Brass Band www.instagram.com/gdbrassband https://www.instagram.com
+ /gdbrassband Event page: https://partiful.com/e/il9KFEXyNwxIFtp5Dtyq https
+ ://partiful.com/e/il9KFEXyNwxIFtp5Dtyq\nDetails: https://tockify.com/midwa
+ ycafejp/detail/2794/1800923400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2794/1800923400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diamond Blues Jam (Jerry Garcia Band Tribute)
+DTSTART:20270128T003000Z
+DTEND:20270128T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1326-300182-caebe3d61212@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30 pm Music 8-11pm 21+ $10 cover **cash only venue*
+ * Every 4th Wednesday at Midway Cafe! Facebook: www.facebook.com/DiamondBl
+ uesJGB/ http://www.facebook.com/DiamondBluesJGB/ Bandcamp: thediamondblues
+ .bandcamp.com http://thediamondblues.bandcamp.com Videos: www.youtube.com/
+ playlist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF http://www.youtube.com/pl
+ aylist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF\nDetails: https://tockify.c
+ om/midwaycafejp/detail/1326/1801096200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1326/1801096200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour w/ Mystical Misfits
+DTSTART:20270129T233000Z
+DTEND:20270130T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1415-300210-e878728a89fb@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:HippieHour
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm - 21+ - $10 cover Every Friday night 6:30-9:3
+ 0 pm featuring music from the likes of Grateful Dead\, Jerry Garcia Band\,
+  Phish & more!\nDetails: https://tockify.com/midwaycafejp/detail/1415/1801
+ 265400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1415/1801265400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Racoon Road | Dalton Moon | Sofia Devitt | Maya Ghose
+DTSTART:20270130T200000Z
+DTEND:20270130T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2768-300223-841099247125@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover at the door 
+ (cash only venue) Racoon Road https://www.instagram.com/raccoonroadband/ h
+ ttps://www.google.com/url?q=https://www.instagram.com/raccoonroadband/&sa=
+ D&source=calendar&usd=2&usg=AOvVaw2303hpGSexcH86BEbObSjR Dalton Moon https
+ ://open.spotify.com/artist/DaltonMoon https://open.spotify.com/artist/4buG
+ FhbktbP1hOJ8crWOSt?si=hmB8a4VKS4OOEAMUvcPrDQ Sofia Devitt https://www.sofi
+ adevitt.com/...\nDetails: https://tockify.com/midwaycafejp/detail/2768/180
+ 1339200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2768/1801339200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Indie Jams | AM Folk | Kai Yadi | Piedmon Dan | Atticus DeGrenier
+DTSTART:20270131T200000Z
+DTEND:20270131T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2767-300237-0cc3183c1703@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover (cash only v
+ enue) Event: partiful.com/e/v1ZfhUCJ0T6eJggaLhz8 https://partiful.com/e/v1
+ ZfhUCJ0T6eJggaLhz8 Indie Jams www.youtube.com/@Jam-c8m/videos https://www.
+ youtube.com/@Jam-c8m/videos AM Folk https://www.instagram.com/amfolkmusic/
+  https://www.google.com/url?q=https://www.instagram.com/amfolkmusic/&sa=D&
+ source=calendar&usd=2&usg=AOvVaw0cC-aYAZPVC6oUPUHjFECj Kai Yadi https://op
+ en.spotify.com/artist/0b7g4giPBLlAsz5FchdZK8...\nDetails: https://tockify.
+ com/midwaycafejp/detail/2767/1801425600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2767/1801425600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bars Over Bars Hip Hop Showcase
+DTSTART:20270203T010000Z
+DTEND:20270203T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1248-300269-d0e4500fc545@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors 8:00 pm - 21+ - $10 cover Every first Tuesday Bars Over 
+ Bars Presents a hip hop showcase featuring local artists! http://www.faceb
+ ook.com/barsoverbarsmedia\nDetails: https://tockify.com/midwaycafejp/detai
+ l/1248/1801616400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1248/1801616400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wax & Stacks (Boston Compass Vinyl Night)
+DTSTART:20270204T013000Z
+DTEND:20270204T040000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2609-300284-d0562e945750@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:9pm-11pm 21+ Free (cash only bar) More details soon! Boston Co
+ mpass Newspaper www.bostoncompassnewspaper.com https://www.bostoncompassne
+ wspaper.com www.instagram.com/bostoncompassnewspaper/ https://www.instagra
+ m.com/bostoncompassnewspaper/ DJ GroanMan www.instagram.com/DJGroanMan htt
+ ps://www.instagram.com/DJGroanMan\nDetails: https://tockify.com/midwaycafe
+ jp/detail/2609/1801704600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2609/1801704600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour with the Owsley's Owls!
+DTSTART:20270205T233000Z
+DTEND:20270206T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-991-3003117-2c90d3e80699@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:HippieHour
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 PM | 21+ | $10 cover The music of the Grateful D
+ ead & more!\nDetails: https://tockify.com/midwaycafejp/detail/991/18018702
+ 00000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/991/1801870200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
+ !
+DTSTART:20270207T200000Z
+DTEND:20270207T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-300338-ab501281d480@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:MidwayMatinee
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
+ onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
+ Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
+ //tockify.com/midwaycafejp/detail/1474/1802030400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1474/1802030400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PUNK ROCKIN' AND PASTIE POPPIN' - Boston's Monthly Bad-ass Burlesq
+ ue Punk Rock Dance Party!!!
+DTSTART:20270209T010000Z
+DTEND:20270209T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-45-30035580-df0695d3ebfc@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:PunkRockin&PastiePoppin,burlesque
+CREATED:20261223T180927Z
+DESCRIPTION:$10.00\, Doors at 8:00 PM\, 21+ PUNK ROCKIN' AND PASTIE POPPIN
+ ' https://www.facebook.com/PRPPboston Boston's Monthly Bad-ass Burlesque P
+ unk Rock Dance Party!!! Started by Dinah DeVille in 2013\, PRPP is Boston'
+ s monthly Bad-ass Burlesque Show and Punk Rock Dance Party! The Bloodstain
+ s and a bunch of hot babes invite you to join us for an evening of studded
+  leathers\, ostrich feathers\, and everything in between.\nDetails: https:
+ //tockify.com/midwaycafejp/detail/45/1802134800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/45/1802134800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Topical Popsicle: Improv Comedy Show
+DTSTART:20270209T233000Z
+DTEND:20270210T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2230-300369-18ebc12a855d@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover\nDetails: https://tockify.c
+ om/midwaycafejp/detail/2230/1802215800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2230/1802215800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fully Celebrated Orchestra with special guests
+DTSTART:20270211T010000Z
+DTEND:20270211T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-384-3003846-a640ca59670b@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:FullyCelebrated
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm | 21+ | $10 cover Fully Celebrated Orchestra 
+ https://youtu.be/VYIZMG0Jqx0 and special guests\nDetails: https://tockify.
+ com/midwaycafejp/detail/384/1802307600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/384/1802307600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour w/ Catfish
+DTSTART:20270212T233000Z
+DTEND:20270213T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2595-300412-ea0d00d555de@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** The music of The Grateful Dead & more performed by Catfish! https://w
+ ww.instagram.com/catfish_band https://www.google.com/url?q=https://www.ins
+ tagram.com/catfish_band&sa=D&source=calendar&usd=2&usg=AOvVaw27DW5DzRt8cK2
+ T-Bt6GwNl https://www.facebook.com/profile.php?id=100083327169808 https://
+ www.google.com/url?q=https://www.facebook.com/profile.php?id%3D10008332716
+ 9808&sa=D&source=calendar&usd=2&usg=AOvVaw3ppaMZaLK3lub2y6ILFv3y\nDetails:
+  https://tockify.com/midwaycafejp/detail/2595/1802475000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2595/1802475000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber: Goth & Industrial Night
+DTSTART:20270216T010000Z
+DTEND:20270216T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2494-300456-deced9a7a863@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm 21+ $10 cover **cash only venue**\nDetails: h
+ ttps://tockify.com/midwaycafejp/detail/2494/1802739600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2494/1802739600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Third Fridays are DEAD (Hippie hour!)
+DTSTART:20270219T233000Z
+DTEND:20270220T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2105-300513-7e22a3e1c309@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover The music of the Grateful D
+ ead & more! www.facebook.com/FirstAndThirdFridaysAreDead/ https://www.face
+ book.com/FirstAndThirdFridaysAreDead/\nDetails: https://tockify.com/midway
+ cafejp/detail/2105/1803079800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2105/1803079800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diamond Blues Jam (Jerry Garcia Band Tribute)
+DTSTART:20270225T003000Z
+DTEND:20270225T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1326-300585-7fc5c2ca2efc@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30 pm Music 8-11pm 21+ $10 cover **cash only venue*
+ * Every 4th Wednesday at Midway Cafe! Facebook: www.facebook.com/DiamondBl
+ uesJGB/ http://www.facebook.com/DiamondBluesJGB/ Bandcamp: thediamondblues
+ .bandcamp.com http://thediamondblues.bandcamp.com Videos: www.youtube.com/
+ playlist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF http://www.youtube.com/pl
+ aylist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF\nDetails: https://tockify.c
+ om/midwaycafejp/detail/1326/1803515400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1326/1803515400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alther Eghoe?! (Drag)
+DTSTART:20270225T230000Z
+DTEND:20270226T010000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2798-300599-c0c0b3a564c0@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:00pm Show at 6:30pm 21+ $10 cover (includes Queerao
+ ke) **Cash only venue** mxfaebelle.weebly.com/alther-eghoe.html https://mx
+ faebelle.weebly.com/alther-eghoe.html\nDetails: https://tockify.com/midway
+ cafejp/detail/2798/1803596400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2798/1803596400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour / The Reckoning Crew
+DTSTART:20270226T233000Z
+DTEND:20270227T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2596-300614-67a5bb17a320@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** Grateful Dead music & more performed by The Reckoning Crew! https://w
+ ww.facebook.com/TheReckoningCrewGD https://www.google.com/url?q=https://ww
+ w.facebook.com/TheReckoningCrewGD&sa=D&source=calendar&usd=2&usg=AOvVaw3CO
+ H8sKE4JlxFCMkdT0ljT\nDetails: https://tockify.com/midwaycafejp/detail/2596
+ /1803684600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2596/1803684600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emo Night w/ Smile Lines (emo & pop punk covers)
+DTSTART:20270227T023000Z
+DTEND:20270227T043000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1924-300615-23f48a9483a6@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30 pm | 21+ | $10 cover More info: Enjoy pop-punk &
+  emo covers performed live by Smile Lines every 4th Friday at Midway Cafe!
+  https://www.instagram.com/smilelinesboston/ https://www.google.com/url?q=
+ https://www.instagram.com/smilelinesboston/&sa=D&source=calendar&usd=2&usg
+ =AOvVaw0lVE_-Wnsuqos6JwySPr3j https://smilelinesboston.bandcamp.com/ https
+ ://www.google.com/url?q=https://smilelinesboston.bandcamp.com/&sa=D&source
+ =calendar&usd=2&usg=AOvVaw3u5joNRmfbuehJE_NXewlK...\nDetails: https://tock
+ ify.com/midwaycafejp/detail/1924/1803695400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1924/1803695400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bars Over Bars Hip Hop Showcase
+DTSTART:20270303T010000Z
+DTEND:20270303T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1248-300672-d56ebd542f74@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors 8:00 pm - 21+ - $10 cover Every first Tuesday Bars Over 
+ Bars Presents a hip hop showcase featuring local artists! http://www.faceb
+ ook.com/barsoverbarsmedia\nDetails: https://tockify.com/midwaycafejp/detai
+ l/1248/1804035600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1248/1804035600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wax & Stacks (Boston Compass Vinyl Night)
+DTSTART:20270304T013000Z
+DTEND:20270304T040000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2609-300687-4e1993bcabda@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:9pm-11pm 21+ Free (cash only bar) More details soon! Boston Co
+ mpass Newspaper www.bostoncompassnewspaper.com https://www.bostoncompassne
+ wspaper.com www.instagram.com/bostoncompassnewspaper/ https://www.instagra
+ m.com/bostoncompassnewspaper/ DJ GroanMan www.instagram.com/DJGroanMan htt
+ ps://www.instagram.com/DJGroanMan\nDetails: https://tockify.com/midwaycafe
+ jp/detail/2609/1804123800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2609/1804123800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour with the Owsley's Owls!
+DTSTART:20270305T233000Z
+DTEND:20270306T023000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-991-3007149-f269692fb69d@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:HippieHour
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 PM | 21+ | $10 cover The music of the Grateful D
+ ead & more!\nDetails: https://tockify.com/midwaycafejp/detail/991/18042894
+ 00000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/991/1804289400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
+ !
+DTSTART:20270307T200000Z
+DTEND:20270307T220000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-300741-1a57a204a0ce@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:MidwayMatinee
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
+ onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
+ Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
+ //tockify.com/midwaycafejp/detail/1474/1804449600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1474/1804449600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PUNK ROCKIN' AND PASTIE POPPIN' - Boston's Monthly Bad-ass Burlesq
+ ue Punk Rock Dance Party!!!
+DTSTART:20270309T010000Z
+DTEND:20270309T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-45-30075900-f2cfcbc5f5ef@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:PunkRockin&PastiePoppin,burlesque
+CREATED:20261223T180927Z
+DESCRIPTION:$10.00\, Doors at 8:00 PM\, 21+ PUNK ROCKIN' AND PASTIE POPPIN
+ ' https://www.facebook.com/PRPPboston Boston's Monthly Bad-ass Burlesque P
+ unk Rock Dance Party!!! Started by Dinah DeVille in 2013\, PRPP is Boston'
+ s monthly Bad-ass Burlesque Show and Punk Rock Dance Party! The Bloodstain
+ s and a bunch of hot babes invite you to join us for an evening of studded
+  leathers\, ostrich feathers\, and everything in between.\nDetails: https:
+ //tockify.com/midwaycafejp/detail/45/1804554000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/45/1804554000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Topical Popsicle: Improv Comedy Show
+DTSTART:20270309T233000Z
+DTEND:20270310T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2230-300772-eb8bb56abd3f@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover\nDetails: https://tockify.c
+ om/midwaycafejp/detail/2230/1804635000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2230/1804635000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fully Celebrated Orchestra with special guests
+DTSTART:20270311T010000Z
+DTEND:20270311T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-384-3007878-f3acc1aebe28@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:FullyCelebrated
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm | 21+ | $10 cover Fully Celebrated Orchestra 
+ https://youtu.be/VYIZMG0Jqx0 and special guests\nDetails: https://tockify.
+ com/midwaycafejp/detail/384/1804726800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/384/1804726800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour w/ Catfish
+DTSTART:20270312T233000Z
+DTEND:20270313T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2595-300815-e0b7dbc4d531@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** The music of The Grateful Dead & more performed by Catfish! https://w
+ ww.instagram.com/catfish_band https://www.google.com/url?q=https://www.ins
+ tagram.com/catfish_band&sa=D&source=calendar&usd=2&usg=AOvVaw27DW5DzRt8cK2
+ T-Bt6GwNl https://www.facebook.com/profile.php?id=100083327169808 https://
+ www.google.com/url?q=https://www.facebook.com/profile.php?id%3D10008332716
+ 9808&sa=D&source=calendar&usd=2&usg=AOvVaw3ppaMZaLK3lub2y6ILFv3y\nDetails:
+  https://tockify.com/midwaycafejp/detail/2595/1804894200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2595/1804894200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Phantom Ocean | The Love Shamans | Crime Machine | Solution
+DTSTART:20270314T190000Z
+DTEND:20270314T210000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2789-300841-58ace87731ea@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover at the door 
+ (cash only venue) Event page: https://partiful.com/e/kDICVHgnxRKZjSw0hQ50 
+ https://partiful.com/e/kDICVHgnxRKZjSw0hQ50 Solution linktr.ee/thebandsolu
+ tion https://linktr.ee/thebandsolution www.instagram.com/thebandsolution/ 
+ https://www.instagram.com/thebandsolution/ Crime Machine www.instagram.com
+ /crimachine/ https://www.instagram.com/crimachine/ The Love Shamans www.in
+ stagram.com/theloveshamans/...\nDetails: https://tockify.com/midwaycafejp/
+ detail/2789/1805050800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2789/1805050800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber: Goth & Industrial Night
+DTSTART:20270316T000000Z
+DTEND:20270316T020000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2494-300859-3342b2cf149a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm 21+ $10 cover **cash only venue**\nDetails: h
+ ttps://tockify.com/midwaycafejp/detail/2494/1805155200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2494/1805155200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Third Fridays are DEAD (Hippie hour!)
+DTSTART:20270319T223000Z
+DTEND:20270320T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2105-300915-b8e356629a52@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover The music of the Grateful D
+ ead & more! www.facebook.com/FirstAndThirdFridaysAreDead/ https://www.face
+ book.com/FirstAndThirdFridaysAreDead/\nDetails: https://tockify.com/midway
+ cafejp/detail/2105/1805495400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2105/1805495400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Femmes
+DTSTART:20270320T013000Z
+DTEND:20270320T033000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2107-300917-81fb4f31d943@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30 pm | 21+ | $15 cover Enjoy two sets by The Femme
+ s! https://instagram.com/thefemmesband?igshid=YmMyMTA2M2Y= https://www.goo
+ gle.com/url?q=https://instagram.com/thefemmesband?igshid%3DYmMyMTA2M2Y%3D&
+ sa=D&source=calendar&usd=2&usg=AOvVaw3IQsw_ZachKiiDsJhieqUu\nDetails: http
+ s://tockify.com/midwaycafejp/detail/2107/1805506200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2107/1805506200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diamond Blues Jam (Jerry Garcia Band Tribute)
+DTSTART:20270324T233000Z
+DTEND:20270325T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1326-300988-5e2348d96e62@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 7:30 pm Music 8-11pm 21+ $10 cover **cash only venue*
+ * Every 4th Wednesday at Midway Cafe! Facebook: www.facebook.com/DiamondBl
+ uesJGB/ http://www.facebook.com/DiamondBluesJGB/ Bandcamp: thediamondblues
+ .bandcamp.com http://thediamondblues.bandcamp.com Videos: www.youtube.com/
+ playlist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF http://www.youtube.com/pl
+ aylist?list=PLx3O9wY4zynHYDTj5V7OfCBjpdkIkjxMF\nDetails: https://tockify.c
+ om/midwaycafejp/detail/1326/1805931000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1326/1805931000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour / The Reckoning Crew
+DTSTART:20270326T223000Z
+DTEND:20270327T003000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2596-301016-4c4bd581bd17@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** Grateful Dead music & more performed by The Reckoning Crew! https://w
+ ww.facebook.com/TheReckoningCrewGD https://www.google.com/url?q=https://ww
+ w.facebook.com/TheReckoningCrewGD&sa=D&source=calendar&usd=2&usg=AOvVaw3CO
+ H8sKE4JlxFCMkdT0ljT\nDetails: https://tockify.com/midwaycafejp/detail/2596
+ /1806100200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2596/1806100200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emo Night w/ Smile Lines (emo & pop punk covers)
+DTSTART:20270327T013000Z
+DTEND:20270327T033000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1924-301018-ef32411ac6e5@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30 pm | 21+ | $10 cover More info: Enjoy pop-punk &
+  emo covers performed live by Smile Lines every 4th Friday at Midway Cafe!
+  https://www.instagram.com/smilelinesboston/ https://www.google.com/url?q=
+ https://www.instagram.com/smilelinesboston/&sa=D&source=calendar&usd=2&usg
+ =AOvVaw0lVE_-Wnsuqos6JwySPr3j https://smilelinesboston.bandcamp.com/ https
+ ://www.google.com/url?q=https://smilelinesboston.bandcamp.com/&sa=D&source
+ =calendar&usd=2&usg=AOvVaw3u5joNRmfbuehJE_NXewlK...\nDetails: https://tock
+ ify.com/midwaycafejp/detail/1924/1806111000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1924/1806111000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Belshazzar | Ritual Grief | Sunless Ruin | Thorns in the mouth of 
+ God | Kurtainhanger
+DTSTART:20270328T190000Z
+DTEND:20270328T210000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2784-301043-3db60e8da973@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 adv / $15 day of s
+ how **Cash only venue** GET TICKETS: https://midwaycafe.com/our/details?id
+ =107130 https://midwaycafe.com/our/details?id=107130 Belshazzar: https://w
+ ww.instagram.com/belshazzarslamm?dmpr=MXcyY3luMnQ3c2Fodw== https://www.ins
+ tagram.com/belshazzarslamm?dmpr=MXcyY3luMnQ3c2Fodw== Ritual Grief: https:/
+ /www.instagram.com/ritual_grief_official?knvt=MWJvMThmM200dTVnMQ== https:/
+ /www.instagram.com/ritual_grief_official?knvt=MWJvMThmM200dTVnMQ==...\nDet
+ ails: https://tockify.com/midwaycafejp/detail/2784/1806260400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2784/1806260400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour with the Owsley's Owls!
+DTSTART:20270402T223000Z
+DTEND:20270403T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-991-3011175-cc94379c46d0@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:HippieHour
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 PM | 21+ | $10 cover The music of the Grateful D
+ ead & more!\nDetails: https://tockify.com/midwaycafejp/detail/991/18067050
+ 00000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/991/1806705000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
+ !
+DTSTART:20270404T190000Z
+DTEND:20270404T210000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-301144-8a6ed7510198@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:MidwayMatinee
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
+ onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
+ Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
+ //tockify.com/midwaycafejp/detail/1474/1806865200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1474/1806865200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bars Over Bars Hip Hop Showcase
+DTSTART:20270407T000000Z
+DTEND:20270407T020000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1248-301176-097395245e44@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors 8:00 pm - 21+ - $10 cover Every first Tuesday Bars Over 
+ Bars Presents a hip hop showcase featuring local artists! http://www.faceb
+ ook.com/barsoverbarsmedia\nDetails: https://tockify.com/midwaycafejp/detai
+ l/1248/1807056000000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/1248/1807056000000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wax & Stacks (Boston Compass Vinyl Night)
+DTSTART:20270408T003000Z
+DTEND:20270408T030000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2609-301190-d0f08597f9ec@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:9pm-11pm 21+ Free (cash only bar) More details soon! Boston Co
+ mpass Newspaper www.bostoncompassnewspaper.com https://www.bostoncompassne
+ wspaper.com www.instagram.com/bostoncompassnewspaper/ https://www.instagra
+ m.com/bostoncompassnewspaper/ DJ GroanMan www.instagram.com/DJGroanMan htt
+ ps://www.instagram.com/DJGroanMan\nDetails: https://tockify.com/midwaycafe
+ jp/detail/2609/1807144200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2609/1807144200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour w/ Catfish
+DTSTART:20270409T223000Z
+DTEND:20270410T003000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2595-301218-ea8293641a7e@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** The music of The Grateful Dead & more performed by Catfish! https://w
+ ww.instagram.com/catfish_band https://www.google.com/url?q=https://www.ins
+ tagram.com/catfish_band&sa=D&source=calendar&usd=2&usg=AOvVaw27DW5DzRt8cK2
+ T-Bt6GwNl https://www.facebook.com/profile.php?id=100083327169808 https://
+ www.google.com/url?q=https://www.facebook.com/profile.php?id%3D10008332716
+ 9808&sa=D&source=calendar&usd=2&usg=AOvVaw3ppaMZaLK3lub2y6ILFv3y\nDetails:
+  https://tockify.com/midwaycafejp/detail/2595/1807309800000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2595/1807309800000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:PUNK ROCKIN' AND PASTIE POPPIN' - Boston's Monthly Bad-ass Burlesq
+ ue Punk Rock Dance Party!!!
+DTSTART:20270413T000000Z
+DTEND:20270413T020000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-45-30126240-dce1c35a7716@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:PunkRockin&PastiePoppin,burlesque
+CREATED:20261223T180927Z
+DESCRIPTION:$10.00\, Doors at 8:00 PM\, 21+ PUNK ROCKIN' AND PASTIE POPPIN
+ ' https://www.facebook.com/PRPPboston Boston's Monthly Bad-ass Burlesque P
+ unk Rock Dance Party!!! Started by Dinah DeVille in 2013\, PRPP is Boston'
+ s monthly Bad-ass Burlesque Show and Punk Rock Dance Party! The Bloodstain
+ s and a bunch of hot babes invite you to join us for an evening of studded
+  leathers\, ostrich feathers\, and everything in between.\nDetails: https:
+ //tockify.com/midwaycafejp/detail/45/1807574400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/45/1807574400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Topical Popsicle: Improv Comedy Show
+DTSTART:20270413T223000Z
+DTEND:20270414T003000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2230-301275-a864b3c8d7bb@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover\nDetails: https://tockify.c
+ om/midwaycafejp/detail/2230/1807655400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2230/1807655400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fully Celebrated Orchestra with special guests
+DTSTART:20270415T000000Z
+DTEND:20270415T020000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-384-3012912-a5b86b9b3128@sh
+ ow-aggregator
+SEQUENCE:0
+CATEGORIES:FullyCelebrated
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm | 21+ | $10 cover Fully Celebrated Orchestra 
+ https://youtu.be/VYIZMG0Jqx0 and special guests\nDetails: https://tockify.
+ com/midwaycafejp/detail/384/1807747200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/384/1807747200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Third Fridays are DEAD (Hippie hour!)
+DTSTART:20270416T223000Z
+DTEND:20270417T013000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2105-301319-072c3670bb08@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 6:30 pm | 21+ | $10 cover The music of the Grateful D
+ ead & more! www.facebook.com/FirstAndThirdFridaysAreDead/ https://www.face
+ book.com/FirstAndThirdFridaysAreDead/\nDetails: https://tockify.com/midway
+ cafejp/detail/2105/1807914600000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2105/1807914600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Femmes
+DTSTART:20270417T013000Z
+DTEND:20270417T033000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2107-301320-a40b5f93090e@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 9:30 pm | 21+ | $15 cover Enjoy two sets by The Femme
+ s! https://instagram.com/thefemmesband?igshid=YmMyMTA2M2Y= https://www.goo
+ gle.com/url?q=https://instagram.com/thefemmesband?igshid%3DYmMyMTA2M2Y%3D&
+ sa=D&source=calendar&usd=2&usg=AOvVaw3IQsw_ZachKiiDsJhieqUu\nDetails: http
+ s://tockify.com/midwaycafejp/detail/2107/1807925400000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2107/1807925400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber: Goth & Industrial Night
+DTSTART:20270420T000000Z
+DTEND:20270420T020000Z
+DTSTAMP:20261223T180927Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2494-301363-3385b8f02d16@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261223T180927Z
+DESCRIPTION:Doors at 8:00 pm 21+ $10 cover **cash only venue**\nDetails: h
+ ttps://tockify.com/midwaycafejp/detail/2494/1808179200000
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2494/1808179200000
+END:VEVENT
+END:VCALENDAR

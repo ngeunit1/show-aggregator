@@ -1,0 +1,858 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Paradise Rock Club, 967 Commonwealth Ave, B
+ oston, MA 02215.
+NAME:Paradise Rock Club
+X-WR-CALNAME:Paradise Rock Club
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/paradise-rock-club.i
+ cs
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:TesseracT
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-a3913c3a6f0c72b9@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Entheos and Sunbo
+ rn.\nTickets: https://www.ticketmaster.com/tesseract-boston-massachusetts-
+ 01-08-2027/event/01006542DD85A85A\nDetails: https://crossroadspresents.com
+ /pages/more-info-event?eventid=vv1AvZk4eGkdq-Q-Q&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4e
+ Gkdq-Q-Q&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Rock & Roll Playhouse Plays Music Of Grateful Dead For Kids
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-883748a29ed6dbe9@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 11:00 AM\nAges: All ages\nChildren's family concert\; c
+ hildren under 1 free. Not associated with or endorsed by the artist.\nTick
+ ets: https://www.ticketmaster.com/the-rock-roll-playhouse-plays-music-bost
+ on-massachusetts-01-09-2027/event/01006582E8A9EF28\nDetails: https://cross
+ roadspresents.com/pages/more-info-event?eventid=vv1AvZkpeGkdInrHI&venueid=
+ KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpe
+ GkdInrHI&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club 90s Presents: The Body Ball (18+)
+DTSTART:20270116T023000Z
+DTEND:20270116T043000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-7c3ebd64c0447514@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 9:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/club-90s-presents-the-body-ball-boston-massachusetts-01-15-2027/event/0
+ 1006591C518DBA2\nDetails: https://crossroadspresents.com/pages/more-info-e
+ vent?eventid=vv1AvZkpoGkdAkumx&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpo
+ GkdAkumx&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puzzle
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-765c777d75d62ad3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from 3L3D3P.\nTickets:
+  https://www.ticketmaster.com/puzzle-boston-massachusetts-01-21-2027/event
+ /0100654FDA606093\nDetails: https://crossroadspresents.com/pages/more-info
+ -event?eventid=vv177Z_fGkTQbkeK&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kTQbkeK&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hans Williams
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-3f6bacc79dab52fd@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Lyla George.\nTic
+ kets: https://www.ticketmaster.com/hans-williams-boston-massachusetts-01-3
+ 0-2027/event/01006542CC372CD1\nDetails: https://crossroadspresents.com/pag
+ es/more-info-event?eventid=vv1AvZk4eGkdGuwSo&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4e
+ GkdGuwSo&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Roux: The Old Flames Tour (18+)
+DTSTART:20270203T010000Z
+DTEND:20270203T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-2a1228e98493b956@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nSupport from Kyle Dion.\nTickets: h
+ ttps://www.ticketmaster.com/la-roux-the-old-flames-tour-boston-massachuset
+ ts-02-02-2027/event/0100652ED6DC6757\nDetails: https://crossroadspresents.
+ com/pages/more-info-event?eventid=vv177Z_3GkDpMkq9&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kDpMkq9&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ibeyi
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-52f118a2094f28d8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/ibeyi-boston-massachusetts-02-06-2027/event/010064CFB67F099B\nDeta
+ ils: https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_G
+ XULYJh&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_GX
+ ULYJh&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Penelope Road: Maybe In Time Tour
+DTSTART:20270212T010000Z
+DTEND:20270212T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-aade1f4120e95fec@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Arts Fishing Club
+ .\nTickets: https://www.ticketmaster.com/penelope-road-maybe-in-time-tour-
+ boston-massachusetts-02-11-2027/event/01006557DCE16367\nDetails: https://c
+ rossroadspresents.com/pages/more-info-event?eventid=vv1AvZk49GkdjzpuE&venu
+ eid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk49
+ GkdjzpuE&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club 90s Presents: Glee Night (18+)
+DTSTART:20270213T023000Z
+DTEND:20270213T043000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-f53f8f33518d62b0@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 9:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/club-90s-presents-glee-night-18-boston-massachusetts-02-12-2027/event/0
+ 100658525EAADE3\nDetails: https://crossroadspresents.com/pages/more-info-e
+ vent?eventid=vv1k7Z_bfPG7BnMN&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1k7Z_bf
+ PG7BnMN&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:James Marriott World Tour
+DTSTART:20270214T003000Z
+DTEND:20270214T023000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-d3a256c0a3b75b00@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:30 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/james-marriott-world-tour-boston-massachusetts-02-13-2027/event/01
+ 006531CB1DC64D\nDetails: https://crossroadspresents.com/pages/more-info-ev
+ ent?eventid=vv1AvZkfsGkd56j_u&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfs
+ Gkd56j_u&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Rock & Roll Playhouse Plays Music of The Beatles for Kids
+DTSTART:20270220T170000Z
+DTEND:20270220T190000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-72081c9a17fc67e0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 11:00 AM\nAges: All ages\nChildren's family concert\; c
+ hildren under 1 free. Not associated with or endorsed by the artist.\nTick
+ ets: https://www.ticketmaster.com/the-rock-roll-playhouse-plays-music-bost
+ on-massachusetts-02-20-2027/event/01006582E8ADEF2B\nDetails: https://cross
+ roadspresents.com/pages/more-info-event?eventid=vv1AvZkpeGkdIlrHl&venueid=
+ KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpe
+ GkdIlrHl&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yoke Lore - Kisses + Fists Tour
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-4f41de7648454313@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/yoke-lore-kisses-fists-tour-boston-massachusetts-02-24-2027/event/
+ 01006577D78DDBE6\nDetails: https://crossroadspresents.com/pages/more-info-
+ event?eventid=vv1AvZk4MGkd9NqRJ&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4M
+ Gkd9NqRJ&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thao "Show Me" (18+)
+DTSTART:20270226T010000Z
+DTEND:20270226T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-bca8a1a83142c454@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nSupport from V.V. Lightbody. $1 fro
+ m each ticket goes to the Ally Coalition.\nTickets: https://www.ticketmast
+ er.com/thao-show-me-18-boston-massachusetts-02-25-2027/event/0100652EF1BFD
+ 32B\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid
+ =vv177Z_3GkDsRWGl&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kDsRWGl&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ruby Waters: Suppre$$ions North America Tour
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-d91f5324230a2908@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from The Rose Hips.\nT
+ ickets: https://www.ticketmaster.com/ruby-waters-suppreions-north-america-
+ tour-boston-massachusetts-02-26-2027/event/0100654EC0FAF895\nDetails: http
+ s://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkDZXRx4&
+ venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kDZXRx4&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Push Stars (18+)
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-ba753b6cc6dfdc49@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/the-push-stars-18-boston-massachusetts-02-27-2027/event/0100655BDEBE41E
+ F\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=v
+ v177Z_4GkRrR06R&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4G
+ kRrR06R&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Northlane: The Anemoia Tour (18+)
+DTSTART:20270301T000000Z
+DTEND:20270301T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-a86a97535a1967f7@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:00 PM\nAges: 18+\nSupport from Aviana\, ALLT and Reli
+ qa.\nTickets: https://www.ticketmaster.com/northlane-the-anemoia-tour-18-b
+ oston-massachusetts-02-28-2027/event/01006530C1FBADBC\nDetails: https://cr
+ ossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfYGkdvXBUH&venue
+ id=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfY
+ GkdvXBUH&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pepper (18+)
+DTSTART:20270303T010000Z
+DTEND:20270303T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-f1ccd303b0e3286c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nSupport from SensaMotion.\nTickets:
+  https://www.ticketmaster.com/pepper-18-boston-massachusetts-03-02-2027/ev
+ ent/0100655CC3AD79C7\nDetails: https://crossroadspresents.com/pages/more-i
+ nfo-event?eventid=vv177Z_4GkSdl9E6&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4G
+ kSdl9E6&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ladytron (18+)
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-a428745da9916837@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/ladytron-18-boston-massachusetts-03-05-2027/event/01006590A54AA987\nDet
+ ails: https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk
+ p8GkeP3nJ6&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkp8
+ GkeP3nJ6&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Castellows: On The Highway Tour
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-b5a2247498023e87@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Lance Roark.\nTic
+ kets: https://www.ticketmaster.com/the-castellows-on-the-highway-tour-bost
+ on-massachusetts-03-06-2027/event/0100655DD2619527\nDetails: https://cross
+ roadspresents.com/pages/more-info-event?eventid=vv177Z_4GkM3b_fE&venueid=K
+ ovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4G
+ kM3b_fE&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alaska Thunderf*ck: The Revolution Tour (18+)
+DTSTART:20270308T010000Z
+DTEND:20270308T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-ad65c8564ffcdaa6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nPartially seated\; all tickets are 
+ general admission\, seating first come\, first served.\nTickets: https://w
+ ww.ticketmaster.com/alaska-thunderfck-the-revolution-tour-18-boston-massac
+ husetts-03-07-2027/event/01006521B64E1140\nDetails: https://crossroadspres
+ ents.com/pages/more-info-event?eventid=vv1AvZkf-GkeUK-AZ&venueid=KovZpZA11
+ JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkf-
+ GkeUK-AZ&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gus Dapperton: 4 Dear Life Tour
+DTSTART:20270309T010000Z
+DTEND:20270309T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-f83905e19355223e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from the booyah! kids.
+ \nTickets: https://www.ticketmaster.com/gus-dapperton-4-dear-life-tour-bos
+ ton-massachusetts-03-08-2027/event/01006555E2F8526C\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk44GkdxXAai&venueid
+ =KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk44
+ GkdxXAai&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Silversun Pickups: Tenterhooks Tour (18+)
+DTSTART:20270310T003000Z
+DTEND:20270310T023000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-d90bc0824cb6f70e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:30 PM\nAges: 18+\nSupport from Hannah Cole.\nTickets:
+  https://www.ticketmaster.com/silversun-pickups-tenterhooks-tour-18-boston
+ -massachusetts-03-09-2027/event/0100655CD5CFCDDB\nDetails: https://crossro
+ adspresents.com/pages/more-info-event?eventid=vv177Z_4GkS4SHMh&venueid=Kov
+ ZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4G
+ kS4SHMh&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Funeral Portrait - A Hex On The Nation
+DTSTART:20270311T233000Z
+DTEND:20270312T013000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-f5168098a5ad10aa@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 5:30 PM\nAges: All ages\nSupport from Archers\, Creeper
+ \, If Not For Me and FKA Rayne.\nTickets: https://www.ticketmaster.com/the
+ -funeral-portrait-a-hex-on-boston-massachusetts-03-11-2027/event/01006562F
+ 3152BD9\nDetails: https://crossroadspresents.com/pages/more-info-event?eve
+ ntid=vv1AvZk4xGkdSA3R_&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4x
+ GkdSA3R_&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Games We Play: "I Wish I Never Quit" US Tour
+DTSTART:20270313T010000Z
+DTEND:20270313T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-ee6216a2f97bd980@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/games-we-play-i-wish-i-boston-massachusetts-03-12-2027/event/01006
+ 52FCC2A40B6\nDetails: https://crossroadspresents.com/pages/more-info-event
+ ?eventid=vv177Z_3GkTG10eU&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kTG10eU&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winona Fighter Is Brutal & Extremely Underrated...the Tour
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-eb8ef8a4c158f946@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Spaced.\nTickets:
+  https://www.ticketmaster.com/winona-fighter-is-brutal-extremely-underrate
+ dthe-boston-massachusetts-03-13-2027/event/01006547B73FED41\nDetails: http
+ s://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46GkeM2Xgv
+ &venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46
+ GkeM2Xgv&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thrown: Unwanted North America Tour 2027
+DTSTART:20270314T230000Z
+DTEND:20270315T010000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-8538e4bdc3077526@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:00 PM\nAges: 18+\nSupport from Guilt Trip\, Psycho-Fr
+ ame and fromjoy.\nTickets: https://www.ticketmaster.com/thrown-unwanted-no
+ rth-america-tour-2027-boston-massachusetts-03-14-2027/event/0100654EE2D861
+ D0\nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=
+ vv177Z_fGkDxUk68&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fG
+ kDxUk68&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hurray For The Riff Raff: Utopian Impulse Tour (18+)
+DTSTART:20270316T000000Z
+DTEND:20270316T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-1337d19878238101@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nSupport from Sen Morimoto.\nTickets
+ : https://www.ticketmaster.com/hurray-for-the-riff-raff-utopian-boston-mas
+ sachusetts-03-15-2027/event/01006583ED1D5F36\nDetails: https://crossroadsp
+ resents.com/pages/more-info-event?eventid=vv1AvZkpdGkdc64HU&venueid=KovZpZ
+ A11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpd
+ Gkdc64HU&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jack Kays - Jack Kays And His Band
+DTSTART:20270317T233000Z
+DTEND:20270318T013000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-265919fac34e5c87@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 6:30 PM\nAges: All ages\nSupport from Willowake and Dea
+ r Cincinnati.\nTickets: https://www.ticketmaster.com/jack-kays-jack-kays-a
+ nd-his-boston-massachusetts-03-17-2027/event/01006538D9065629\nDetails: ht
+ tps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfzGkd_vP
+ bt&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfz
+ Gkd_vPbt&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Valley: DYNTBE? The Tour
+DTSTART:20270319T000000Z
+DTEND:20270319T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-593d46c0bfbe119d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Moody Joody.\nTic
+ kets: https://www.ticketmaster.com/valley-dyntbe-the-tour-boston-massachus
+ etts-03-18-2027/event/0100652BB45A30E3\nDetails: https://crossroadspresent
+ s.com/pages/more-info-event?eventid=vv177Z_3GkmVpNdN&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kmVpNdN&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wasia Project: Nocturne Live 2027
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-16f7cd350efee019@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/wasia-project-nocturne-live-2027-boston-massachusetts-03-19-2027/e
+ vent/0100652EF922EFE6\nDetails: https://crossroadspresents.com/pages/more-
+ info-event?eventid=vv177Z_3GkDyFmTJ&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ kDyFmTJ&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spin Doctors: Pocket Full Of Kryptonite 35th Anniversary Show (18+
+ )
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-1efc8bae178f837d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/spin-doctors-pocket-full-of-kryptonite-boston-massachusetts-03-20-2027/
+ event/01006528DE03F9CF\nDetails: https://crossroadspresents.com/pages/more
+ -info-event?eventid=vv1AvZkfIGkdrZTE2&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfI
+ GkdrZTE2&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Red NOT Chili Peppers
+DTSTART:20270327T000000Z
+DTEND:20270327T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-93789a6af8567d29@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/red-not-chili-peppers-boston-massachusetts-03-26-2027/event/010065
+ 47C66A3321\nDetails: https://crossroadspresents.com/pages/more-info-event?
+ eventid=vv1AvZk46GkdkQNG-&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46
+ GkdkQNG-&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Molly Santana: Black Punk Tour
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-92370824b9255164@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/molly-santana-black-punk-tour-boston-massachusetts-03-31-2027/even
+ t/01006583D8F833F3\nDetails: https://crossroadspresents.com/pages/more-inf
+ o-event?eventid=vv1AvZkpdGkdbXd2S&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpd
+ GkdbXd2S&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sasha Keable - Act Right Tour
+DTSTART:20270402T000000Z
+DTEND:20270402T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-5e343e315dd0ff49@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from EJ Ross.\nTickets
+ : https://www.ticketmaster.com/sasha-keable-act-right-tour-boston-massachu
+ setts-04-01-2027/event/0100656DCE8D0E33\nDetails: https://crossroadspresen
+ ts.com/pages/more-info-event?eventid=vv177Z_pGkMCN8zS&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kMCN8zS&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Josh Ross (18+)
+DTSTART:20270403T000000Z
+DTEND:20270403T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-65f072769351977a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nSupport from Timmy McKeever.\nTicke
+ ts: https://www.ticketmaster.com/josh-ross-18-boston-massachusetts-04-02-2
+ 027/event/01006577C70BBB48\nDetails: https://crossroadspresents.com/pages/
+ more-info-event?eventid=vv1AvZk4MGkd6eDcF&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4M
+ Gkd6eDcF&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The White Buffalo (18+)
+DTSTART:20270405T000000Z
+DTEND:20270405T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-7a4af56cf17849aa@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/the-white-buffalo-18-boston-massachusetts-04-04-2027/event/01006566CAAC
+ 34D7\nDetails: https://crossroadspresents.com/pages/more-info-event?eventi
+ d=vv1AvZk4JGkd1ldK9&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4J
+ Gkd1ldK9&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spencer Sutherland: Lé Lovesick Tour
+DTSTART:20270406T000000Z
+DTEND:20270406T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-b6a652b5b2dc7629@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/spencer-sutherland-le-lovesick-tour-boston-massachusetts-04-05-202
+ 7/event/0100658AC2875795\nDetails: https://crossroadspresents.com/pages/mo
+ re-info-event?eventid=vv177Z_bGkle-gr4&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bG
+ kle-gr4&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:An Evening With VNV Nation (18+)
+DTSTART:20270408T010000Z
+DTEND:20270408T030000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-ea78245ae07cdd0a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 8:00 PM\nAges: 18+\nListed as rescheduled to this date.
+ \nTickets: https://www.ticketmaster.com/an-evening-with-vnv-nation-18-bost
+ on-massachusetts-04-07-2027/event/0100634DED91D53E\nDetails: https://cross
+ roadspresents.com/pages/more-info-event?eventid=vv177ZbVGkMc0qfX&venueid=K
+ ovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177ZbVG
+ kMc0qfX&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ELDER (18+)
+DTSTART:20270410T000000Z
+DTEND:20270410T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-ded4a653c34c95ca@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nListed as rescheduled to this date.
+  Support from Blackwater Holylight.\nTickets: https://www.ticketmaster.com
+ /elder-18-boston-massachusetts-04-09-2027/event/010064A8C03869CC\nDetails:
+  https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_1NZCk
+ EG&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_1N
+ ZCkEG&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Absolutely: Paracosm the Tour
+DTSTART:20270416T000000Z
+DTEND:20270416T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-80bb204d53ac331b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from NOAH NOAH.\nTicke
+ ts: https://www.ticketmaster.com/absolutely-paracosm-the-tour-boston-massa
+ chusetts-04-15-2027/event/01006583C8A10C9E\nDetails: https://crossroadspre
+ sents.com/pages/more-info-event?eventid=vv1AvZkpdGkdFI8wr&venueid=KovZpZA1
+ 1JtA
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpd
+ GkdFI8wr&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Racing Mount Pleasant
+DTSTART:20270421T000000Z
+DTEND:20270421T020000Z
+DTSTAMP:20261223T180927Z
+UID:paradise-rock-club-h-98452fd7e65751a5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nSupport from Dutch Interior.\n
+ Tickets: https://www.ticketmaster.com/racing-mount-pleasant-boston-massach
+ usetts-04-20-2027/event/0100656CE1962DF7\nDetails: https://crossroadsprese
+ nts.com/pages/more-info-event?eventid=vv177Z_pGkS-PxMM&venueid=KovZpZA11Jt
+ A
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
+ kS-PxMM&venueid=KovZpZA11JtA
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,367 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Scullers Jazz Club, 400 Soldiers Field Rd, 
+ Boston, MA 02134.
+NAME:Scullers Jazz Club
+X-WR-CALNAME:Scullers Jazz Club
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/scullers.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Ring in the New Year with Jackiem Joyner
+DTSTART:20270101T013000Z
+DTEND:20270101T033000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-e9e25a21c4ee7c6a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nSaxophonist Jackiem Joyner and his band. New Y
+ ear's Eve Ultimate Packages include dinner and a breakfast\, and range fro
+ m $649 to $799 per couple.\nTickets: https://www.ticketweb.com/search?q=ja
+ ckiem+joyner+scullers
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=jackiem+joyner+scullers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ring in the New Year with Jackiem Joyner
+DTSTART:20270101T040000Z
+DTEND:20270101T060000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-d0ee7ed7d8228d8d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nSaxophonist Jackiem Joyner and his band. New Y
+ ear's Eve Ultimate Packages include dinner and a breakfast\, and range fro
+ m $649 to $799 per couple.\nTickets: https://www.ticketweb.com/search?q=ja
+ ckiem+joyner+scullers
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=jackiem+joyner+scullers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kenny Garrett and Sounds from the Ancestors
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-46f04b8e8f76b459@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nAlto saxophonist Kenny Garrett performs music 
+ from his album Sounds from the Ancestors.
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kenny Garrett and Sounds from the Ancestors
+DTSTART:20270109T020000Z
+DTEND:20270109T040000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-eef99f485eb5c5ee@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nAlto saxophonist Kenny Garrett performs music 
+ from his album Sounds from the Ancestors.
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kenny Garrett and Sounds from the Ancestors
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-d34af79dcf047118@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nAlto saxophonist Kenny Garrett performs music 
+ from his album Sounds from the Ancestors.\nTickets: https://www.ticketweb.
+ com/search?q=KENNY+GARRETT+SCULLERS
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=KENNY+GARRETT+SCULLERS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kenny Garrett and Sounds from the Ancestors
+DTSTART:20270110T020000Z
+DTEND:20270110T040000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-83964c8ce0d006c8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nAlto saxophonist Kenny Garrett performs music 
+ from his album Sounds from the Ancestors.\nTickets: https://www.ticketweb.
+ com/search?q=KENNY+GARRETT+SCULLERS
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=KENNY+GARRETT+SCULLERS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Judy Carmichael
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-0b9c0d64116902fa@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: $35 - $50\nAges: All Ages\nGrammy-nominated pianist and
+  vocalist interpreting stride and swing piano. No refunds.\nTickets: https
+ ://www.ticketweb.com/event/judy-carmichael-scullers-jazz-club-tickets/1441
+ 8874
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/judy-carmichael-scullers-jazz-club-tic
+ kets/14418874
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Phil Wilson 90th Birthday Bash
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-ade659c6c8fc7c66@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:A celebration of Phil Wilson's 90th birthday and career.\nTick
+ ets: https://www.ticketweb.com/event/phil-wilson-90th-birthday-bash-sculle
+ rs-jazz-club-tickets/15086663?REFERRAL_ID=twfb&fbclid=IwY2xjawV9gF1leHRuA2
+ FlbQIxMABwZG9mBWJyaWQRMVBETXhBQTFQZ3hqR29HVzBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4
+ MjAwODkyAAEfA-ROLrtMqGds6Z4SqHzOSYFuE_6bMicBimFTp-yWu33yaDSKouRW9NeXhoU_ae
+ m_2b0yAqETGJj3G2OxIFCbMQ
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/phil-wilson-90th-birthday-bash-sculler
+ s-jazz-club-tickets/15086663?REFERRAL_ID=twfb&fbclid=IwY2xjawV9gF1leHRuA2F
+ lbQIxMABwZG9mBWJyaWQRMVBETXhBQTFQZ3hqR29HVzBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4M
+ jAwODkyAAEfA-ROLrtMqGds6Z4SqHzOSYFuE_6bMicBimFTp-yWu33yaDSKouRW9NeXhoU_aem
+ _2b0yAqETGJj3G2OxIFCbMQ
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Knickerbocker All-Stars
+DTSTART:20270131T000000Z
+DTEND:20270131T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-c69187a54ea564f4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:A nine-piece ensemble playing blues\, jump blues and soul\, wi
+ th Grammy and Blues Music Award nominees.\nTickets: https://www.ticketweb.
+ com/event/the-knickerbocker-all-stars-scullers-jazz-club-tickets/15092873
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-knickerbocker-all-stars-scullers-j
+ azz-club-tickets/15092873
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MADRI GRAS with the REVOLUTIONARY SNAKE ENSEMBLE & Special Guests 
+ Henri Smith and Frank London
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261223T180927Z
+UID:scullers-h-35e631085690fbfe@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ken Field's New Orleans-style brass band fusing second line\, 
+ funk and jazz\, with vocalist Henri Smith and trumpeter Frank London.\nTic
+ kets: https://www.ticketweb.com/event/revolutionary-snake-ensembles-mardi-
+ gras-scullers-jazz-club-tickets/15118003
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/revolutionary-snake-ensembles-mardi-gr
+ as-scullers-jazz-club-tickets/15118003
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goldings/Bernstein/Stewart Organ Trio
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-a04451597ae4318e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nOrganist Larry Goldings\, guitarist Peter Bern
+ stein and drummer Bill Stewart.\nTickets: https://www.ticketweb.com/search
+ ?q=GOLDINGS+SCULLERS
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=GOLDINGS+SCULLERS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goldings/Bernstein/Stewart Organ Trio
+DTSTART:20270206T020000Z
+DTEND:20270206T040000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-001c239ae3e9030c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nOrganist Larry Goldings\, guitarist Peter Bern
+ stein and drummer Bill Stewart.\nTickets: https://www.ticketweb.com/search
+ ?q=GOLDINGS+SCULLERS
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=GOLDINGS+SCULLERS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeremy Pelt Quintet
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+DTSTAMP:20261223T180927Z
+UID:scullers-h-2aba286018b14790@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nTrumpeter Jeremy Pelt leads his quintet.\nTick
+ ets: https://www.ticketweb.com/event/jeremy-pelt-quintet-scullers-jazz-clu
+ b-tickets/15118193
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/jeremy-pelt-quintet-scullers-jazz-club
+ -tickets/15118193
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emmaline - Be My Valentine Tour
+DTSTART:20270220T000000Z
+DTEND:20270220T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-e15dee1fedf4ec74@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline's romantic show wit
+ h original love songs and Sinatra classics from her album Sinatra\, My Swe
+ etheart. Dinner packages are non-refundable.\nTickets: https://www.ticketw
+ eb.com/search?q=emmaline+scullers
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=emmaline+scullers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emmaline - Be My Valentine Tour
+DTSTART:20270220T020000Z
+DTEND:20270220T040000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-aefa271c7f61d910@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline's romantic show wit
+ h original love songs and Sinatra classics from her album Sinatra\, My Swe
+ etheart. Dinner packages are non-refundable.\nTickets: https://www.ticketw
+ eb.com/search?q=emmaline+scullers
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=emmaline+scullers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Larry Fuller Trio
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-95cc3e7cb8006dc8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nTickets: https://www.ticketweb.com/event/larry
+ -fuller-trio-scullers-jazz-club-tickets/15127093
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/larry-fuller-trio-scullers-jazz-club-t
+ ickets/15127093
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ben Wolfe Trio feat Orrin Evans and Aaron Kimmel
+DTSTART:20270227T000000Z
+DTEND:20270227T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-ff37a3aea97756f8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nBassist and composer Ben Wolfe leads the trio
+ \, with guests Orrin Evans and Aaron Kimmel.\nTickets: https://www.ticketw
+ eb.com/event/ben-wolfe-trio-scullers-jazz-club-tickets/15138753
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/ben-wolfe-trio-scullers-jazz-club-tick
+ ets/15138753
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Tribute to the Queen of Soul - Aretha Franklin
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-3a99adee46b1cb17@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Karen Linette performs Aretha Franklin's greatest hits\, prese
+ nted with Lamkin3 Entertainment as a Women's History Month event.
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Tribute to the Queen of Soul - Aretha Franklin
+DTSTART:20270313T020000Z
+DTEND:20270313T040000Z
+DTSTAMP:20261223T180927Z
+UID:scullers-h-ea0a72679f04ae0d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Karen Linette performs Aretha Franklin's greatest hits\, prese
+ nted with Lamkin3 Entertainment as a Women's History Month event.
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

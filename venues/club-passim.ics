@@ -1,0 +1,1347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at Club Passim, 47 Palmer St, Cambridge, MA 02
+ 138.
+NAME:Club Passim
+X-WR-CALNAME:Club Passim
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/club-passim.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Áine Minogue
+DTSTART:20261224T000000Z
+DTEND:20261224T020000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-b68b00504a3eabc4@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Annual "To Warm the Winter's Night" show. Celtic\, holiday.\nT
+ ickets: https://passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ000
+ 00ITEBh2AP\nDetails: https://www.passim.org/live-music/events/aine-minogue
+ /
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/aine-minogue/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chris Smither (sold out)
+DTSTART:20261226T220000Z
+DTEND:20261227T000000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-b488611ecab3af51@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
+ salesforce-sites.com/ticket/#/instances/a0FRQ00000G4Ecf2AF\nDetails: https
+ ://www.passim.org/live-music/events/chris-smither/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/chris-smither/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chris Smither (sold out)
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-96ffe553ed252191@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
+ salesforce-sites.com/ticket/#/instances/a0FRQ00000G4EZR2A3\nDetails: https
+ ://www.passim.org/live-music/events/chris-smither/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/chris-smither/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chris Smither (sold out)
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-c1a47aa3dfffd4e7@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
+ salesforce-sites.com/ticket/#/instances/a0FRQ00000G4Eft2AF\nDetails: https
+ ://www.passim.org/live-music/events/chris-smither/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/chris-smither/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ellis Paul & Friends
+DTSTART:20261229T000000Z
+DTEND:20261229T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-0c0f9b2421f170aa@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Beatles Singalong Night! Sam Robbins opens.\nTickets: https://
+ passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IEoDt2AL\nDeta
+ ils: https://www.passim.org/live-music/events/ellis-paul-friends/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ellis-paul-friends/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ellis Paul & Friends
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-177f6e916e22bcb2@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Beatles Singalong Night! Sam Robbins opens.\nTickets: https://
+ passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IEoSP2A1\nDeta
+ ils: https://www.passim.org/live-music/events/ellis-paul-friends/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ellis-paul-friends/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ellis Paul & Friends
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-9267d28971d11ec4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Diane Zeigler opens.\nTickets: https://passim.my.salesforce-si
+ tes.com/ticket/#/instances/a0FRQ00000IEoXF2A1\nDetails: https://www.passim
+ .org/live-music/events/ellis-paul-friends/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ellis-paul-friends/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ellis Paul & Friends
+DTSTART:20261231T220000Z
+DTEND:20270101T000000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-c14dfed804e84b56@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Diane Zeigler opens.\nTickets: https://passim.my.salesforce-si
+ tes.com/ticket/#/instances/a0FRQ00000IEiy62AD\nDetails: https://www.passim
+ .org/live-music/events/ellis-paul-friends/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ellis-paul-friends/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ellis Paul & Friends
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-308cd1355b041b9d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Diane Zeigler opens.\nTickets: https://passim.my.salesforce-si
+ tes.com/ticket/#/instances/a0FRQ00000IEofJ2AT\nDetails: https://www.passim
+ .org/live-music/events/ellis-paul-friends/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ellis-paul-friends/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Girlyman (sold out)
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-6e13cca9a4712a98@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000IgUKH2A3\nDetails: https://www.passim.org/live-m
+ usic/events/girlyman/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/girlyman/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Girlyman (sold out)
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-f159882353733ccd@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000IgULt2AN\nDetails: https://www.passim.org/live-m
+ usic/events/girlyman/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/girlyman/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Girlyman (sold out)
+DTSTART:20270104T000000Z
+DTEND:20270104T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-1c4ceec80c388356@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000IgUNV2A3\nDetails: https://www.passim.org/live-m
+ usic/events/girlyman/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/girlyman/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Girlyman (sold out)
+DTSTART:20270105T000000Z
+DTEND:20270105T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-3dda08882972d9b1@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000InEFa2AN\nDetails: https://www.passim.org/live-m
+ usic/events/girlyman/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/girlyman/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Niall Connolly and Band
+DTSTART:20270108T010000Z
+DTEND:20270108T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-d5391529e906e7b7@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Anthony Bisceglia opens.\nTickets: https://passim.my.salesforc
+ e-sites.com/ticket/#/instances/a0FRQ00000IarMo2AJ\nDetails: https://www.pa
+ ssim.org/live-music/events/niall-connolly-and-band/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/niall-connolly-and-band/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dwight + Nicole
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-b10cf40f9d2fc66f@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Pop\, roots.\nTickets: https://passim.my.salesforce-sites.com/
+ ticket/#/instances/a0FRQ00000IawzB2AR\nDetails: https://www.passim.org/liv
+ e-music/events/dwight-nicole/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/dwight-nicole/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeffrey Foucault
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-67699e765eae3e0c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Louisa Stancioff opens.\nTickets: https://passim.my.salesforce
+ -sites.com/ticket/#/instances/a0FRQ00000IatBi2AJ\nDetails: https://www.pas
+ sim.org/live-music/events/jeffrey-foucault-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/jeffrey-foucault-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A Show of Support for Don White
+DTSTART:20270110T220000Z
+DTEND:20270111T000000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-cd7f3d64415854e4@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Don White's music performed by his friends.\nTickets: https://
+ passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Iwgm52AB\nDeta
+ ils: https://www.passim.org/live-music/events/a-show-of-support-for-don-wh
+ ite/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/a-show-of-support-for-don-whi
+ te/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Passim Monday Discovery Series
+DTSTART:20270112T010000Z
+DTEND:20270112T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-2a8c0767668a1ca0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000ItYbN2AV\nDetails: https://www.passim.org/live-music/events
+ /passim-monday-discovery-series/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/passim-monday-discovery-serie
+ s/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:At Home with Teri and Joan
+DTSTART:20270114T010000Z
+DTEND:20270114T030000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-1197265d243b2680@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Featuring members of One Long Earring.\nTickets: https://passi
+ m.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Iwh0b2AB\nDetails: 
+ https://www.passim.org/live-music/events/at-home-with-teri-and-joan/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/at-home-with-teri-and-joan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-8c88a29b1e29bf94@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:First Round.\nTickets: https://passim.my.salesforce-sites.com/
+ ticket/#/instances/a0FRQ00000IoEOn2AN\nDetails: https://www.passim.org/liv
+ e-music/events/boston-celtic-music-festival/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/boston-celtic-music-festival/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270115T003000Z
+DTEND:20270115T023000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-7e299f3e620935af@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Boston Urban Ceilidh.\nTickets: https://www.ticketmaster.com/e
+ vent/0100655A3A0C2658\nDetails: https://www.passim.org/live-music/events/b
+ oston-celtic-music-festival-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/boston-celtic-music-festival-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-d243c401e6d692c5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Roots & Branches.\nTickets: https://passim.my.salesforce-sites
+ .com/ticket/#/instances/a0FRQ00000IoETd2AN\nDetails: https://www.passim.or
+ g/live-music/events/boston-celtic-music-festival/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/boston-celtic-music-festival/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270116T003000Z
+DTEND:20270116T023000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-62f74b2555a91d5d@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Gnoss & Guests at Arts at the Armory.\nTickets: https://passim
+ .my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IoEYT2A3\nDetails: h
+ ttps://www.passim.org/live-music/events/boston-celtic-music-festival/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/boston-celtic-music-festival/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-f9449fd7a65fb800@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Dayfest.\nTickets: https://www.ticketmaster.com/event/0100655A
+ 3C0A2920\nDetails: https://www.passim.org/live-music/events/boston-celtic-
+ music-festival-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/boston-celtic-music-festival-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Robin Lane
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-2c15c76696bc53e6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IgUSL2A3\nDetails: https://www.passim.org/live-music/events
+ /robin-lane/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/robin-lane/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boston Celtic Music Festival
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-3667429f96d4e528@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Nightcap.\nTickets: https://www.ticketmaster.com/event/0100655
+ A3EB62BF9\nDetails: https://www.passim.org/live-music/events/boston-celtic
+ -music-festival-2/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/boston-celtic-music-festival-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Writing in Community
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-48cb858d1d1f2d82@show-aggregator
+SEQUENCE:1
+CREATED:20261223T180927Z
+DESCRIPTION:A song share and discussion with local Boston artists\, led by
+  Nora Meier.\nTickets: https://passim.my.salesforce-sites.com/ticket/#/ins
+ tances/a0FRQ00000Iyu3N2AR\nDetails: https://www.passim.org/live-music/even
+ ts/writing-in-community/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/writing-in-community/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Binoculars
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-884163e8b85d3ab8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000Iwj8r2AB\nDetails: https://www.passim.org/live-music/events
+ /the-binoculars/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/the-binoculars/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Puuluup
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-62e1f5361e623655@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IncMj2AJ\nDetails: https://www.passim.org/live-music/events
+ /puuluup/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/puuluup/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lexi Weege Album Release with Savoir Faire
+DTSTART:20270121T010000Z
+DTEND:20270121T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-33d7c4266ee56f9f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IoaE12AJ\nDetails: https://www.passim.org/live-music/events
+ /lexi-weege-album-release-with-savoir-faire/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/lexi-weege-album-release-with
+ -savoir-faire/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hawk In The Nest
+DTSTART:20270122T010000Z
+DTEND:20270122T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-fa4e3275c6ae6bf0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Ivy Boy opens.\nTickets: https://passim.my.salesforce-sites.co
+ m/ticket/#/instances/a0FRQ00000IyuD32AJ\nDetails: https://www.passim.org/l
+ ive-music/events/hawk-in-the-nest/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/hawk-in-the-nest/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Mystix
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-a32c608d35afe702@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IyuJV2AZ\nDetails: https://www.passim.org/live-music/events
+ /the-mystix/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/the-mystix/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pieta Brown & Mary Bragg
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-46a9870a8b4a4325@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0Fj2000001haUKEAY\nDetails: https://www.passim.org/live-music/events
+ /pieta-brown-mary-bragg/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/pieta-brown-mary-bragg/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tracy Grammer
+DTSTART:20270124T000000Z
+DTEND:20270124T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-ce5b14abc79b351e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IoaFd2AJ\nDetails: https://www.passim.org/live-music/events
+ /tracy-grammer/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/tracy-grammer/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Don Ross & Julie Malía
+DTSTART:20270125T000000Z
+DTEND:20270125T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-c02505c3a5badcf4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000ItYxx2AF\nDetails: https://www.passim.org/live-music/events
+ /don-ross-julie-malia/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/don-ross-julie-malia/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chloe V. Green & Aditi Malhotra
+DTSTART:20270129T010000Z
+DTEND:20270129T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-c3363fb64fa27db8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IoaHF2AZ\nDetails: https://www.passim.org/live-music/events
+ /chloe-v-green-aditi-malhotra/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/chloe-v-green-aditi-malhotra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Driftwood
+DTSTART:20270130T000000Z
+DTEND:20270130T020000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-334a952e78e73179@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
+ s.com/ticket/#/instances/a0FRQ00000Iwjgj2AB\nDetails: https://www.passim.o
+ rg/live-music/events/driftwood/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/driftwood/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Driftwood
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-9d71cc5325e5ba88@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
+ s.com/ticket/#/instances/a0FRQ00000IwjiL2AR\nDetails: https://www.passim.o
+ rg/live-music/events/driftwood/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/driftwood/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sarah Blacker & The Light
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-6c47e7bc065da172@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Americana\, folk pop\, folk rock.\nTickets: https://passim.my.
+ salesforce-sites.com/ticket/#/instances/a0FRQ00000IoaIr2AJ\nDetails: https
+ ://www.passim.org/live-music/events/sarah-blacker-the-light/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/sarah-blacker-the-light/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carmen Marsico & Zafarán
+DTSTART:20270201T000000Z
+DTEND:20270201T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-6ec5f86058fa96ea@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IoaKT2AZ\nDetails: https://www.passim.org/live-music/events
+ /carmen-marsico-zafaran/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/carmen-marsico-zafaran/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ryan Montbleau
+DTSTART:20270203T000000Z
+DTEND:20270203T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-b9df6d97c4268365@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Solo acoustic show\, Jake Manzi opens.\nTickets: https://passi
+ m.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IsfyH2AR\nDetails: 
+ https://www.passim.org/live-music/events/ryan-montbleau/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ryan-montbleau/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ryan Montbleau
+DTSTART:20270204T000000Z
+DTEND:20270204T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-abd7feb39b655f06@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Solo acoustic show\, Jake Manzi opens.\nTickets: https://passi
+ m.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Isg1V2AR\nDetails: 
+ https://www.passim.org/live-music/events/ryan-montbleau/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ryan-montbleau/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ryan Montbleau
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-ad57902776645e77@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Solo acoustic show\, Jake Manzi opens.\nTickets: https://passi
+ m.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Isg4j2AB\nDetails: 
+ https://www.passim.org/live-music/events/ryan-montbleau/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/ryan-montbleau/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rachel Sumner & Traveling Light
+DTSTART:20270206T000000Z
+DTEND:20270206T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-9d1f46cd5a1ef0c8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Album release\, Ian Fitzgerald opens.\nTickets: https://passim
+ .my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IqZaQ2AV\nDetails: h
+ ttps://www.passim.org/live-music/events/rachel-sumner-traveling-light/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/rachel-sumner-traveling-light
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brian Dunne
+DTSTART:20270211T010000Z
+DTEND:20270211T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-b54364bd7dd4954f@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000ItZAr2AN\nDetails: https://www.passim.org/live-music/events
+ /brian-dunne/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/brian-dunne/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Billy Novick & Guy Van Duser
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-52523bdfeac889e0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000ItZHJ2A3\nDetails: https://www.passim.org/live-music/events
+ /billy-novick-guy-van-duser/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/billy-novick-guy-van-duser/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:James McAuliffe (sold out)
+DTSTART:20270216T010000Z
+DTEND:20270216T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-d2c4bbed37003b09@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sold out.\nAlbum release.\nTickets: https://passim.my.salesfor
+ ce-sites.com/ticket/#/instances/a0FRQ00000Iwjwr2AB\nDetails: https://www.p
+ assim.org/live-music/events/james-mcauliffe/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/james-mcauliffe/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GoldenOak
+DTSTART:20270219T010000Z
+DTEND:20270219T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-05f13d687d2b5328@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0Fj2000001gbtpEAA\nDetails: https://www.passim.org/live-music/events
+ /goldenoak/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/goldenoak/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dave Herlihy
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-4d26c83d715f197d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000Iwk9l2AB\nDetails: https://www.passim.org/live-music/events
+ /dave-herlihy/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/dave-herlihy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rani Arbo & daisy mayhem
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-347eeeb392b15597@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IwhdK2AR\nDetails: https://www.passim.org/live-music/events
+ /rani-arbo-daisy-mayhem/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/rani-arbo-daisy-mayhem/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Masters of Hawaiian Music
+DTSTART:20270221T220000Z
+DTEND:20270222T000000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-c94cbd537f2b5781@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:With George Kahumoku Jr.\, Herb Ohta Jr\, & Sonny Lim.\nTicket
+ s: https://passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Iwk
+ GD2AZ\nDetails: https://www.passim.org/live-music/events/masters-of-hawaii
+ an-music/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/masters-of-hawaiian-music/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Masters of Hawaiian Music
+DTSTART:20270222T010000Z
+DTEND:20270222T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-0236291fd96de64a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:With George Kahumoku Jr.\, Herb Ohta Jr\, & Sonny Lim.\nTicket
+ s: https://passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Iwk
+ L32AJ\nDetails: https://www.passim.org/live-music/events/masters-of-hawaii
+ an-music/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/masters-of-hawaiian-music/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Cody Sisters
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-64eb855560c76711@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Bluegrass.\nTickets: https://passim.my.salesforce-sites.com/ti
+ cket/#/instances/a0FRQ00000IyuPx2AJ\nDetails: https://www.passim.org/live-
+ music/events/the-cody-sisters/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/the-cody-sisters/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bitch
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-b3e05c51ee6b33d0@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Alt folk.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000IarTG2AZ\nDetails: https://www.passim.org/live-m
+ usic/events/bitch/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/bitch/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vance Gilbert
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-6339c5ab802db876@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Album release.\nTickets: https://passim.my.salesforce-sites.co
+ m/ticket/#/instances/a0FRQ00000J1yTq2AJ\nDetails: https://www.passim.org/l
+ ive-music/events/vance-gilbert/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/vance-gilbert/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Passim School of Music Recital
+DTSTART:20270306T170000Z
+DTEND:20270306T190000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-c6b442622cd5cfc7@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000J1zZZ2AZ\nDetails: https://www.passim.org/live-music/events
+ /passim-school-of-music-recital/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/passim-school-of-music-recita
+ l/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vance Gilbert
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-9bc6011a325082fd@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Album release.\nTickets: https://passim.my.salesforce-sites.co
+ m/ticket/#/instances/a0FRQ00000J1zcn2AB\nDetails: https://www.passim.org/l
+ ive-music/events/vance-gilbert/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/vance-gilbert/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cathy Fink & Marcy Marxer with Chao Tian
+DTSTART:20270308T000000Z
+DTEND:20270308T020000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-9e3268d27cb627e3@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:"From China to Appalachia."\nTickets: https://passim.my.salesf
+ orce-sites.com/ticket/#/instances/a0FRQ00000J1zhd2AB\nDetails: https://www
+ .passim.org/live-music/events/cathy-fink-marcy-marxer-with-chao-tian/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/cathy-fink-marcy-marxer-with-
+ chao-tian/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Guitar Dreams feat. Ryan David Green
+DTSTART:20270311T010000Z
+DTEND:20270311T030000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-efae1a9918326dc6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000J1zMf2AJ\nDetails: https://www.passim.org/live-music/events
+ /guitar-dreams-feat-ryan-david-green/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/guitar-dreams-feat-ryan-david
+ -green/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lady Hang Presents the Bridge & Key Collective
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-b580340f75bdab7b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:With Rachel Sumner\, Sadie Gustafson-Zook\, Kimaya Diggs\, Lau
+ ra Heberlin (of Cricket Blue)\, and Emily Cunningham (of Noble Dust).\nTic
+ kets: https://passim.my.salesforce-sites.com/ticket/#/instances/a0Fj200000
+ 1B9QnEAK\nDetails: https://www.passim.org/live-music/events/lady-hang-pres
+ ents-the-bridge-key-collective/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/lady-hang-presents-the-bridge
+ -key-collective/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lloyd Thayer
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-8db6db159c4b377f@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:"SnowFeathers" album release.\nTickets: https://passim.my.sale
+ sforce-sites.com/ticket/#/instances/a0FRQ00000Fzvf42AB\nDetails: https://w
+ ww.passim.org/live-music/events/lloyd-thayer/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/lloyd-thayer/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mary Gauthier
+DTSTART:20270314T210000Z
+DTEND:20270314T230000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-46fe1d09b30ce2b6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Jaimee Harris opens.\nTickets: https://passim.my.salesforce-si
+ tes.com/ticket/#/instances/a0Fj2000001M42nEAC\nDetails: https://www.passim
+ .org/live-music/events/mary-gauthier/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/mary-gauthier/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mary Gauthier
+DTSTART:20270315T000000Z
+DTEND:20270315T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-25fafc9fb5130e69@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Jaimee Harris opens.\nTickets: https://passim.my.salesforce-si
+ tes.com/ticket/#/instances/a0Fj2000001M4ArEAK\nDetails: https://www.passim
+ .org/live-music/events/mary-gauthier/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/mary-gauthier/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elizabeth Burke
+DTSTART:20270318T000000Z
+DTEND:20270318T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-28825cc7765313a0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Album release.\nTickets: https://passim.my.salesforce-sites.co
+ m/ticket/#/instances/a0Fj2000001SLCDEA4\nDetails: https://www.passim.org/l
+ ive-music/events/elizabeth-burke/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/elizabeth-burke/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mike Block Trio
+DTSTART:20270320T000000Z
+DTEND:20270320T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-76f28c8a1fd33c59@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0Fj2000001SL4AEAW\nDetails: https://www.passim.org/live-music/events
+ /mike-block-trio/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/mike-block-trio/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Viv & Riley
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-c73c3cc5b911ce42@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T220052Z
+DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
+ s.com/ticket/#/instances/a0Fj2000001SLXBEA4\nDetails: https://www.passim.o
+ rg/live-music/events/viv-riley/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/viv-riley/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The John Hartford Fiddle Tune Project
+DTSTART:20270324T000000Z
+DTEND:20270324T020000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-aa56f193a32859f1@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Bluegrass\, old time.\nTickets: https://passim.my.salesforce-s
+ ites.com/ticket/#/instances/a0FRQ00000J1zo52AB\nDetails: https://www.passi
+ m.org/live-music/events/the-john-hartford-fiddle-tune-project/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/the-john-hartford-fiddle-tune
+ -project/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Darlingside at Arrow Street Arts
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-0e5c8991a0854b74@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://www.ticketmaster.com/passim-presents-darlings
+ ide-cambridge-massachusetts-03-24-2027/event/01006566A8ABBEB6\nDetails: ht
+ tps://www.passim.org/live-music/events/darlingside-at-arrow-street-arts/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/darlingside-at-arrow-street-a
+ rts/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Garnet Rogers
+DTSTART:20270325T230000Z
+DTEND:20270326T010000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-82fe24c8502cd18e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0Fj2000001gcmfEAA\nDetails: https://www.passim.org/live-music/events
+ /garnet-rogers/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/garnet-rogers/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Goodnight Moonshine
+DTSTART:20270326T230000Z
+DTEND:20270327T010000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-962ce886098f5152@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Featuring Molly Venter of Red Molly.\nTickets: https://passim.
+ my.salesforce-sites.com/ticket/#/instances/a0Fj2000001gdMAEAY\nDetails: ht
+ tps://www.passim.org/live-music/events/goodnight-moonshine/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/goodnight-moonshine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Raye Zaragoza
+DTSTART:20270330T000000Z
+DTEND:20270330T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-74da13c2450b73df@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000J17Fp2AJ\nDetails: https://www.passim.org/live-music/events
+ /raye-zaragoza/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/raye-zaragoza/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Peter Case
+DTSTART:20270401T000000Z
+DTEND:20270401T020000Z
+DTSTAMP:20261223T180927Z
+UID:club-passim-h-b68acca64e08d2e6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Sid Griffin opens.\nTickets: https://passim.my.salesforce-site
+ s.com/ticket/#/instances/a0FRQ00000J1zGD2AZ\nDetails: https://www.passim.o
+ rg/live-music/events/peter-case/
+LAST-MODIFIED:20261223T180927Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/peter-case/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Passim Monday Discovery Series
+DTSTART:20270412T230000Z
+DTEND:20270413T010000Z
+DTSTAMP:20261223T220052Z
+UID:club-passim-h-422268af76e8e5e0@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261223T180927Z
+DESCRIPTION:Price: Free\n2026 Iguana Music Fund Recipients.\nDetails: http
+ s://www.passim.org/live-music/events/passim-monday-discovery-series/
+LAST-MODIFIED:20261223T220052Z
+LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.passim.org/live-music/events/passim-monday-discovery-serie
+ s/
+END:VEVENT
+END:VCALENDAR

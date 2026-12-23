@@ -1,0 +1,286 @@
+# Venue specification for the show aggregator.
+# Check it with `shows validate`; draft new entries with `shows probe <events-page-url>`.
+
+title: Greater Boston Shows
+
+defaults:
+  timezone: America/New_York
+  model: haiku            # model tier for venues read by a model: haiku | sonnet | opus
+  effort: medium
+  default_duration_minutes: 120
+  horizon_days: 120       # how far ahead to keep events
+  keep_past_days: 2
+  # Filters applied to every venue (case-insensitive regular expressions).
+  filters:
+    exclude_title:
+      - 'karaoke'
+      - 'open[ -]?mic'
+      - '\btrivia\b'
+      - '\bprivate (event|party)\b'
+      - '^\W*closed\b'
+      - '\bdummy\b'
+    exclude_category:
+      - '^(karaoke|trivia|open_mic|private|class)$'
+
+llm:
+  max_cost_usd_per_run: 2.00
+  cache_days: 7
+
+# Uncomment and fill in to publish with `shows run --publish`.
+# publish:
+#   repo: git@github.com:YOUR-ACCOUNT/show-feeds.git
+#   branch: main
+#   base_url: https://YOUR-ACCOUNT.github.io/show-feeds
+
+regions:
+  greater-boston:
+    name: Greater Boston
+    cities:
+      somerville: {name: Somerville}
+      cambridge: {name: Cambridge}
+      boston: {name: Boston}
+      medford: {name: Medford}
+
+venues:
+  # ---- Somerville ---------------------------------------------------------
+  - id: rockwell
+    name: The Rockwell
+    city: somerville
+    address: 255 Elm St, Somerville, MA 02144
+    url: https://therockwell.org
+    source:
+      type: tribe
+      url: https://therockwell.org
+
+  - id: arts-at-the-armory
+    name: Arts at the Armory
+    city: somerville
+    address: 191 Highland Ave, Somerville, MA 02143
+    url: https://artsatthearmory.org
+    source:
+      type: ical
+      url: https://artsatthearmory.org/events.ics
+    filters:
+      exclude_title:
+        - 'farmers market'
+        - 'asian market'
+        - 'blood drive'
+
+  - id: burren
+    name: The Burren
+    city: somerville
+    address: 247 Elm St, Somerville, MA 02144
+    url: https://www.burren.com
+    source:
+      type: html
+      url: https://www.burren.com/music.html
+      hints: >-
+        One long hand-built page. Each day has a heading such as "TUESDAY DECEMBER 22"; headings
+        only include the year once the list passes into the next year. Under each day, "THE FRONT
+        ROOM" and "THE BACK ROOM" are the two stages: use them as the room. Times are written like
+        "7pm:" or "2-5pm:"; when several start times are listed, emit one event per start time.
+    filters:
+      exclude_title:
+        - '\b(irish|old timey|around the table) session\b'
+        - 'bluegrass jam'
+        - '^tbd$'
+
+  - id: jungle
+    name: The Jungle Community Music Club
+    city: somerville
+    address: 6 Sanborn Ct, Somerville, MA 02143
+    url: https://www.thejunglemusicclub.com
+    source:
+      type: html
+      url: https://www.thejunglemusicclub.com/events-calendar
+      fetch: browser            # the list is drawn by an embedded ticketing widget
+      browser:
+        wait_for: .sk-eventbrite-event
+      content_selector: .sk-ww-eventbrite-events, .sk-eventbrite-event
+
+  - id: crystal-ballroom
+    name: Crystal Ballroom at Somerville Theatre
+    city: somerville
+    address: 55 Davis Square, Somerville, MA 02144
+    url: https://www.crystalballroomboston.com
+    enabled: false
+    notes: >-
+      The site reset every connection from an automated client during research (2026-12-22),
+      so how to read its listing is still unknown. Re-probe before enabling.
+    source:
+      type: html
+      url: https://www.crystalballroomboston.com/events/
+      fetch: browser
+
+  # ---- Cambridge ----------------------------------------------------------
+  - id: lizard-lounge
+    name: Lizard Lounge
+    city: cambridge
+    address: 1667 Massachusetts Ave, Cambridge, MA 02138
+    url: https://lizardloungeclub.com
+    source:
+      type: tribe
+      url: https://lizardloungeclub.com
+    filters:
+      exclude_title:
+        - '^no event tonight'
+
+  - id: lilypad
+    name: The Lilypad
+    city: cambridge
+    address: 1353 Cambridge St, Cambridge, MA 02139
+    url: https://www.lilypadinman.com
+    source:
+      type: squarespace
+      url: https://www.lilypadinman.com/home
+    filters:
+      exclude_title:
+        - 'hatha yoga'
+
+  - id: comedy-studio
+    name: The Comedy Studio
+    city: cambridge
+    address: 5 John F. Kennedy St, Cambridge, MA 02138
+    url: https://www.thecomedystudio.com
+    source:
+      type: jsonld
+      url: https://www.thecomedystudio.com/
+
+  - id: club-passim
+    name: Club Passim
+    city: cambridge
+    address: 47 Palmer St, Cambridge, MA 02138
+    url: https://www.passim.org
+    source:
+      type: html
+      url: https://www.passim.org/live-music/
+      include_scripts: 'postID'   # the calendar is kept in inline page data, not markup
+      content_selector: 'h1'      # the markup itself carries no listing; read only the page data
+      hints: >-
+        The listing is the embedded script data: objects with title, start, date, showtime, link
+        and categories. Each "start" is labelled +0000 but is really local wall-clock time, so use
+        its time of day as written. The same events repeat; emit each event once. Entries titled
+        "club closed" are not events.
+
+  - id: sinclair
+    name: The Sinclair
+    city: cambridge
+    address: 52 Church St, Cambridge, MA 02138
+    url: https://www.sinclaircambridge.com
+    notes: >-
+      The site answered 406 to an automated client whenever its cache was cold (research,
+      2026-12-22), so this venue may fail on some runs; the last good data is kept when it does.
+    source:
+      type: html
+      url: https://www.sinclaircambridge.com/
+      hints: >-
+        Listed times are door times ("Doors 7:00 PM"). Rows marked "52 Church" are in the venue's
+        front bar: use that as the room.
+
+  - id: middle-east
+    name: The Middle East
+    city: cambridge
+    address: 472-480 Massachusetts Ave, Cambridge, MA 02139
+    url: https://mideastclub.com
+    source:
+      type: html
+      url: https://mideastclub.com/
+      pagination:
+        next_selector: a.next.page-numbers
+        max_pages: 8
+      content_selector: .tw-section
+      hints: >-
+        Dates are written month.day with no year (12.22 is December 22). The text after "@" names
+        the room (Upstairs, Downstairs, Sonia, Corner, Bakery): put it in room.
+
+  # ---- Boston -------------------------------------------------------------
+  - id: city-winery-boston
+    name: City Winery Boston
+    city: boston
+    address: 80 Beverly St, Boston, MA 02114
+    url: https://citywinery.com/pages/events/boston
+    source:
+      type: ical
+      url: https://awsapi.citywinery.com/feeds/Boston/events.ics
+    filters:
+      exclude_title:
+        - 'vinofile'
+        - '\btest\b'
+
+  - id: midway-cafe
+    name: Midway Cafe
+    city: boston
+    address: 3496 Washington St, Jamaica Plain, MA 02130
+    url: https://midwaycafe.com
+    source:
+      type: ical
+      url: https://tockify.com/api/feeds/ics/midwaycafejp   # the calendar embedded on the venue's site
+    filters:
+      exclude_title:
+        - 'queeraoke'
+
+  - id: scullers
+    name: Scullers Jazz Club
+    city: boston
+    address: 400 Soldiers Field Rd, Boston, MA 02134
+    url: https://scullersjazz.com
+    source:
+      type: html
+      # The calendar service the venue embeds on its own pages.
+      url: https://musicidb.com/venue/getVenueEvents.htm?listType=upcoming&page=0&frameType=listWidget&descrip=0&venueId=715
+      pagination:
+        url_template: https://musicidb.com/venue/getVenueEvents.htm?listType=upcoming&page={page}&frameType=listWidget&descrip=0&venueId=715
+        start: 1
+        max_pages: 3
+      hints: >-
+        Many nights have two sets ("Shows at 7 and 9pm"): emit one event per set. If an entry has an
+        empty title, its name is in the subtitle line.
+
+  - id: paradise-rock-club
+    name: Paradise Rock Club
+    city: boston
+    address: 967 Commonwealth Ave, Boston, MA 02215
+    url: https://crossroadspresents.com/pages/paradise-rock-club
+    source:
+      type: html
+      url: https://crossroadspresents.com/pages/paradise-rock-club
+      fetch: browser
+      browser:
+        wait_for: .edit-tour-container
+        click: ['.tour-view-all-btn']   # only four shows are drawn until "view all" is pressed
+      content_selector: .tour-wrapper
+
+  - id: brighton-music-hall
+    name: Brighton Music Hall
+    city: boston
+    address: 158 Brighton Ave, Allston, MA 02134
+    url: https://crossroadspresents.com/pages/brighton-music-hall
+    source:
+      type: html
+      url: https://crossroadspresents.com/pages/brighton-music-hall
+      fetch: browser
+      browser:
+        wait_for: .edit-tour-container
+        click: ['.tour-view-all-btn']
+      content_selector: .tour-wrapper
+
+  # ---- Medford ------------------------------------------------------------
+  - id: deep-cuts
+    name: Deep Cuts
+    city: medford
+    address: 21 Main St, Medford, MA 02155
+    url: https://www.deepcuts.rocks
+    enabled: false
+    notes: >-
+      Shows are drawn by an embedded DICE ticketing widget. DICE's servers refuse the
+      widget's data request when it comes from a headless browser (checked 2026-12-22;
+      the page shows "Something went wrong"), so there is nothing to read. Re-check
+      with `shows preview --venue deep-cuts` before enabling.
+    source:
+      type: html
+      url: https://www.deepcuts.rocks/events
+      fetch: browser            # events come from an embedded ticketing widget
+      browser:
+        wait_ms: 4000
+        click: ['button:has-text("Load more")']
+        click_repeat: 4

@@ -1,0 +1,38 @@
+[project]
+name = "show-aggregator"
+version = "0.1.0"
+description = "Crawl venue listings into subscribable iCalendar feeds per venue, city and region"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=1.0",
+    "beautifulsoup4>=4.12",
+    "httpx>=0.27",
+    "icalendar>=6.0",
+    "lxml>=5.2",
+    "pillow>=10.3",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "recurring-ical-events>=3.0",
+]
+
+[project.optional-dependencies]
+browser = ["playwright>=1.45"]
+
+[project.scripts]
+shows = "show_aggregator.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/show_aggregator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["live: reaches the internet and may spend API credits; runs only with -m live"]

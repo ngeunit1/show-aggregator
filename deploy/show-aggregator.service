@@ -1,0 +1,14 @@
+# /etc/systemd/system/show-aggregator.service
+# Adjust WorkingDirectory and User, then enable the timer (not this unit).
+[Unit]
+Description=Crawl venue listings and publish show calendars
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=CHANGE-ME
+WorkingDirectory=/path/to/show-aggregator
+ExecStart=/usr/bin/docker compose run --rm shows
+TimeoutStartSec=45min

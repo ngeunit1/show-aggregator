@@ -1,0 +1,20 @@
+# One-shot job: `docker compose run --rm shows` crawls every venue, renders the feeds
+# and publishes them. Schedule it with the systemd timer in deploy/ or with cron.
+services:
+  shows:
+    build: .
+    image: show-aggregator:latest
+    user: "${UID:-1000}:${GID:-1000}"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PAGES_DEPLOY_KEY: /run/secrets/pages_deploy_key
+    volumes:
+      - ./venues.yaml:/config/venues.yaml:ro
+      - ./state:/data/state
+      - ./out:/data/out
+      - ./secrets:/run/secrets:ro
+    command: ["run", "--publish"]
+    init: true
+    shm_size: 1gb   # headless Chromium needs more shared memory than Docker's 64 MB default

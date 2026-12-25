@@ -104,8 +104,16 @@ def fetch_listing_pages(venue: Venue, ctx: RunContext, has_content: Callable[[Pa
         pages.append(page)
         return page
 
-    for start_url in source.urls:
-        page = grab(start_url)
+    for start_url, may_be_missing in source.urls_on(ctx.today(venue)):
+        try:
+            page = grab(start_url)
+        except FetchError as exc:
+            if not may_be_missing:
+                raise
+            if exc.status not in (404, 410):  # not there yet is expected of a month ahead; anything else is a failed read
+                pages.failed = True
+                pages.notes.append(f"a later month's page could not be read: {exc}")
+            continue
         pagination = source.pagination
         if page is None or pagination is None:
             continue

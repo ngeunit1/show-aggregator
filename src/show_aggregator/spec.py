@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from datetime import date
 from pathlib import Path
 from typing import Literal
 from urllib.parse import urlsplit
@@ -56,6 +57,18 @@ def _check_url(url: str) -> str:
     if parts.scheme not in ("http", "https") or not parts.netloc:
         raise ValueError(f"{url!r} is not an http(s) URL")
     return url
+
+
+DATE_FIELDS = ("{year}", "{month}")
+
+
+def is_dated(url: str) -> bool:
+    return any(field in url for field in DATE_FIELDS)
+
+
+def dated(url: str, year: int, month: int) -> str:
+    """Fill a source address that names a month, such as ``/calendars/{year}-{month}.png``."""
+    return url.replace("{year}", f"{year:04d}").replace("{month}", f"{month:02d}")
 
 
 class Filters(_Strict):
@@ -146,6 +159,9 @@ class Source(_Strict):
     """CSS selector narrowing the page to the listing (html, images)."""
     include_scripts: str | None = None
     """html: regular expression; inline <script> blocks matching it are read too (for listings kept in page data)."""
+    months_ahead: int = Field(default=0, ge=0, le=6)
+    """For a source address that carries ``{year}`` and ``{month}``: how many months after the
+    current one to read as well. A later month that is not posted yet is passed over."""
     image_selector: str = "img"
     min_image_px: int = Field(default=400, ge=1)
     max_images: int = Field(default=12, ge=1, le=60)
@@ -168,9 +184,14 @@ class Source(_Strict):
         if not urls:
             raise ValueError("source needs url or urls")
         for url in urls:
-            _check_url(url)
+            _check_url(dated(url, 2000, 1))
         self.urls = list(dict.fromkeys(urls))
         self.url = None
+        if any(is_dated(url) for url in urls):
+            if self.type not in ("html", "images", "jsonld"):
+                raise ValueError(f"{{year}} and {{month}} in a source url only work for html, images and jsonld sources, not {self.type}")
+        elif self.months_ahead:
+            raise ValueError("months_ahead needs a source url that carries {year} and {month}")
         if self.include_scripts:
             _check_patterns([self.include_scripts])
         if self.type in ("ical", "tribe", "squarespace"):
@@ -189,6 +210,22 @@ class Source(_Strict):
     @property
     def needs_model(self) -> bool:
         return self.type in ("html", "images")
+
+    def urls_on(self, today: date) -> list[tuple[str, bool]]:
+        """The addresses to read on ``today``, each with whether it may be missing.
+
+        An address that names a month is filled in for the current month and for
+        ``months_ahead`` more; only the current month's has to exist.
+        """
+        found: list[tuple[str, bool]] = []
+        for url in self.urls:
+            if not is_dated(url):
+                found.append((url, False))
+                continue
+            for offset in range(self.months_ahead + 1):
+                months = today.year * 12 + today.month - 1 + offset
+                found.append((dated(url, months // 12, months % 12 + 1), offset > 0))
+        return found
 
 
 class Venue(_Strict):

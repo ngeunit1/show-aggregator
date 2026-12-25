@@ -1,7 +1,7 @@
 # Venue specification for the show aggregator.
 # Check it with `shows validate`; draft new entries with `shows probe <events-page-url>`.
 
-title: Greater Boston Shows
+title: Massachusetts Shows
 
 defaults:
   timezone: America/New_York
@@ -42,6 +42,14 @@ regions:
       cambridge: {name: Cambridge}
       boston: {name: Boston}
       medford: {name: Medford}
+  central-massachusetts:
+    name: Central Massachusetts
+    cities:
+      worcester: {name: Worcester}
+  merrimack-valley:
+    name: Merrimack Valley
+    cities:
+      lowell: {name: Lowell}
 
 venues:
   # ---- Somerville ---------------------------------------------------------
@@ -286,3 +294,79 @@ venues:
         wait_ms: 4000
         click: ['button:has-text("Load more")']
         click_repeat: 4
+
+  # ---- Worcester ----------------------------------------------------------
+  - id: palladium
+    name: The Palladium
+    city: worcester
+    address: 261 Main St, Worcester, MA 01608
+    url: https://thepalladium.net
+    source:
+      type: jsonld
+      url: https://thepalladium.net/calendar
+
+  - id: off-the-rails-worcester
+    name: Off the Rails
+    city: worcester
+    address: 90 Commercial St, Worcester, MA 01608
+    url: https://www.offtherailsworcester.com
+    source:
+      type: html
+      url: https://www.offtherailsworcester.com/events
+      include_scripts: 'startsAt'   # the list is drawn from data embedded in the page
+      content_selector: 'h1'        # only a couple of shows are in the markup itself: read the data
+      hints: >-
+        The listing is the embedded page data: the "shows" array, whose objects have title, slug,
+        room and startsAt. startsAt is in UTC (it ends in Z). Convert it to the venue's local
+        time: 5 hours earlier from early November to mid March, 4 hours earlier otherwise. A UTC
+        time before 05:00 therefore belongs to the evening of the previous calendar day, so
+        "2027-01-01T01:00:00Z" is 20:00 on December 31. Emit each show once.
+
+  - id: ralphs-rock-diner
+    name: Ralph's Rock Diner
+    city: worcester
+    address: 148 Grove St, Worcester, MA 01605
+    url: https://www.ralphsrockdiner.com
+    source:
+      type: images
+      # The venue posts its calendar as one image a month, at an address that names the month.
+      url: https://www.ralphsrockdiner.com/imgs/calendars/{year}-{month}-min.png
+      months_ahead: 1
+      model: sonnet   # a dense grid with names wrapped over lines; an image is only read again when it changes
+      hints: >-
+        The image is the venue's calendar for one month, drawn as a grid: a column for each
+        weekday, a cell for each day, the day of the month in the cell's top-left corner. The
+        month's name is printed large, and the image address ends in the year and month
+        ("2027-01" is January 2027). A cell lists that night's acts one per line, then the start
+        time and the price ("8pm - $15"). Emit one event per cell that has acts, with the act
+        names joined by " / " as its title. Lines that read on as one name or phrase are one
+        name wrapped over two lines ("New Years Eve" over "Goblin Ball" is the event "New Years
+        Eve Goblin Ball"): keep them together. A line that describes the act above it (such as
+        "Ozzy Tribute") belongs in the description. "In the side bar" is the room. A cell that
+        holds only the diner's logo has no event, and a greeting such as "Happy New Year" is not
+        one.
+
+  # ---- Lowell -------------------------------------------------------------
+  - id: taffeta
+    name: Taffeta Music Hall
+    city: lowell
+    address: 110 Western Ave, Lowell, MA 01851
+    url: https://www.taffetamusic.com
+    source:
+      type: html
+      url: https://www.taffetamusic.com/shows
+      # The page also has a calendar grid that repeats every show without its time and keeps
+      # old ones; this is the list of cards with date, time and link.
+      content_selector: .uui-layout88_list
+
+  - id: thirsty-first
+    name: Thirsty First
+    city: lowell
+    address: 103 Market St, Lowell, MA 01852
+    notes: >-
+      The venue has no website of its own (its old domain now belongs to another business), and
+      it posts shows on social media, which cannot be read. Songkick is the one listing site
+      that allows crawling; it carries only some of the shows.
+    source:
+      type: jsonld
+      url: https://www.songkick.com/venues/4584581-thirsty-first

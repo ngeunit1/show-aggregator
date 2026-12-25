@@ -13,7 +13,7 @@ from show_aggregator.extract import ExtractedEvent, ExtractedEvents, Usage
 from show_aggregator.sources import RunContext, SourceError
 from show_aggregator.sources.images import _from_srcset, find_images, prepare_image
 from show_aggregator.sources.modelread import to_raw
-from show_aggregator.fetch import Page
+from show_aggregator.fetch import FetchError, Page
 
 from conftest import NOW, make_spec, venue
 
@@ -491,3 +491,38 @@ def test_refused_image_addresses_count_towards_the_download_allowance(site, tmp_
         with pytest.raises(SourceError, match="none of the first 6 images .* and 35 more were not checked"):
             sources.collect(spec.venues[0], ctx)
     assert len([host for host in asked if host.startswith("internal")]) == 6  # max_images * 3, not all 40
+
+
+# -- a calendar posted as one image a month -----------------------------------
+
+
+def test_a_dated_image_address_is_read_for_this_month_and_the_next(site, tmp_path):
+    # NOW is in December 2026: the December and January calendars exist, February's is not posted yet.
+    site.add("https://club.example/calendars/2026-12.png", png(1200, 800), content_type="image/png")
+    site.add("https://club.example/calendars/2027-01.png", png(1200, 800, color=(30, 30, 200)), content_type="image/png")
+    site.add("https://club.example/calendars/2027-02.png", "<html>not here</html>", status=404)
+    source = {"months_ahead": 2}
+    spec = make_spec(venue(type="images", url="https://club.example/calendars/{year}-{month}.png", source=source))
+    fake = FakeExtractor()
+    result = collect(spec, site, fake, tmp_path)
+    assert (result.pages, result.llm_calls, result.partial, result.notes) == (2, 2, False, [])
+    assert [context for _, _, context in fake.images] == [
+        "image address: https://club.example/calendars/2026-12.png",  # the model is told which month it is looking at
+        "image address: https://club.example/calendars/2027-01.png",
+    ]
+    assert site.urls().count("https://club.example/calendars/2027-01.png") == 1  # the image is not fetched a second time
+    again = collect(spec, site, fake, tmp_path)
+    assert (again.llm_calls, again.cache_hits) == (0, 2)
+
+
+def test_this_months_calendar_has_to_exist_but_a_later_one_that_errors_makes_the_read_partial(site, tmp_path):
+    spec = make_spec(venue(type="images", url="https://club.example/calendars/{year}-{month}.png", source={"months_ahead": 1}))
+    site.add("https://club.example/calendars/2026-12.png", "<html>gone</html>", status=404)
+    with pytest.raises(FetchError):
+        collect(spec, site, FakeExtractor(), tmp_path)
+    site.add("https://club.example/calendars/2026-12.png", png(1200, 800), content_type="image/png")
+    site.add("https://club.example/calendars/2027-01.png", "busy", status=503)
+    with site.fetcher(retries=0) as fetcher:
+        ctx = RunContext(spec=spec, fetcher=fetcher, now=NOW, extractor=FakeExtractor(), cache_dir=tmp_path)
+        result = sources.collect(spec.venues[0], ctx)
+    assert result.partial and any("later month" in note for note in result.notes)

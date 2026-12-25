@@ -118,6 +118,9 @@ def _context(img: Tag, base_url: str) -> str:
 def find_images(page: Page, venue: Venue) -> list[ImageRef]:
     """Candidate flyer images on a page, in document order."""
     source = venue.source
+    if page.media_type.startswith("image/"):
+        # The source address is the flyer itself (a venue that posts one calendar image a month).
+        return [ImageRef(url=page.url, describe=lambda: f"image address: {page.url}")]
     soup = make_soup(page.markup)
     refs: list[ImageRef] = []
     seen: set[str] = set()
@@ -223,8 +226,11 @@ def collect(venue: Venue, ctx: RunContext) -> SourceResult:
                 if not ctx.fetcher.is_allowed(ref.url):
                     continue
                 try:
-                    download = ctx.fetcher.get(ref.url, accept="image/*", max_bytes=MAX_DOWNLOAD, robots=ctx.spec.robots_of(venue))
-                    prepared = prepare_image(download.body, source.min_image_px)
+                    if ref.url == page.url:  # the page is the image: it is in hand already
+                        data = page.body
+                    else:
+                        data = ctx.fetcher.get(ref.url, accept="image/*", max_bytes=MAX_DOWNLOAD, robots=ctx.spec.robots_of(venue)).body
+                    prepared = prepare_image(data, source.min_image_px)
                 except FetchError as exc:
                     result.notes.append(f"image skipped: {exc}")
                     result.partial = True

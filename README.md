@@ -105,7 +105,7 @@ venues:
 | `squarespace` | The event list markup of a Squarespace events page | no | The site is on Squarespace and the page is an events collection. |
 | `jsonld` | schema.org `Event` data embedded in the page (optionally on each event's own page) | no | Ticketing platforms that embed structured data. |
 | `html` | The page text, read by a model | yes | Hand-built listings and widgets with no structured data. |
-| `images` | Poster and flyer images on the page, read by a model | yes | The schedule exists only as images. |
+| `images` | Poster and flyer images on the page, read by a model | yes | The schedule exists only as images. The address may also be the image itself. |
 
 Per-venue `source` options:
 
@@ -120,6 +120,7 @@ Per-venue `source` options:
 | `content_selector` | `html`, `images` | Only read this part of the page. |
 | `include_scripts` | `html` | Also give the model inline scripts matching this pattern, for pages whose events sit in script data. |
 | `image_selector`, `min_image_px`, `max_images` | `images` | Which images count as flyers, and how many to read per run. |
+| `{year}` and `{month}` in `url`, with `months_ahead` | `html`, `images`, `jsonld` | For a venue that posts each month at its own address, such as `/calendars/{year}-{month}.png`. The current month is read, and `months_ahead` more; a later month that is not posted yet is passed over. |
 | `model`, `effort` | `html`, `images` | Raise the model tier or effort for a hard venue. |
 | `hints` | `html`, `images` | A sentence of guidance for the model, e.g. "Shows are in the right column; ignore the bar menu." |
 | `respect_robots` | all but `ical` | Override `defaults.respect_robots` for this venue. |

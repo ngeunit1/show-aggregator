@@ -5,6 +5,7 @@ from __future__ import annotations
 import html
 import json
 import logging
+import re
 from datetime import datetime, timedelta
 from typing import Any, Iterator
 from urllib.parse import urljoin
@@ -123,6 +124,8 @@ def parse_event(node: dict, venue: Venue, tz: ZoneInfo, page_url: str, assume_lo
     start_text = _string(node.get("startDate"))
     if not title or not start_text:
         return None
+    # Listing sites name an event "Artist @ Venue"; in the venue's own calendar that is noise.
+    title = re.sub(rf"\s+(?:@|at)\s+{re.escape(venue.name)}\s*$", "", title, flags=re.IGNORECASE) or title
     if assume_local:
         start_text = _strip_offset(start_text)
     start = parse_iso(start_text, tz)

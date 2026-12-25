@@ -814,3 +814,16 @@ def test_ical_a_repeating_entry_does_not_stretch_what_a_feed_of_upcoming_events_
         assert report.venues[0].unlisted == 0
     spring = next(e for e in states["hall"].events.values() if e.title == "Spring Show")
     assert spring.listed and spring.missing_count == 0
+
+
+def test_jsonld_a_listing_sites_at_venue_suffix_is_dropped_from_the_title():
+    from show_aggregator.sources.jsonld import parse_event
+
+    spec = make_spec(venue(type="jsonld", name="Thirsty First"))
+    club = spec.venues[0]
+    def title(name):
+        return parse_event({"@type": "MusicEvent", "name": name, "startDate": "2027-01-09T20:00:00-05:00"}, club, NY, "https://listing.example/v").title
+    assert title("Moral Injury @ Thirsty First") == "Moral Injury"
+    assert title("Moral Injury at thirsty first") == "Moral Injury"
+    assert title("Live @ Thirsty First Sessions") == "Live @ Thirsty First Sessions"  # only at the end
+    assert title("@ Thirsty First") == "@ Thirsty First"  # nothing would be left

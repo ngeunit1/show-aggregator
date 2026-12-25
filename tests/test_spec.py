@@ -83,7 +83,7 @@ def test_repository_spec_is_valid():
     spec = load_spec(Path(__file__).resolve().parent.parent / "venues.yaml")
     enabled = [v for v in spec.venues if v.enabled]
     assert len(enabled) >= 10
-    assert {v.city for v in enabled} <= {"somerville", "cambridge", "boston", "medford"}
+    assert {"somerville", "cambridge", "boston"} <= {v.city for v in enabled}
 
 
 def test_the_user_agent_must_be_sendable():
@@ -94,3 +94,22 @@ def test_the_user_agent_must_be_sendable():
     for bad in ("café-bot/1.0", "", "(no product name)", "bot\r\nX-Injected: 1"):
         with _pytest.raises(SpecError, match="user_agent"):
             make_spec(defaults={"user_agent": bad})
+
+
+def test_a_source_address_can_name_the_month():
+    import datetime as dt
+
+    import pytest as _pytest
+
+    source = {"urls": ["https://club.example/calendars/{year}-{month}.png"], "months_ahead": 2}
+    spec = make_spec(venue(type="images", source=source, url="https://club.example/page"))
+    assert spec.venues[0].source.urls_on(dt.date(2026, 11, 30)) == [
+        ("https://club.example/page", False),
+        ("https://club.example/calendars/2026-11.png", False),
+        ("https://club.example/calendars/2026-12.png", True),  # a month ahead may not be posted yet
+        ("https://club.example/calendars/2027-01.png", True),
+    ]
+    with _pytest.raises(SpecError, match="months_ahead needs"):
+        make_spec(venue(type="images", source={"months_ahead": 1}))
+    with _pytest.raises(SpecError, match="only work for html, images and jsonld"):
+        make_spec(venue(type="ical", url="https://club.example/{year}/{month}.ics"))

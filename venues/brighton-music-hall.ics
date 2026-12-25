@@ -1068,4 +1068,24 @@ TRANSP:TRANSPARENT
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1A8vPby
  GA2OURp&venueid=KovZpapwne
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jacob Banks
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:brighton-music-hall-h-42fa37ad9e46cee5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/jacob-banks-boston-massachusetts-04-23-2027/event/0100657BD05C09EA
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 177Z_9GkR89ZEn&venueid=KovZpapwne
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_9G
+ kR89ZEn&venueid=KovZpapwne
+END:VEVENT
 END:VCALENDAR

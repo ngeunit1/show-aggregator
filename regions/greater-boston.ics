@@ -246,15 +246,14 @@ BEGIN:VEVENT
 SUMMARY:Three Dollar Mix @ The Middle East
 DTSTART:20261224T220000Z
 DTEND:20261225T000000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-978cdbdf0ff5c7d8@show-aggregator
-SEQUENCE:0
-CATEGORIES:dance_party
+SEQUENCE:1
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nRoom: Corner/Bakery\nDetails: https://www.tick
- etweb.com/event/three-dollar-mix-middle-east-cornerbakery-tickets/14280614
- ?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Corner/Bakery\nPresented by The Middle E
+ ast.\nDetails: https://www.ticketweb.com/event/three-dollar-mix-middle-eas
+ t-cornerbakery-tickets/14280614?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -337,34 +336,55 @@ BEGIN:VEVENT
 SUMMARY:Chris Smither (sold out) @ Club Passim
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-b488611ecab3af51@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000G4Ecf2AF\nDetails: https
- ://www.passim.org/live-music/events/chris-smither/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000G4Ecf2AF\nDetails: https://www.passim.org/live-m
+ usic/events/chris-smither/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/chris-smither/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:OTV Presents: Monte and Friends Live @ The Middle East
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+DTSTAMP:20261225T034417Z
+UID:middle-east-h-5635292c1083e064@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/otv-presents-monte-and-friends-middle-east-upst
+ airs-tickets/15140013?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/otv-presents-monte-and-friends-middle-
+ east-upstairs-tickets/15140013?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Cultural Collective presents: Black & White And Party w/ @ The
   Middle East
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-71d111e8ddecde99@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
- ://www.ticketweb.com/event/the-cultural-collective-presents-black-middle-e
- ast-upstairs-tickets/14308714?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nPresented by T
+ he Cultural Collective with The Middle East.\nDetails: https://www.ticketw
+ eb.com/event/the-cultural-collective-presents-black-middle-east-upstairs-t
+ ickets/14308714?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -461,15 +481,15 @@ BEGIN:VEVENT
 SUMMARY:Chris Smither (sold out) @ Club Passim
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-96ffe553ed252191@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000G4EZR2A3\nDetails: https
- ://www.passim.org/live-music/events/chris-smither/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000G4EZR2A3\nDetails: https://www.passim.org/live-m
+ usic/events/chris-smither/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -538,15 +558,16 @@ SUMMARY:The Vibe Syndicate Presents: Select w/ Dabu\, Mr. EyesLee\, Craig
  Rumble @ The Middle East
 DTSTART:20261227T030000Z
 DTEND:20261227T050000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-ecfbfd32ef97e74d@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
- m/event/the-vibe-syndicate-presents-select-middle-east-zuzu-tickets/151288
- 53?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/the-vibe-syndicate-present
+ s-select-middle-east-zuzu-tickets/15128853?pl=mideastclub&REFID=clientsite
+ wp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -605,15 +626,15 @@ BEGIN:VEVENT
 SUMMARY:Chris Smither (sold out) @ Club Passim
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-c1a47aa3dfffd4e7@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000G4Eft2AF\nDetails: https
- ://www.passim.org/live-music/events/chris-smither/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000G4Eft2AF\nDetails: https://www.passim.org/live-m
+ usic/events/chris-smither/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -623,14 +644,15 @@ BEGIN:VEVENT
 SUMMARY:Soloonar/Mmoron/Capo Regime @ The Jungle Community Music Club
 DTSTART:20261227T220000Z
 DTEND:20261228T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:jungle-h-45bfc5479e79cf8f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21+\nBar and kitchen open at 4pm.\nTickets: https://www.
- eventbrite.com/checkout-external?eid=2007163846095
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Free\nAges: 21+\nLive music at The Jungle. Bar and kitc
+ hen open at 4 pm.\nTickets: https://www.eventbrite.com/checkout-external?e
+ id=2007163846095
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
  02143
 STATUS:CONFIRMED
@@ -641,14 +663,15 @@ BEGIN:VEVENT
 SUMMARY:Ollie Gullick @ The Middle East
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-c0408710bb142e9c@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
+CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Ages: All Ages\nRoom: Corner/Bakery\nDetails: https://www.tick
  etweb.com/event/-ollie-gullick-middle-east-cornerbakery-tickets/14323324?p
  l=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -787,15 +810,16 @@ SUMMARY:Metafaction Productions Presents: A Stoner Christmas Spectacular f
  t. Girthworm\, Sons of Greenwich\, Witches Tears @ The Middle East
 DTSTART:20261228T020000Z
 DTEND:20261228T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-2544c6939491661c@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
- m/event/metafaction-productions-presents-a-stoner-middle-east-zuzu-tickets
- /14089504?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/metafaction-productions-pr
+ esents-a-stoner-middle-east-zuzu-tickets/14089504?pl=mideastclub&REFID=cli
+ entsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -926,19 +950,20 @@ TRANSP:TRANSPARENT
 URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lars Wicklund // Amanda Thonn // John Mercer Kane @ The Jungle Com
+SUMMARY:Lars Wicklund // Amanda Thonn // JOHN MERCER KANE @ The Jungle Com
  munity Music Club
 DTSTART:20261229T230000Z
 DTEND:20261230T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:jungle-h-0302c89a358d135e@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: Free\nAges: 21+\nBar and kitchen open at 5pm. Live musi
- c at 6pm.\nTickets: https://www.eventbrite.com/checkout-external?eid=20053
- 21907808
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Free\nAges: 21+\nLive music at The Jungle featuring Lar
+ s Wicklund\, Amanda Thonn and John Mercer Kane. Bar and kitchen open at 5p
+ m.\nTickets: https://www.eventbrite.com/checkout-external?eid=200532190780
+ 8
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
  02143
 STATUS:CONFIRMED
@@ -982,15 +1007,15 @@ BEGIN:VEVENT
 SUMMARY:Juhraj\, Grizzlies @ The Middle East
 DTSTART:20261230T000000Z
 DTEND:20261230T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-017b79a82bfef4d0@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 18 and up\nRoom: Upstairs\nPre-sales for this event have
-  ended.\nDetails: https://www.ticketweb.com/event/juhraj-grizzlies-middle-
- east-upstairs-tickets/14429644?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 18 and up\nRoom: Upstairs\nThe listing says pre-sales ha
+ ve ended.\nDetails: https://www.ticketweb.com/event/juhraj-grizzlies-middl
+ e-east-upstairs-tickets/14429644?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -1079,6 +1104,27 @@ LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2791/1798590600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Big Dig Records Holiday Party ft. Brother Wayne\, DJ Camps\, DJ Wo
+ n’t @ The Middle East
+DTSTART:20261230T020000Z
+DTEND:20261230T040000Z
+DTSTAMP:20261225T034417Z
+UID:middle-east-h-3a31472786a78afd@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261225T034417Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/big-dig-records-holiday-pa
+ rty-middle-east-zuzu-tickets/15140033?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/big-dig-records-holiday-party-middle-e
+ ast-zuzu-tickets/15140033?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mood @ The Middle East
@@ -1338,19 +1384,19 @@ TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/ellis-paul-friends/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SPLINTERED NYE with SYR\, Xen Chron\, Midnight Climax\, DJ Steelto
+SUMMARY:Splintered Nye with Syr\, Xen Chron\, Midnight Climax\, DJ Steelto
  e @ The Middle East
 DTSTART:20270101T000000Z
 DTEND:20270101T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-5f96bc93ad9259e3@show-aggregator
-SEQUENCE:0
-CATEGORIES:music
+SEQUENCE:1
+CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/splintered-nye-with-syr-xen-middle-east-upstairs
- -tickets/14441714?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nNew Year's Eve 
+ party.\nDetails: https://www.ticketweb.com/event/splintered-nye-with-syr-x
+ en-middle-east-upstairs-tickets/14441714?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -1403,18 +1449,17 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's Eve Show @ The Jungle Community Music Club
 DTSTART:20270101T010000Z
-DTEND:20270101T030000Z
-DTSTAMP:20261223T180927Z
+DTEND:20270101T060000Z
+DTSTAMP:20261225T034417Z
 UID:jungle-h-b64fcc9f19216e66@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Doors: 7:00 PM\nPrice: $15 Presale tickets / $20 Door\nAges: 2
- 1+\nLive music concert listed as 8pm to 1am. Lineup includes DJ Skosar\, O
- n What You're On\, Kier Byrnes & The Kettle Burners\, and Hambone Skinny. 
- Limited additional tickets released at the door.\nTickets: https://www.eve
- ntbrite.com/checkout-external?eid=2001417240844
-LAST-MODIFIED:20261223T180927Z
+ 1+\nLive music with DJ Skosar\, On What You're On\, Kier Byrnes & The Kett
+ le Burners and Hambone Skinny. Limited additional tickets sold at the door
+ .\nTickets: https://www.eventbrite.com/checkout-external?eid=2001417240844
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
  02143
 STATUS:CONFIRMED
@@ -1449,15 +1494,15 @@ BEGIN:VEVENT
 SUMMARY:Diode @ The Middle East
 DTSTART:20270101T010000Z
 DTEND:20270101T030000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-eba6bcd174d7d21a@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79 - $33.44\nAges: 21 and up\nRoom: Sonia\nDetails:
-  https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideastcl
- ub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79 - $33.44\nAges: 21 and up\nRoom: Sonia\nPresente
+ d by The Middle East at Sonia.\nDetails: https://www.ticketweb.com/event/d
+ iode-sonia-tickets/14429194?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -1490,16 +1535,17 @@ BEGIN:VEVENT
 SUMMARY:Ring in the New Year with Jackiem Joyner @ Scullers Jazz Club
 DTSTART:20270101T013000Z
 DTEND:20270101T033000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-e9e25a21c4ee7c6a@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nSaxophonist Jackiem Joyner and his band. New Y
- ear's Eve Ultimate Packages include dinner and a breakfast\, and range fro
- m $649 to $799 per couple.\nTickets: https://www.ticketweb.com/search?q=ja
- ckiem+joyner+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Ultimate Package $649 to $799 per couple\; ticket-only 
+ price not stated\nAges: All Ages\nSaxophonist Jackiem Joyner and his band 
+ play New Year's Eve. Ultimate Packages include dinner\, a toast and a hote
+ l suite.\nTickets: https://www.ticketweb.com/search?q=jackiem+joyner+scull
+ ers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1531,15 +1577,16 @@ SUMMARY:Livecode Boston Presents: BASS64 w/ Boba Lee\, DJ Yunomi\, Finnyma
  t
 DTSTART:20270101T020000Z
 DTEND:20270101T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-bac2ca0e9099cb86@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
- m/event/livecode-boston-presents-bass64-w-middle-east-zuzu-tickets/1511084
- 3?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/livecode-boston-presents-b
+ ass64-w-middle-east-zuzu-tickets/15110843?pl=mideastclub&REFID=clientsitew
+ p
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -1671,16 +1718,17 @@ BEGIN:VEVENT
 SUMMARY:Ring in the New Year with Jackiem Joyner @ Scullers Jazz Club
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-d0ee7ed7d8228d8d@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nSaxophonist Jackiem Joyner and his band. New Y
- ear's Eve Ultimate Packages include dinner and a breakfast\, and range fro
- m $649 to $799 per couple.\nTickets: https://www.ticketweb.com/search?q=ja
- ckiem+joyner+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Ultimate Package $649 to $799 per couple\; ticket-only 
+ price not stated\nAges: All Ages\nSaxophonist Jackiem Joyner and his band 
+ play New Year's Eve. Ultimate Packages include dinner\, a toast and a hote
+ l suite.\nTickets: https://www.ticketweb.com/search?q=jackiem+joyner+scull
+ ers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1843,17 +1891,18 @@ BEGIN:VEVENT
 SUMMARY:Boymom @ Midway Cafe
 DTSTART:20270102T023000Z
 DTEND:20270102T043000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2795-299809-5448d5938e01@sh
  ow-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
 DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
- e** Boy Mom https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cVU2 https:/
- /www.google.com/url?q=https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cV
- U2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaBy7Xvu\nDetails: h
- ttps://tockify.com/midwaycafejp/detail/2795/1798857000000
-LAST-MODIFIED:20261223T180927Z
+ e** Event page: partiful.com/e/7oc3LzmqcBx2qpEeB4H8 https://partiful.com/e
+ /7oc3LzmqcBx2qpEeB4H8 Boymom https://open.spotify.com/artist/32MHCLEeTkFaR
+ AIVs6cVU2 https://www.google.com/url?q=https://open.spotify.com/artist/32M
+ HCLEeTkFaRAIVs6cVU2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaB
+ y7Xvu\nDetails: https://tockify.com/midwaycafejp/detail/2795/1798857000000
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2171,15 +2220,15 @@ BEGIN:VEVENT
 SUMMARY:Disco Fatale @ The Middle East
 DTSTART:20270103T030000Z
 DTEND:20270103T050000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-303514b832b347b3@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East & Zu
- Zu.\nDetails: https://www.ticketweb.com/event/disco-fatale-middle-east-zuz
- u-tickets/15138483?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/disco-fatale-middle-east-z
+ uzu-tickets/15138483?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -2227,21 +2276,21 @@ TRANSP:TRANSPARENT
 URL:https://therockwell.org/calendar/slc-punk-unplugged/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
- ! @ Midway Cafe
+SUMMARY:Martin / Morell / Fredette with Satch Kerans + Saltclouds @ Midway
+  Cafe
 DTSTART:20270103T200000Z
 DTEND:20270103T220000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-299834-9f94ee84a32c@sh
  ow-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:MidwayMatinee
 CREATED:20261223T180927Z
 DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
  onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
- Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
- //tockify.com/midwaycafejp/detail/1474/1799006400000
-LAST-MODIFIED:20261223T180927Z
+ Xk_sY live at Midway Cafe!\nDetails: https://tockify.com/midwaycafejp/deta
+ il/1474/1799006400000
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2328,6 +2377,32 @@ LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/girlyman/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lizard Lounge Poetry Jam 2027 MVP (Most Valuable Poet) Slam Semifi
+ nal #1 @ Lizard Lounge
+DTSTART:20270104T000000Z
+DTEND:20270104T030000Z
+DTSTAMP:20261225T034417Z
+UID:lizard-lounge-s-51572@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $10.00 - $30.00\nLizard Lounge Poetry Jam 2027 MVP (Mos
+ t Valuable Poet) Slam Semifinal #1 January 3rd!! $10 $30 Reserved Table Fo
+ r 2 A Lizard Lounge Poetry Jam tradition! Each year\, from September throu
+ gh December\, our slam poets compete to qualify for the Most Valuable Poet
+  (MVP) Slam events\, held every January. Sixteen Poets qualify for the two
+  semi-final slam events\, followed by the MVP Finals. We’ll announce the
+  first MVP Semifinal Slam participants soon.\nTickets: https://www.eventbr
+ ite.com/e/lizard-lounge-poetry-jam-2027-mvp-most-valuable-poet-slam-semifi
+ nal-1-tickets-2007781332012\nDetails: https://lizardloungeclub.com/event/l
+ izard-lounge-poetry-jam-2027-mvp-most-valuable-poet-slam-semifinal-1/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-2027-mvp-m
+ ost-valuable-poet-slam-semifinal-1/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TIGER MOAN First Sunday Blues @ The Burren
@@ -2626,16 +2701,16 @@ BEGIN:VEVENT
 SUMMARY:Mike Messina Presents: PUNK-A-CANA @ The Middle East
 DTSTART:20270106T023000Z
 DTEND:20270106T043000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-668f80ab248e8606@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nFeaturing Weigh Boat\, The Gromme
- ts\, Zach Hunhoff and Shank Painters.\nDetails: https://www.ticketweb.com/
- event/mike-messina-presents-punk-a-middle-east-zuzu-tickets/14353914?pl=mi
- deastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nWith Weigh Boat\, The Grommets\, 
+ Zach Hunhoff and Shank Painters. Presented by The Middle East and ZuZu.\nD
+ etails: https://www.ticketweb.com/event/mike-messina-presents-punk-a-middl
+ e-east-zuzu-tickets/14353914?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -2693,18 +2768,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Otay:oni\, HIRRS\, Fed Ash @ The Middle East
+SUMMARY:Otay:oni @ The Middle East
 DTSTART:20270107T000000Z
 DTEND:20270107T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-7de323605cf2db1f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/otayoni-hirrs-fed-ash-middle-east-upstairs-ticke
- ts/15070793?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All ages\nRoom: Upstairs\nWith HIRRS and 
+ Fed Ash.\nDetails: https://www.ticketweb.com/event/otayoni-hirrs-fed-ash-m
+ iddle-east-upstairs-tickets/15070793?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -2956,15 +3031,15 @@ BEGIN:VEVENT
 SUMMARY:Patchwork @ The Middle East
 DTSTART:20270108T020000Z
 DTEND:20270108T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-1a1b72db9a4cf3e0@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East & Zu
- Zu.\nDetails: https://www.ticketweb.com/event/patchwork-middle-east-zuzu-t
- ickets/14403284?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/patchwork-middle-east-zuzu
+ -tickets/14403284?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -3094,18 +3169,19 @@ URL:https://www.lilypadinman.com/home/2027/1/8/construction-party-featurin
  g-dave-rempis
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DUUNES\, The Broken View\, Jessica Woodlee @ The Middle East
+SUMMARY:DUUNES @ The Middle East
 DTSTART:20270109T000000Z
 DTEND:20270109T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-7a0d3544618dc0a9@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
- ://www.ticketweb.com/event/duunes-the-broken-view-jessica-middle-east-upst
- airs-tickets/14408504?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nWith The Broke
+ n View and Jessica Woodlee.\nDetails: https://www.ticketweb.com/event/duun
+ es-the-broken-view-jessica-middle-east-upstairs-tickets/14408504?pl=mideas
+ tclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -3246,15 +3322,15 @@ BEGIN:VEVENT
 SUMMARY:Dwight + Nicole @ Club Passim
 DTSTART:20270109T010000Z
 DTEND:20270109T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-b10cf40f9d2fc66f@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Pop\, roots.\nTickets: https://passim.my.salesforce-sites.com/
- ticket/#/instances/a0FRQ00000IawzB2AR\nDetails: https://www.passim.org/liv
- e-music/events/dwight-nicole/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IawzB2AR\nDetails: https://www.passim.org/live-music/events
+ /dwight-nicole/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3672,19 +3748,19 @@ SUMMARY:“Fully Supported” Brothers McCann\, Jim Larkin & Spotted Tiger
   @ Lizard Lounge
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:lizard-lounge-s-50747@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $20.00\nBrothers McCann\, Jim Larkin & Spotted Tiger pr
- esent "Fully Celebrated". $20/25 doors Doors 7 Brothers McCann creates dyn
- amic palettes of sound\, weaving sweeping three-part harmonies over rustic
-  folk-rock. Mike\, Pat and Erik nurture the heart of their New England mus
- ical upbringing with three unique songwriting styles on rotating display.
- \nTickets: https://www.eventbrite.com/e/fully-supported-brothers-mccann-ji
- m-larkin-spotted-tiger-tickets-2004828213154\nDetails: https://lizardloung
- eclub.com/event/fully-supported-brothers-mccann-jim-larkin-spotted-tiger/
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Brothers McCann\, Jim Larkin & Spotted Tiger present "Fully Ce
+ lebrated". $20/25 doors Doors 7 Brothers McCann creates dynamic palettes o
+ f sound\, weaving sweeping three-part harmonies over rustic folk-rock. Mik
+ e\, Pat and Erik nurture the heart of their New England musical upbringing
+  with three unique songwriting styles on rotating display.\nTickets: https
+ ://www.eventbrite.com/e/fully-supported-brothers-mccann-jim-larkin-spotted
+ -tiger-tickets-2004828213154\nDetails: https://lizardloungeclub.com/event/
+ fully-supported-brothers-mccann-jim-larkin-spotted-tiger/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3692,19 +3768,19 @@ URL:https://lizardloungeclub.com/event/fully-supported-brothers-mccann-jim
  -larkin-spotted-tiger/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Scattered Remnants\, Anthropophagous\, Worm Altar\, Morgue @ The M
- iddle East
+SUMMARY:Scattered Remnants @ The Middle East
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-01f05e0b4cf40b25@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/scattered-remnants-anthropophagous-worm-altar-mi
- ddle-east-upstairs-tickets/14447804?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All ages\nRoom: Upstairs\nWith Anthropoph
+ agous\, Worm Altar and Morgue.\nDetails: https://www.ticketweb.com/event/s
+ cattered-remnants-anthropophagous-worm-altar-middle-east-upstairs-tickets/
+ 14447804?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -3844,19 +3920,42 @@ TRANSP:TRANSPARENT
 URL:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Ruckus | Truancy | Irrational Apparatus @ Midway Cafe
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2801-299935-c7e6772b37eb@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover **Cash only 
+ venue** The Ruckus https://www.facebook.com/TheRuckusCoverBand https://www
+ .google.com/url?q=https://www.facebook.com/TheRuckusCoverBand&sa=D&source=
+ calendar&usd=2&usg=AOvVaw0u_7nyNTXXHf0TY23Y1Se8 Truancy https://www.instag
+ ram.com/truancy_band_official/ https://www.google.com/url?q=https://www.in
+ stagram.com/truancy_band_official/&sa=D&source=calendar&usd=2&usg=AOvVaw2A
+ Eeg_Rt1qmdvfgYSjhEND Irrational Apparatus...\nDetails: https://tockify.com
+ /midwaycafejp/detail/2801/1799611200000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2801/1799611200000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Show of Support for Don White @ Club Passim
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-cd7f3d64415854e4@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Don White's music performed by his friends.\nTickets: https://
+DESCRIPTION:Don White's Music performed by his friends!\nTickets: https://
  passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Iwgm52AB\nDeta
  ils: https://www.passim.org/live-music/events/a-show-of-support-for-don-wh
  ite/
-LAST-MODIFIED:20261223T220052Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3903,6 +4002,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-an
  niversary-show
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lizard Lounge Poetry Jam MVP Most Valuable Poet Slam Semifinal #2 
+ @ Lizard Lounge
+DTSTART:20270111T000000Z
+DTEND:20270111T030000Z
+DTSTAMP:20261225T034417Z
+UID:lizard-lounge-s-51574@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $10.00 - $30.00\nLizard Lounge MVP Most Valuable Poet S
+ lam Semifinal #2 January 10th! $10 $30 Reserved Table For 2 The second of 
+ our MVP Semifinal Slams and a Lizard Lounge Poetry Jam tradition! Slam poe
+ ts have competed from September through December to qualify for the Most V
+ aluable Poet (MVP) Slam events\, which take place every January. Sixteen P
+ oets qualify for the two semi-final slam events\, followed by the MVP Fina
+ ls. The eight poets featured in this second semi-final will be announced s
+ oon!\nTickets: https://www.eventbrite.com/e/lizard-lounge-poetry-jam-mvp-m
+ ost-valuable-poet-slam-semifinal-2-tickets-2007780462411\nDetails: https:/
+ /lizardloungeclub.com/event/lizard-lounge-poetry-jam-mvp-most-valuable-poe
+ t-slam-semifinal-2/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-mvp-most-v
+ aluable-poet-slam-semifinal-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Starman: The Bowie Tribute @ City Winery Boston
@@ -3966,15 +4092,15 @@ BEGIN:VEVENT
 SUMMARY:Housewerk @ The Middle East
 DTSTART:20270111T020000Z
 DTEND:20270111T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-d7bd088482bd6eec@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East & Zu
- Zu.\nDetails: https://www.ticketweb.com/event/housewerk-middle-east-zuzu-t
- ickets/14407244?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
+ ZuZu.\nDetails: https://www.ticketweb.com/event/housewerk-middle-east-zuzu
+ -tickets/14407244?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -4838,34 +4964,34 @@ BEGIN:VEVENT
 SUMMARY:Boston Celtic Music Festival @ Club Passim
 DTSTART:20270116T003000Z
 DTEND:20270116T023000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-62f74b2555a91d5d@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Gnoss & Guests at Arts at the Armory.\nTickets: https://passim
- .my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IoEYT2A3\nDetails: h
- ttps://www.passim.org/live-music/events/boston-celtic-music-festival/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Gnoss & Guests @ Arts at the Armory.\nTickets: https://passim.
+ my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IoEYT2A3\nDetails: ht
+ tps://www.passim.org/live-music/events/boston-celtic-music-festival/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/boston-celtic-music-festival/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Slamwich\, Iron Gate\, Martial Law\, Altar @ The Middle East
+SUMMARY:Slamwich @ The Middle East
 DTSTART:20270116T003000Z
 DTEND:20270116T023000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-a52254e4c21e725f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nPresented by Ho
- stile Media Co.\nDetails: https://www.ticketweb.com/event/slamwich-iron-ga
- te-martial-law-middle-east-upstairs-tickets/15061893?pl=mideastclub&REFID=
- clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All ages\nRoom: Upstairs\nPresented by Ho
+ stile Media Co\, with Iron Gate\, Martial Law and Altar.\nDetails: https:/
+ /www.ticketweb.com/event/slamwich-iron-gate-martial-law-middle-east-upstai
+ rs-tickets/15061893?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -4984,16 +5110,16 @@ BEGIN:VEVENT
 SUMMARY:Efemmeral Sounds @ The Middle East
 DTSTART:20270116T023000Z
 DTEND:20270116T043000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-884bcd6fae69fa4e@show-aggregator
-SEQUENCE:0
-CATEGORIES:dance_party
+SEQUENCE:1
+CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Price: $1.30\nAges: 21 and up\nRoom: Corner/Bakery\nPresented 
- by The Middle East & ZuZu.\nDetails: https://www.ticketweb.com/event/efemm
- eral-sounds-middle-east-cornerbakery-tickets/14413884?pl=mideastclub&REFID
- =clientsitewp
-LAST-MODIFIED:20261223T180927Z
+ by The Middle East and ZuZu.\nDetails: https://www.ticketweb.com/event/efe
+ mmeral-sounds-middle-east-cornerbakery-tickets/14413884?pl=mideastclub&REF
+ ID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5194,15 +5320,15 @@ BEGIN:VEVENT
 SUMMARY:Luke Barrozo @ The Middle East
 DTSTART:20270116T220000Z
 DTEND:20270117T000000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-ce4ddacbbfa38a94@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $1.30\nAges: All Ages\nRoom: Corner/Bakery\nDetails: ht
+DESCRIPTION:Price: $1.30\nAges: All ages\nRoom: Corner/Bakery\nDetails: ht
  tps://www.ticketweb.com/event/luke-barrozo-middle-east-cornerbakery-ticket
  s/14360164?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5269,18 +5395,19 @@ TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/robin-lane/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wikka\, Turbo Goth\, Morgan Cole Brown @ The Middle East
+SUMMARY:Wikka @ The Middle East
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-9673862c39fe06cf@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $25.73\nAges: 18 and up\nRoom: Upstairs\nDetails: https
- ://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-east-upstai
- rs-tickets/14317864?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $25.73\nAges: 18 and up\nRoom: Upstairs\nWith Turbo Got
+ h and Morgan Cole Brown.\nDetails: https://www.ticketweb.com/event/wikka-t
+ urbo-goth-morgan-cole-middle-east-upstairs-tickets/14317864?pl=mideastclub
+ &REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5289,18 +5416,19 @@ URL:https://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-ea
  st-upstairs-tickets/14317864?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Drown\, King Jeremy\, Stone Temple Posers @ The Middle East
+SUMMARY:Drown @ The Middle East
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-d45dc20fd938909e@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nDetails: http
- s://www.ticketweb.com/event/drown-king-jeremy-stone-temple-middle-east-dow
- nstairs-tickets/15100243?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All ages\nRoom: Downstairs\nWith King Jer
+ emy and Stone Temple Posers.\nDetails: https://www.ticketweb.com/event/dro
+ wn-king-jeremy-stone-temple-middle-east-downstairs-tickets/15100243?pl=mid
+ eastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5336,16 +5464,15 @@ BEGIN:VEVENT
 SUMMARY:Judy Carmichael @ Scullers Jazz Club
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-0b9c0d64116902fa@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Price: $35 - $50\nAges: All Ages\nGrammy-nominated pianist and
-  vocalist interpreting stride and swing piano. No refunds.\nTickets: https
- ://www.ticketweb.com/event/judy-carmichael-scullers-jazz-club-tickets/1441
- 8874
-LAST-MODIFIED:20261223T180927Z
+  vocalist playing stride and swing piano.\nTickets: https://www.ticketweb.
+ com/event/judy-carmichael-scullers-jazz-club-tickets/14418874
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -5501,20 +5628,37 @@ TRANSP:TRANSPARENT
 URL:https://lizardloungeclub.com/event/britt-connors-pace-jay/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Nightshift: Dungeon Sessions ft. Rhythmatic\, Symbiosa\, Rvnskvll
- \, Source @ The Middle East
+SUMMARY:Loudlands presents: Green Line Affair | The PB&JS | boatshööz | 
+ Storage Rats @ Midway Cafe
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2802-300024-80478504fd9a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 8:00pm Show at 8:30pm 21+ $15 cover **cash only venue
+ **\nDetails: https://tockify.com/midwaycafejp/detail/2802/1800147600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2802/1800147600000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nightshift: Dungeon Sessions @ The Middle East
 DTSTART:20270117T021500Z
 DTEND:20270117T041500Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-56a50cc7404baa49@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nPresented by The Middle 
- East with Rhythmatic\, Symbiosa\, Rvnskvll and Source.\nDetails: https://w
- ww.ticketweb.com/event/nightshift-dungeon-sessions-ft-rhythmatic-middle-ea
- st-cornerbakery-tickets/15083583?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nFeaturing Rhythmatic\, S
+ ymbiosa\, Rvnskvll and Source.\nDetails: https://www.ticketweb.com/event/n
+ ightshift-dungeon-sessions-ft-rhythmatic-middle-east-cornerbakery-tickets/
+ 15083583?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5614,19 +5758,19 @@ TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/writing-in-community/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sin Against Sin @ The Middle East
+SUMMARY:Sin Against Sin\, Outta Pocket\, Special Move\, Back of Tha Neck\,
+  Quick to Judge (sold out) @ The Middle East
 DTSTART:20270117T170000Z
 DTEND:20270117T190000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-1113566ef80e39c0@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Upstairs\nWith Outta Pock
- et\, Special Move\, Back of Tha Neck and Quick to Judge.\nDetails: https:/
- /www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-east-upstairs
- -tickets/14453704?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Sold out.\nPrice: $33.44\nAges: All Ages\nRoom: Upstairs\nDeta
+ ils: https://www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-e
+ ast-upstairs-tickets/14453704?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5785,19 +5929,44 @@ TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/the-binoculars/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Killing It Entertainment Presents: Sevalynn @ The Middle East
+SUMMARY:Lizard Lounge Poetry Jam-Regie Gibson @ Lizard Lounge
+DTSTART:20270118T000000Z
+DTEND:20270118T030000Z
+DTSTAMP:20261225T034417Z
+UID:lizard-lounge-s-51575@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $10.00 - $30.00\nThe Lizard Lounge Poetry Jam with feat
+ ured poet Regie Gibson January 17th! $10 $30 Reaerved Table For 2 Literary
+  performer & educator Regie Gibson is the Inaugural Poet Laureate of the C
+ ommonwealth of Massachusetts. He has lectured & performed in the U.S.\, Cu
+ ba & Europe. Representing the U.S.\, Regie competed for & received both th
+ e Absolute Poetry Award in Monfalcone\, Italy & the Europa en Versi Award 
+ for performance poetry in LaGuardia di Como\, Italy.\nTickets: https://www
+ .eventbrite.com/e/lizard-lounge-poetry-jam-regie-gibson-tickets-2007779475
+ 459\nDetails: https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-
+ regie-gibson-2/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-regie-gibs
+ on-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Killing It Entertainment Presents: Sevalynn\, The Greying\, KNIVES
+ \, Neverless.am\, Last Sight @ The Middle East
 DTSTART:20270118T000000Z
 DTEND:20270118T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-e713de7fc10bed00@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nWith The Greyin
- g\, KNIVES\, Neverless.am and Last Sight.\nDetails: https://www.ticketweb.
- com/event/killing-it-entertainment-presents-sevalynn-middle-east-upstairs-
- tickets/15056703?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/killing-it-entertainment-presents-sevalynn-middl
+ e-east-upstairs-tickets/15056703?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -5925,6 +6094,28 @@ TRANSP:TRANSPARENT
 URL:https://tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Harbor Unknown | Abby Volta | more TBA @ Midway Cafe
+DTSTART:20270119T003000Z
+DTEND:20270119T023000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2804-300053-7d6df6e3e8d9@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover **cash only venue
+ ** Abby Volta https://linktr.ee/AbbyVolta https://www.google.com/url?q=htt
+ ps://linktr.ee/AbbyVolta&sa=D&source=calendar&usd=2&usg=AOvVaw0bGevkK_zukw
+ RhkuXdMhXY Harbor Unknown www.instagram.com/harbor.unknown https://www.goo
+ gle.com/url?q=http://www.instagram.com/harbor.unknown&sa=D&source=calendar
+ &usd=2&usg=AOvVaw0Tptrhe7tBN29hwKVSPp_v\nDetails: https://tockify.com/midw
+ aycafejp/detail/2804/1800318600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2804/1800318600000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chamber: Goth & Industrial Night @ Midway Cafe
 DTSTART:20270119T010000Z
 DTEND:20270119T030000Z
@@ -6022,6 +6213,23 @@ URL:https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to
  -paul-simon-57fcwz
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BUTCHLESQUE @ Midway Cafe
+DTSTART:20270120T003000Z
+DTEND:20270120T023000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2803-300067-586b9dc89a22@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $15 cover **cash only venue
+ **\nDetails: https://tockify.com/midwaycafejp/detail/2803/1800405000000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2803/1800405000000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Which Side?: A Protest Music Teach-Out @ The Burren
 DTSTART:20270120T010000Z
 DTEND:20270120T030000Z
@@ -6111,19 +6319,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Moosi @ The Middle East
+SUMMARY:Moosi\, Couvo\, Wisterio\, Human Mascot @ The Middle East
 DTSTART:20270121T000000Z
 DTEND:20270121T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-c6ac528c498cdb4c@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $20.86\nAges: 18 and up\nRoom: Upstairs\nWith Couvo\, W
- isterio and Human Mascot.\nDetails: https://www.ticketweb.com/event/moosi-
- couvo-wisterio-human-mascot-middle-east-upstairs-tickets/15131953?pl=midea
- stclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $20.86\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/moosi-couvo-wisterio-human-mascot-middle-east-u
+ pstairs-tickets/15131953?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -6232,15 +6439,15 @@ BEGIN:VEVENT
 SUMMARY:Battlemode Presents: Chip City @ The Middle East
 DTSTART:20270121T020000Z
 DTEND:20270121T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-afbf440c81a76066@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
- ZuZu.\nDetails: https://www.ticketweb.com/event/battlemode-presents-chip-c
- ity-middle-east-zuzu-tickets/14368344?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
+ m/event/battlemode-presents-chip-city-middle-east-zuzu-tickets/14368344?pl
+ =mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -6324,19 +6531,19 @@ URL:https://lizardloungeclub.com/event/duke-levine-the-super-sweet-sounds-
  of-the-70s-early-show-4/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dead Pioneers @ The Middle East
+SUMMARY:Dead Pioneers\, Neighborhood Shit\, Dizeaze\, Cartridge @ The Midd
+ le East
 DTSTART:20270122T000000Z
 DTEND:20270122T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-e6cb7771a39cbedb@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nWith Neighborhood 
- Shit\, Dizeaze and Cartridge.\nDetails: https://www.ticketweb.com/event/de
- ad-pioneers-neighborhood-shit-dizeaze-sonia-tickets/14312434?pl=mideastclu
- b&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
+ ww.ticketweb.com/event/dead-pioneers-neighborhood-shit-dizeaze-sonia-ticke
+ ts/14312434?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -6469,24 +6676,25 @@ URL:https://www.thecomedystudio.com/checkout/eab77932-4be7-48dc-bd89-d3851
  9e8f056
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Certified Fresh Comedy @ The Comedy Studio
+SUMMARY:No longer listed: Certified Fresh Comedy @ The Comedy Studio
 DTSTART:20270122T003000Z
 DTEND:20270122T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:comedy-studio-h-16549633455eea35@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / 
- Show at 730pm. Please Arrive Early to Guarantee Seating. Certified Fresh\,
-  lovingly curated by Jeff Zamaria ( LFM Comedy ) takes place every Thursda
- y and showcases a dynamic mix of Boston’s emerging talent and seasoned c
- omedians. Whether discovering new faces or catching a set from someone on 
- the verge of stardom\, the night promises laughter from start to finish.\n
- Tickets: https://www.thecomedystudio.com/checkout/025fac3b-ee8d-4d25-9c6a-
- 271342bea2b2
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:This show no longer appears on the venue's listing since 2026-
+ 12-24. It may be cancelled\, moved or sold out\; check with the venue.\nPr
+ ice: $15\n18+ w/ 2-Item Suggested Minimum. Doors at 630pm / Show at 730pm.
+  Please Arrive Early to Guarantee Seating. Certified Fresh\, lovingly cura
+ ted by Jeff Zamaria ( LFM Comedy ) takes place every Thursday and showcase
+ s a dynamic mix of Boston’s emerging talent and seasoned comedians. Whet
+ her discovering new faces or catching a set from someone on the verge of s
+ tardom\, the night promises laughter from start to finish.\nTickets: https
+ ://www.thecomedystudio.com/checkout/025fac3b-ee8d-4d25-9c6a-271342bea2b2
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 URL:https://www.thecomedystudio.com/checkout/025fac3b-ee8d-4d25-9c6a-27134
  2bea2b2
@@ -6533,16 +6741,15 @@ BEGIN:VEVENT
 SUMMARY:CANCELLED: No Frills @ The Middle East
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-7f2b1d8ca9d8cb33@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:The venue lists this show as cancelled.\nAges: 21 and up\nRoom
- : Zuzu\nPresented by The Middle East and ZuZu.\nDetails: https://www.ticke
- tweb.com/event/no-frills-middle-east-zuzu-tickets/15104313?pl=mideastclub&
- REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+ : Zuzu\nDetails: https://www.ticketweb.com/event/no-frills-middle-east-zuz
+ u-tickets/15104313?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CANCELLED
@@ -6786,15 +6993,15 @@ BEGIN:VEVENT
 SUMMARY:Folk Night Out : An Indie Folk DJ Night @ The Middle East
 DTSTART:20270123T013000Z
 DTEND:20270123T033000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-2459d15a51511a6f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Downstairs\nAn indie fol
- k DJ night.\nDetails: https://www.ticketweb.com/event/folk-night-out-an-mi
- ddle-east-downstairs-tickets/14451194?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Downstairs\nDetails: htt
+ ps://www.ticketweb.com/event/folk-night-out-an-middle-east-downstairs-tick
+ ets/14451194?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -6806,15 +7013,15 @@ BEGIN:VEVENT
 SUMMARY:Toonz From the Crypt III Album Release Party @ The Middle East
 DTSTART:20270123T020000Z
 DTEND:20270123T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-5fc4b29a093b88f3@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $19.83\nAges: 18 and up\nRoom: Sonia\nAlbum release par
- ty.\nDetails: https://www.ticketweb.com/event/toonz-from-the-crypt-iii-son
- ia-tickets/15100503?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $19.83\nAges: 18 and up\nRoom: Sonia\nDetails: https://
+ www.ticketweb.com/event/toonz-from-the-crypt-iii-sonia-tickets/15100503?pl
+ =mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -7401,6 +7608,32 @@ TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/don-ross-julie-malia/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lizard Lounge Poetry Jam MVP Most Valuable Poet Slam Finals @ Liza
+ rd Lounge
+DTSTART:20270125T000000Z
+DTEND:20270125T030000Z
+DTSTAMP:20261225T034417Z
+UID:lizard-lounge-s-51578@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $10.00 - $30.00\nThe Lizard Lounge Poetry Jam MVP final
+ s January 24th! $15 $30 Reserved Table For 2 yearly tradition at Lizard Lo
+ unge Poetry Jam! This is the final slam of our Most Valuable Poet (MVP) Sl
+ am events\, held every January. Four winners from our previous two semifin
+ als will compete for the Lizard Lounge MVP (Most Valuable Poet) title. The
+  first-place winner will receive a $500 cash prize and bragging rights as 
+ our 2027 MVP. The runner-up will receive a $100 cash prize.\nTickets: http
+ s://www.eventbrite.com/e/lizard-lounge-poetry-jam-mvp-most-valuable-poet-s
+ lam-finals-tickets-2007779975956\nDetails: https://lizardloungeclub.com/ev
+ ent/lizard-lounge-poetry-jam-mvp-most-valuable-poet-slam-finals/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-mvp-most-v
+ aluable-poet-slam-finals/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mike Glazer Self Destructs @ The Rockwell
 DTSTART:20270125T000000Z
 DTEND:20270125T020000Z
@@ -7613,19 +7846,18 @@ URL:https://artsatthearmory.org/events/the-moth-boston-storyslam-2027-01-2
  6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Never Easy @ The Middle East
+SUMMARY:Never Easy\, Wayside\, Postdrome @ The Middle East
 DTSTART:20270126T233000Z
 DTEND:20270127T013000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-c83e8fc8b2f82591@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nWith Wayside an
- d Postdrome.\nDetails: https://www.ticketweb.com/event/never-easy-wayside-
- postdrome-middle-east-upstairs-tickets/14321704?pl=mideastclub&REFID=clien
- tsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/never-easy-wayside-postdrome-middle-east-upstair
+ s-tickets/14321704?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -7734,19 +7966,18 @@ URL:https://artsatthearmory.org/events/strummerville-2026-11-25-2026-12-23
  -2027-01-27/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Jet Black Band @ The Middle East
+SUMMARY:The Jet Black Band\, Laslau\, Jasper Derrick @ The Middle East
 DTSTART:20270128T000000Z
 DTEND:20270128T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-13d51dabe95be855@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $20.86\nAges: All Ages\nRoom: Upstairs\nWith Laslau and
-  Jasper Derrick.\nDetails: https://www.ticketweb.com/event/the-jet-black-b
- and-laslau-middle-east-upstairs-tickets/15092933?pl=mideastclub&REFID=clie
- ntsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $20.86\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-upstairs-t
+ ickets/15092933?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -8103,15 +8334,15 @@ BEGIN:VEVENT
 SUMMARY:Driftwood @ Club Passim
 DTSTART:20270130T000000Z
 DTEND:20270130T020000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-334a952e78e73179@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
- s.com/ticket/#/instances/a0FRQ00000Iwjgj2AB\nDetails: https://www.passim.o
- rg/live-music/events/driftwood/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000Iwjgj2AB\nDetails: https://www.passim.org/live-music/events
+ /driftwood/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8272,15 +8503,15 @@ BEGIN:VEVENT
 SUMMARY:Driftwood @ Club Passim
 DTSTART:20270130T023000Z
 DTEND:20270130T043000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-9d71cc5325e5ba88@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
- s.com/ticket/#/instances/a0FRQ00000IwjiL2AR\nDetails: https://www.passim.o
- rg/live-music/events/driftwood/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IwjiL2AR\nDetails: https://www.passim.org/live-music/events
+ /driftwood/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8329,6 +8560,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.ticketweb.com/event/blisspop-presents-hot-in-herre-middle-
  east-downstairs-tickets/14438554?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Surf Strider w/ Lucky Bastids @ Midway Cafe
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2806-300212-70a765baa44a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
+ e** Surf Strider www.surfstridermusic.com https://www.google.com/url?q=htt
+ p://www.surfstridermusic.com&sa=D&source=calendar&usd=2&usg=AOvVaw1KKS1frY
+ Qe2qwxvsnAVbAL Lucky Bastids https://luckybastids.com...\nDetails: https:/
+ /tockify.com/midwaycafejp/detail/2806/1801276200000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2806/1801276200000
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Glitter Boys @ The Sinclair
@@ -8480,15 +8731,15 @@ BEGIN:VEVENT
 SUMMARY:Knickerbocker All-Stars @ Scullers Jazz Club
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-c69187a54ea564f4@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:A nine-piece ensemble playing blues\, jump blues and soul\, wi
- th Grammy and Blues Music Award nominees.\nTickets: https://www.ticketweb.
- com/event/the-knickerbocker-all-stars-scullers-jazz-club-tickets/15092873
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:A nine-piece ensemble playing blues\, jump blues and soul trib
+ utes to American roots music.\nTickets: https://www.ticketweb.com/event/th
+ e-knickerbocker-all-stars-scullers-jazz-club-tickets/15092873
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8567,15 +8818,15 @@ BEGIN:VEVENT
 SUMMARY:Sarah Blacker & The Light @ Club Passim
 DTSTART:20270131T010000Z
 DTEND:20270131T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-6c47e7bc065da172@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Americana\, folk pop\, folk rock.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000IoaIr2AJ\nDetails: https
- ://www.passim.org/live-music/events/sarah-blacker-the-light/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IoaIr2AJ\nDetails: https://www.passim.org/live-music/events
+ /sarah-blacker-the-light/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -8668,16 +8919,15 @@ SUMMARY:Rat Rave! w/ The Rat Queen\, Itzy Bitzy\, DJ Proto\, Maddog @ The
  Middle East
 DTSTART:20270131T020000Z
 DTEND:20270131T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-23d1862cccb17a8f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nWith The Rat Q
- ueen\, Itzy Bitzy\, DJ Proto and Maddog.\nDetails: https://www.ticketweb.c
- om/event/rat-rave-w-the-rat-middle-east-upstairs-tickets/15083883?pl=midea
- stclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/rat-rave-w-the-rat-middle-east-upstairs-tickets
+ /15083883?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -8729,16 +8979,15 @@ SUMMARY:NU-NRG Presents: Deluge ft. Single Grind\, Gavin Quinn @ The Middl
  e East
 DTSTART:20270131T030000Z
 DTEND:20270131T050000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-2550d21e81ed276e@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nPresented by The Middle East and 
- ZuZu with Single Grind and Gavin Quinn.\nDetails: https://www.ticketweb.co
+DESCRIPTION:Ages: 21 and up\nRoom: Zuzu\nDetails: https://www.ticketweb.co
  m/event/nu-nrg-presents-deluge-ft-middle-east-zuzu-tickets/15103773?pl=mid
  eastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -8891,6 +9140,32 @@ LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/carmen-marsico-zafaran/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lizard Lounge Poetry Jam 2027 Lizard Blizzard Regional Slam @ Liza
+ rd Lounge
+DTSTART:20270201T000000Z
+DTEND:20270201T030000Z
+DTSTAMP:20261225T034417Z
+UID:lizard-lounge-s-51585@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $10.00 - $30.00\nLizard Lounge Poetry Jam's 2027 Lizard
+  Blizzard Regional Slam January 31st! $10 $30 Reserved Table For 2 Lizard 
+ Lounge Poetry Jam will host a regional slam featuring our own slam team an
+ d three other regional teams going head-to-head for cash prizes and braggi
+ ng rights! Always a highly popular event\, this evening will present some 
+ of the best spoken word artists in our region. Participating guest teams t
+ o be announced soon! Lizard Lounge Poetry Jam\nTickets: https://www.eventb
+ rite.com/e/lizard-lounge-poetry-jam-2027-lizard-blizzard-regional-slam-tic
+ kets-2007783326979\nDetails: https://lizardloungeclub.com/event/lizard-lou
+ nge-poetry-jam-2027-lizard-blizzard-regional-slam/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Lizard Lounge\, 1667 Massachusetts Ave\, Cambridge\, MA 02138
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://lizardloungeclub.com/event/lizard-lounge-poetry-jam-2027-lizar
+ d-blizzard-regional-slam/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jim Kweskin @ The Burren
@@ -9420,19 +9695,18 @@ TRANSP:TRANSPARENT
 URL:https://www.passim.org/live-music/events/ryan-montbleau/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Proleter @ The Middle East
+SUMMARY:Proleter\, Massive Nightmares\, Primitive Sounds @ The Middle East
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-cb428121d1ffb377@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nWith Massive N
- ightmares and Primitive Sounds.\nDetails: https://www.ticketweb.com/event/
- proleter-massive-nightmares-primitive-sounds-middle-east-upstairs-tickets/
- 15050893?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/proleter-massive-nightmares-primitive-sounds-mi
+ ddle-east-upstairs-tickets/15050893?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -9442,19 +9716,19 @@ URL:https://www.ticketweb.com/event/proleter-massive-nightmares-primitive-
  tewp
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ve'ondre Mitchell @ The Middle East
+SUMMARY:Ve'ondre Mitchell\, Benicio Bryant\, Blood Sisters @ The Middle Ea
+ st
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-dd4a9379f1d03565@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nWith Benicio 
- Bryant and Blood Sisters.\nDetails: https://www.ticketweb.com/event/veondr
- e-mitchell-benicio-bryant-blood-middle-east-downstairs-tickets/14373124?pl
- =mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nDetails: http
+ s://www.ticketweb.com/event/veondre-mitchell-benicio-bryant-blood-middle-e
+ ast-downstairs-tickets/14373124?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -9677,20 +9951,20 @@ URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
  27-02-05/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MADRI GRAS with the REVOLUTIONARY SNAKE ENSEMBLE & Special Guests 
+SUMMARY:Madri Gras with the Revolutionary Snake Ensemble & Special Guests 
  Henri Smith and Frank London @ Scullers Jazz Club
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-35e631085690fbfe@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ken Field's New Orleans-style brass band fusing second line\, 
- funk and jazz\, with vocalist Henri Smith and trumpeter Frank London.\nTic
- kets: https://www.ticketweb.com/event/revolutionary-snake-ensembles-mardi-
- gras-scullers-jazz-club-tickets/15118003
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ken Field's Revolutionary Snake Ensemble\, with guests Henri S
+ mith and Frank London\, celebrates Mardi Gras.\nTickets: https://www.ticke
+ tweb.com/event/revolutionary-snake-ensembles-mardi-gras-scullers-jazz-club
+ -tickets/15118003
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -9927,6 +10201,29 @@ URL:https://artsatthearmory.org/events/rick-friends-3-2026-04-18-2026-04-2
  6-0-30-2027-02-06/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Chandler Travis Philharmonic @ Midway Cafe
+DTSTART:20270206T210000Z
+DTEND:20270206T230000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2807-300324-713e40fd5f46@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 4:00pm Show at 4:30pm ALL AGES $15 cover **cash only 
+ venue** Chandler Travis Philharmonic www.chandlertravis.com http://www.cha
+ ndlertravis.com/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETF4aE5JRW90QTFWTE9t
+ TVFvc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4A74Otkl1L06EweLJ0RhRN5zCBBb6
+ fi84831LkgW2iZ_JLeSYn_EHO2lv87_aem_yqk5nALU7iH-GUbsgbjPRQ Event page: www.
+ facebook.com/events/1480945506946168 https://www.facebook.com/events/14809
+ 45506946168\nDetails: https://tockify.com/midwaycafejp/detail/2807/1801947
+ 600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2807/1801947600000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Boston miniFEST @ Arts at the Armory
 DTSTART:20270206T221500Z
 DTEND:20270207T040000Z
@@ -9948,19 +10245,18 @@ TRANSP:TRANSPARENT
 URL:https://artsatthearmory.org/events/boston-minifest/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Joker's Republic @ The Middle East
+SUMMARY:Joker's Republic\, The Pomps\, The New Limits @ The Middle East
 DTSTART:20270207T000000Z
 DTEND:20270207T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-fbd6b32bc68bad4b@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nWith The Pomps
-  and The New Limits.\nDetails: https://www.ticketweb.com/event/jokers-repu
- blic-the-pomps-the-middle-east-upstairs-tickets/14349524?pl=mideastclub&RE
- FID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/jokers-republic-the-pomps-the-middle-east-upsta
+ irs-tickets/14349524?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -10688,19 +10984,19 @@ TRANSP:TRANSPARENT
 URL:https://artsatthearmory.org/events/pub-sing-6-2027-01-14-2027-02-11/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Showly @ The Middle East
+SUMMARY:Showly\, Tye Henney\, 4five6\, King Brickz\, Exit Fame @ The Middl
+ e East
 DTSTART:20270212T000000Z
 DTEND:20270212T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-12afe569376828df@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $38.59\nAges: 21 and up\nRoom: Sonia\nWith Tye Henney\,
-  4five6\, King Brickz and Exit Fame.\nDetails: https://www.ticketweb.com/e
- vent/showly-tye-henney-4five6-king-sonia-tickets/15126713?pl=mideastclub&R
- EFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $38.59\nAges: 21 and up\nRoom: Sonia\nDetails: https://
+ www.ticketweb.com/event/showly-tye-henney-4five6-king-sonia-tickets/151267
+ 13?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -10709,18 +11005,18 @@ URL:https://www.ticketweb.com/event/showly-tye-henney-4five6-king-sonia-ti
  ckets/15126713?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Amelia Day @ The Middle East
+SUMMARY:Amelia Day\, Sarah Gross @ The Middle East
 DTSTART:20270212T000000Z
 DTEND:20270212T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-f66cc685045e55ad@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nWith Sarah Gros
- s.\nDetails: https://www.ticketweb.com/event/amelia-day-sarah-gross-middle
- -east-upstairs-tickets/15056963?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
+ //www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-upstairs-tick
+ ets/15056963?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -11246,24 +11542,44 @@ URL:https://therockwell.org/calendar/sht-faced-shakespeare-romeo-juliet/20
  27-02-13/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TCS presents: Velentine's Weekend w/ Ted Alexandro @ The Comedy St
- udio
+SUMMARY:The Soul & R&B Valentine Love Show @ Scullers Jazz Club
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+DTSTAMP:20261225T034417Z
+UID:scullers-h-57c9e400b6b4f298@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Ages: All Ages\nJohn Lamkin III and his band perform soul and 
+ R&B love songs.\nTickets: https://www.ticketweb.com/search?q=r%26B+love+sh
+ ow+scullers
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=r%26B+love+show+scullers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No longer listed: TCS presents: Velentine's Weekend w/ Ted Alexand
+ ro @ The Comedy Studio
 DTSTART:20270214T001500Z
 DTEND:20270214T014500Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:comedy-studio-h-04b5468fd1b3b3b5@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has
-  been a comedian for twenty years. Time Out NY called Ted “One of the fu
- nniest comedians working today.” Ted has performed on David Letterman\, 
- Conan O’Brien\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-
- hour specials on Comedy Central\, as well as opening for Louis C.K. at Car
- negie Hall.\nTickets: https://www.thecomedystudio.com/checkout/412bb05b-7f
- 7f-4a38-8b50-a8f799e5634e
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:This show no longer appears on the venue's listing since 2026-
+ 12-24. It may be cancelled\, moved or sold out\; check with the venue.\nPr
+ ice: $25\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has been a comedi
+ an for twenty years. Time Out NY called Ted “One of the funniest comedia
+ ns working today.” Ted has performed on David Letterman\, Conan O’Brie
+ n\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-hour specials 
+ on Comedy Central\, as well as opening for Louis C.K. at Carnegie Hall.\nT
+ ickets: https://www.thecomedystudio.com/checkout/412bb05b-7f7f-4a38-8b50-a
+ 8f799e5634e
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 URL:https://www.thecomedystudio.com/checkout/412bb05b-7f7f-4a38-8b50-a8f79
  9e5634e
@@ -11357,24 +11673,44 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfz
  GkduDv8M&venueid=KovZpapwne
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TCS presents: Velentine's Weekend w/ Ted Alexandro @ The Comedy St
- udio
+SUMMARY:The Soul & R&B Valentine Love Show @ Scullers Jazz Club
+DTSTART:20270214T020000Z
+DTEND:20270214T040000Z
+DTSTAMP:20261225T034417Z
+UID:scullers-h-f96aaffda453a974@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Ages: All Ages\nJohn Lamkin III and his band perform soul and 
+ R&B love songs.\nTickets: https://www.ticketweb.com/search?q=r%26B+love+sh
+ ow+scullers
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=r%26B+love+show+scullers
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No longer listed: TCS presents: Velentine's Weekend w/ Ted Alexand
+ ro @ The Comedy Studio
 DTSTART:20270214T023000Z
 DTEND:20270214T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:comedy-studio-h-783fbb48043848be@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $25\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has
-  been a comedian for twenty years. Time Out NY called Ted “One of the fu
- nniest comedians working today.” Ted has performed on David Letterman\, 
- Conan O’Brien\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-
- hour specials on Comedy Central\, as well as opening for Louis C.K. at Car
- negie Hall.\nTickets: https://www.thecomedystudio.com/checkout/9e91827e-80
- dd-432d-a677-3b1e29ead944
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:This show no longer appears on the venue's listing since 2026-
+ 12-24. It may be cancelled\, moved or sold out\; check with the venue.\nPr
+ ice: $25\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has been a comedi
+ an for twenty years. Time Out NY called Ted “One of the funniest comedia
+ ns working today.” Ted has performed on David Letterman\, Conan O’Brie
+ n\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-hour specials 
+ on Comedy Central\, as well as opening for Louis C.K. at Carnegie Hall.\nT
+ ickets: https://www.thecomedystudio.com/checkout/9e91827e-80dd-432d-a677-3
+ b1e29ead944
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 URL:https://www.thecomedystudio.com/checkout/9e91827e-80dd-432d-a677-3b1e2
  9ead944
@@ -11419,24 +11755,26 @@ TRANSP:TRANSPARENT
 URL:https://artsatthearmory.org/events/gottabal-dance-23/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:TCS presents: Velentine's Weekend w/ Ted Alexandro @ The Comedy St
- udio
+SUMMARY:No longer listed: TCS presents: Velentine's Weekend w/ Ted Alexand
+ ro @ The Comedy Studio
 DTSTART:20270214T220000Z
 DTEND:20270214T233000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:comedy-studio-h-8fd787847039a857@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $30\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has
-  been a comedian for twenty years. Time Out NY called Ted “One of the fu
- nniest comedians working today.” Ted has performed on David Letterman\, 
- Conan O’Brien\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-
- hour specials on Comedy Central\, as well as opening for Louis C.K. at Car
- negie Hall.\nTickets: https://www.thecomedystudio.com/checkout/5600f598-10
- 50-4719-bdb0-5553be6c92b2
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:This show no longer appears on the venue's listing since 2026-
+ 12-24. It may be cancelled\, moved or sold out\; check with the venue.\nPr
+ ice: $30\n18+ w/ 2-Item Suggested Minimum. Ted Alexandro has been a comedi
+ an for twenty years. Time Out NY called Ted “One of the funniest comedia
+ ns working today.” Ted has performed on David Letterman\, Conan O’Brie
+ n\, Jimmy Kimmel\, Craig Ferguson\, The View\, and two half-hour specials 
+ on Comedy Central\, as well as opening for Louis C.K. at Carnegie Hall.\nT
+ ickets: https://www.thecomedystudio.com/checkout/5600f598-1050-4719-bdb0-5
+ 553be6c92b2
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Comedy Studio\, 5 John F. Kennedy St\, Cambridge\, MA 02138
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 URL:https://www.thecomedystudio.com/checkout/5600f598-1050-4719-bdb0-5553b
  e6c92b2
@@ -11603,19 +11941,19 @@ URL:https://tickets.citywinery.com/event/gabriella-lester-live-comedy-magi
  cian-ik7uoc
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dying Fetus (sold out) @ The Middle East
+SUMMARY:Grayskull Booking Presents : Dying Fetus\, Cryptopsy\, Gorgasm (so
+ ld out) @ The Middle East
 DTSTART:20270217T230000Z
 DTEND:20270218T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-1453648d44a339f5@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nAges: All Ages\nRoom: Sonia\nGrayskull Booking pres
- ents\, with Cryptopsy and Gorgasm.\nDetails: https://www.ticketweb.com/eve
- nt/grayskull-booking-presents-dying-sonia-tickets/14447844?pl=mideastclub&
- REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: All Ages\nRoom: Sonia\nDetails: https://www.t
+ icketweb.com/event/grayskull-booking-presents-dying-sonia-tickets/14447844
+ ?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -11624,18 +11962,18 @@ URL:https://www.ticketweb.com/event/grayskull-booking-presents-dying-sonia
  -tickets/14447844?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Myles Bullen @ The Middle East
+SUMMARY:Myles Bullen\, Troll 2 @ The Middle East
 DTSTART:20270218T000000Z
 DTEND:20270218T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-18b5a276a0fdc866@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nWith Troll 2.
- \nDetails: https://www.ticketweb.com/event/myles-bullen-troll-2-middle-eas
- t-upstairs-tickets/14429524?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
+ ://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upstairs-ticke
+ ts/14429524?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -11958,16 +12296,15 @@ BEGIN:VEVENT
 SUMMARY:Emmaline - Be My Valentine Tour @ Scullers Jazz Club
 DTSTART:20270220T000000Z
 DTEND:20270220T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-e15dee1fedf4ec74@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline's romantic show wit
- h original love songs and Sinatra classics from her album Sinatra\, My Swe
- etheart. Dinner packages are non-refundable.\nTickets: https://www.ticketw
- eb.com/search?q=emmaline+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline performs love songs
+  and Sinatra covers.\nTickets: https://www.ticketweb.com/search?q=emmaline
+ +scullers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12033,16 +12370,15 @@ BEGIN:VEVENT
 SUMMARY:Emmaline - Be My Valentine Tour @ Scullers Jazz Club
 DTSTART:20270220T020000Z
 DTEND:20270220T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-aefa271c7f61d910@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline's romantic show wit
- h original love songs and Sinatra classics from her album Sinatra\, My Swe
- etheart. Dinner packages are non-refundable.\nTickets: https://www.ticketw
- eb.com/search?q=emmaline+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline performs love songs
+  and Sinatra covers.\nTickets: https://www.ticketweb.com/search?q=emmaline
+ +scullers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12335,19 +12671,18 @@ URL:https://www.thecomedystudio.com/checkout/ce10e9f0-85dc-4daf-baab-ac417
  b571754
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bass Face Saturdays @ The Middle East
+SUMMARY:Bass Collective Presents: Bass Face Saturdays @ The Middle East
 DTSTART:20270221T023000Z
 DTEND:20270221T043000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-dd88b3a3807f7b1a@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:dance_party
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nPresented by Bass Collec
- tive.\nDetails: https://www.ticketweb.com/event/bass-collective-presents-b
- ass-face-middle-east-cornerbakery-tickets/14404974?pl=mideastclub&REFID=cl
- ientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: 21 and up\nRoom: Corner/Bakery\nDetails: https://www.tic
+ ketweb.com/event/bass-collective-presents-bass-face-middle-east-cornerbake
+ ry-tickets/14404974?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -12867,15 +13202,15 @@ BEGIN:VEVENT
 SUMMARY:The Cody Sisters @ Club Passim
 DTSTART:20270225T010000Z
 DTEND:20270225T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-64eb855560c76711@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Bluegrass.\nTickets: https://passim.my.salesforce-sites.com/ti
- cket/#/instances/a0FRQ00000IyuPx2AJ\nDetails: https://www.passim.org/live-
- music/events/the-cody-sisters/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IyuPx2AJ\nDetails: https://www.passim.org/live-music/events
+ /the-cody-sisters/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -12990,19 +13325,18 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Surfer Girl @ The Middle East
+SUMMARY:Surfer Girl\, South Summit\, JOBY! @ The Middle East
 DTSTART:20270226T000000Z
 DTEND:20270226T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-eceda41f9de766b8@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nWith South Su
- mmit and JOBY!.\nDetails: https://www.ticketweb.com/event/surfer-girl-sout
- h-summit-joby-middle-east-downstairs-tickets/14349244?pl=mideastclub&REFID
- =clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Downstairs\nDetails: http
+ s://www.ticketweb.com/event/surfer-girl-south-summit-joby-middle-east-down
+ stairs-tickets/14349244?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -13212,15 +13546,15 @@ SUMMARY:Ben Wolfe Trio feat Orrin Evans and Aaron Kimmel @ Scullers Jazz C
  lub
 DTSTART:20270227T000000Z
 DTEND:20270227T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-ff37a3aea97756f8@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nBassist and composer Ben Wolfe leads the trio
- \, with guests Orrin Evans and Aaron Kimmel.\nTickets: https://www.ticketw
- eb.com/event/ben-wolfe-trio-scullers-jazz-club-tickets/15138753
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nBassist and bandleader Ben Wolfe leads his tri
+ o with guests Orrin Evans and Aaron Kimmel.\nTickets: https://www.ticketwe
+ b.com/event/ben-wolfe-trio-scullers-jazz-club-tickets/15138753
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -13279,15 +13613,15 @@ BEGIN:VEVENT
 SUMMARY:Bitch @ Club Passim
 DTSTART:20270227T010000Z
 DTEND:20270227T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-b3e05c51ee6b33d0@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Alt folk.\nTickets: https://passim.my.salesforce-sites.com/tic
- ket/#/instances/a0FRQ00000IarTG2AZ\nDetails: https://www.passim.org/live-m
- usic/events/bitch/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IarTG2AZ\nDetails: https://www.passim.org/live-music/events
+ /bitch/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -14848,15 +15182,15 @@ BEGIN:VEVENT
 SUMMARY:Cathy Fink & Marcy Marxer with Chao Tian @ Club Passim
 DTSTART:20270308T000000Z
 DTEND:20270308T020000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-9e3268d27cb627e3@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:"From China to Appalachia."\nTickets: https://passim.my.salesf
+DESCRIPTION:"From China to Appalachia".\nTickets: https://passim.my.salesf
  orce-sites.com/ticket/#/instances/a0FRQ00000J1zhd2AB\nDetails: https://www
  .passim.org/live-music/events/cathy-fink-marcy-marxer-with-chao-tian/
-LAST-MODIFIED:20261223T220052Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -15135,15 +15469,16 @@ SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins (sold out
  ) @ The Middle East
 DTSTART:20270310T010000Z
 DTEND:20270310T030000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-5a278817be529160@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nDetails: https://w
- ww.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs
- -tickets/14431124?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Sold out.\nAges: 18 and up\nRoom: Upstairs\nPresented by The M
+ iddle East.\nDetails: https://www.ticketweb.com/event/live-on-stage-jonath
+ an-richman-middle-east-upstairs-tickets/14431124?pl=mideastclub&REFID=clie
+ ntsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -15155,16 +15490,16 @@ BEGIN:VEVENT
 SUMMARY:Tyr\, Dynazty\, Dominum\, Edge of Paradise @ The Middle East
 DTSTART:20270310T230000Z
 DTEND:20270311T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-0f62fced9f39e861@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $35.50\nAges: All Ages\nRoom: Downstairs\nPresented by 
- Grayskull Booking.\nDetails: https://www.ticketweb.com/event/tyr-dynazty-d
- ominum-edge-of-middle-east-downstairs-tickets/15062453?pl=mideastclub&REFI
- D=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $35.50\nAges: All Ages\nRoom: Downstairs\nGrayskull Boo
+ king presents.\nDetails: https://www.ticketweb.com/event/tyr-dynazty-domin
+ um-edge-of-middle-east-downstairs-tickets/15062453?pl=mideastclub&REFID=cl
+ ientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -15566,14 +15901,14 @@ SUMMARY:A Tribute to the Queen of Soul - Aretha Franklin @ Scullers Jazz C
  lub
 DTSTART:20270313T000000Z
 DTEND:20270313T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-3a99adee46b1cb17@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Karen Linette performs Aretha Franklin's greatest hits\, prese
- nted with Lamkin3 Entertainment as a Women's History Month event.
-LAST-MODIFIED:20261223T180927Z
+ nted with Lamkin3 Entertainment for Women's History Month.
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -15646,14 +15981,14 @@ SUMMARY:A Tribute to the Queen of Soul - Aretha Franklin @ Scullers Jazz C
  lub
 DTSTART:20270313T020000Z
 DTEND:20270313T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-ea0a72679f04ae0d@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Karen Linette performs Aretha Franklin's greatest hits\, prese
- nted with Lamkin3 Entertainment as a Women's History Month event.
-LAST-MODIFIED:20261223T180927Z
+ nted with Lamkin3 Entertainment for Women's History Month.
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -15764,6 +16099,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.ticketweb.com/event/sunsquabi-middle-east-downstairs-ticke
  ts/15129883?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nick Heyward @ City Winery Boston
+DTSTART:20270314T003000Z
+DTEND:20270314T023000Z
+DTSTAMP:20261225T034417Z
+UID:city-winery-boston-s-6ad13008318424474ca60a7a@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:City Winery Boston presents: Nick Heyward Acoustic Road Trip o
+ n March 13th at 7:30pm. Experience the timeless melodies of British pop ic
+ on Nick Heyward when his Acoustic Road Trip arrives at City Winery Boston 
+ on March 13. Best known as the frontman and songwriter of Haircut 100\, He
+ yward helped create some of the early 1980s' most memorable pop songs\, in
+ cluding “Love Plus One\,” “Fantastic Day\,” and “Favourite Shirt
+ s (Boy Meets Girl).” The band's platinum-selling debut album\, Pelican W
+ est...\nDetails: https://tickets.citywinery.com/event/nick-heyward-d42elw
+LAST-MODIFIED:20261225T034417Z
+LOCATION:City Winery Boston\, 80 Beverly St\, Boston\, MA 02114
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tickets.citywinery.com/event/nick-heyward-d42elw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Max Davidson Does New Material @ The Rockwell
@@ -16787,15 +17144,15 @@ BEGIN:VEVENT
 SUMMARY:Viv & Riley @ Club Passim
 DTSTART:20270321T230000Z
 DTEND:20270322T010000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-c73c3cc5b911ce42@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T220052Z
-DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
- s.com/ticket/#/instances/a0Fj2000001SLXBEA4\nDetails: https://www.passim.o
- rg/live-music/events/viv-riley/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0Fj2000001SLXBEA4\nDetails: https://www.passim.org/live-music/events
+ /viv-riley/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -16984,15 +17341,15 @@ BEGIN:VEVENT
 SUMMARY:The John Hartford Fiddle Tune Project @ Club Passim
 DTSTART:20270324T000000Z
 DTEND:20270324T020000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-aa56f193a32859f1@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Bluegrass\, old time.\nTickets: https://passim.my.salesforce-s
- ites.com/ticket/#/instances/a0FRQ00000J1zo52AB\nDetails: https://www.passi
- m.org/live-music/events/the-john-hartford-fiddle-tune-project/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000J1zo52AB\nDetails: https://www.passim.org/live-music/events
+ /the-john-hartford-fiddle-tune-project/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -17720,15 +18077,15 @@ BEGIN:VEVENT
 SUMMARY:New Translations @ The Middle East
 DTSTART:20270401T230000Z
 DTEND:20270402T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-f0399c89c5f33e5c@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nRoom: Upstairs\nDetails: https://www.ticketweb
- .com/event/new-translations-middle-east-upstairs-tickets/15089153?pl=midea
- stclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Upstairs\nPresented by The Middle East.
+ \nDetails: https://www.ticketweb.com/event/new-translations-middle-east-up
+ stairs-tickets/15089153?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -18070,15 +18427,15 @@ BEGIN:VEVENT
 SUMMARY:Nero's Day at Disneyland @ The Middle East
 DTSTART:20270404T230000Z
 DTEND:20270405T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-7352135ce8a5fd7f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
- ww.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/15089063?pl=m
- ideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nPresented by The M
+ iddle East.\nDetails: https://www.ticketweb.com/event/neros-day-at-disneyl
+ and-sonia-tickets/15089063?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -18270,15 +18627,16 @@ BEGIN:VEVENT
 SUMMARY:Heartbent @ The Middle East
 DTSTART:20270407T230000Z
 DTEND:20270408T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-0fa00e2a607db427@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/heartbent-middle-east-upstairs-tickets/15075773?
- pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Middle East - Upstairs\nP
+ resented by The Middle East.\nDetails: https://www.ticketweb.com/event/hea
+ rtbent-middle-east-upstairs-tickets/15075773?pl=mideastclub&REFID=clientsi
+ tewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -18290,15 +18648,15 @@ BEGIN:VEVENT
 SUMMARY:The Backfires @ The Middle East
 DTSTART:20270407T230000Z
 DTEND:20270408T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-a9b1f1ee309734b1@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $29.85\nAges: All Ages\nRoom: Sonia\nDetails: https://w
- ww.ticketweb.com/event/the-backfires-sonia-tickets/15056843?pl=mideastclub
- &REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $29.85\nAges: All Ages\nRoom: Sonia\nPresented by The M
+ iddle East.\nDetails: https://www.ticketweb.com/event/the-backfires-sonia-
+ tickets/15056843?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -18410,15 +18768,16 @@ BEGIN:VEVENT
 SUMMARY:Minka & The Dream Eaters @ The Middle East
 DTSTART:20270408T230000Z
 DTEND:20270409T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-0ac1379cbc72438b@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/minka-the-dream-eaters-middle-east-upstairs-tick
- ets/15106763?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: All Ages\nRoom: Middle East - Upstairs\nP
+ resented by The Middle East.\nDetails: https://www.ticketweb.com/event/min
+ ka-the-dream-eaters-middle-east-upstairs-tickets/15106763?pl=mideastclub&R
+ EFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -18698,16 +19057,15 @@ BEGIN:VEVENT
 SUMMARY:Dark Spring Boston Festival @ The Middle East
 DTSTART:20270411T000000Z
 DTEND:20270411T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-0ece7de36c81a186@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Upstairs\nFestival lineu
- p listed as Dark Spring Boston.\nDetails: https://www.ticketweb.com/event/
- dark-spring-boston-festival-middle-east-upstairs-tickets/14360454?pl=midea
- stclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: 18 and up\nRoom: Middle East - Upstairs\n
+ Details: https://www.ticketweb.com/event/dark-spring-boston-festival-middl
+ e-east-upstairs-tickets/14360454?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19013,15 +19371,16 @@ BEGIN:VEVENT
 SUMMARY:VEAUX @ The Middle East
 DTSTART:20270414T230000Z
 DTEND:20270415T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-4f5d19dc0286484a@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
- ://www.ticketweb.com/event/veaux-middle-east-upstairs-tickets/14447734?pl=
- mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Middle East - Upstairs\n
+ Presented by The Middle East.\nDetails: https://www.ticketweb.com/event/ve
+ aux-middle-east-upstairs-tickets/14447734?pl=mideastclub&REFID=clientsitew
+ p
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19111,15 +19470,16 @@ BEGIN:VEVENT
 SUMMARY:Uncle Strut @ The Middle East
 DTSTART:20270415T230000Z
 DTEND:20270416T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-304cb31ed24ea9bc@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Upstairs\nDetails: https
- ://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-tickets/144299
- 74?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $22.64\nAges: 18 and up\nRoom: Middle East - Upstairs\n
+ Presented by The Middle East.\nDetails: https://www.ticketweb.com/event/un
+ cle-strut-middle-east-upstairs-tickets/14429974?pl=mideastclub&REFID=clien
+ tsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19236,15 +19596,15 @@ BEGIN:VEVENT
 SUMMARY:Billy Marchiafava: The Billy Show @ The Middle East
 DTSTART:20270416T230000Z
 DTEND:20270417T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-61b9f34240f89ecf@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:comedy
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/billy-marchiafava-the-billy-show-middle-east-ups
- tairs-tickets/15121033?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Middle East - Upstairs\nD
+ etails: https://www.ticketweb.com/event/billy-marchiafava-the-billy-show-m
+ iddle-east-upstairs-tickets/15121033?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19389,15 +19749,15 @@ BEGIN:VEVENT
 SUMMARY:The Free Label @ The Middle East
 DTSTART:20270417T230000Z
 DTEND:20270418T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-2d253485bbaccaab@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nRoom: Upstairs\nDetails: https://www.ticketweb
- .com/event/the-free-label-middle-east-upstairs-tickets/15089243?pl=mideast
- club&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nRoom: Middle East - Upstairs\nPresented by The
+  Middle East.\nDetails: https://www.ticketweb.com/event/the-free-label-mid
+ dle-east-upstairs-tickets/15089243?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19635,15 +19995,16 @@ BEGIN:VEVENT
 SUMMARY:Nico Play @ The Middle East
 DTSTART:20270420T230000Z
 DTEND:20270421T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-a92c0e3e37ea0bb3@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Upstairs\nDetails: https:
- //www.ticketweb.com/event/nico-play-middle-east-upstairs-tickets/15089113?
- pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $27.79\nAges: All Ages\nRoom: Middle East - Upstairs\nP
+ resented by The Middle East.\nDetails: https://www.ticketweb.com/event/nic
+ o-play-middle-east-upstairs-tickets/15089113?pl=mideastclub&REFID=clientsi
+ tewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19655,15 +20016,15 @@ BEGIN:VEVENT
 SUMMARY:Hotel Mira\, Pretty Bitter\, Lisa Heller @ The Middle East
 DTSTART:20270420T230000Z
 DTEND:20270421T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-f1561d7eb053576f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $33.44\nAges: 18 and up\nRoom: Downstairs\nDetails: htt
- ps://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-east-dow
- nstairs-tickets/14401494?pl=mideastclub&REFID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: 18 and up\nRoom: Middle East - Downstairs
+ \nDetails: https://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-m
+ iddle-east-downstairs-tickets/14401494?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19736,15 +20097,15 @@ BEGIN:VEVENT
 SUMMARY:Bay Ledges @ The Middle East
 DTSTART:20270421T223000Z
 DTEND:20270422T003000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:middle-east-h-ca63d5f99f4867f9@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nDetails: https://w
- ww.ticketweb.com/event/bay-ledges-sonia-tickets/15105573?pl=mideastclub&RE
- FID=clientsitewp
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nPresented by The M
+ iddle East.\nDetails: https://www.ticketweb.com/event/bay-ledges-sonia-tic
+ kets/15105573?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
  9
 STATUS:CONFIRMED
@@ -19835,5 +20196,110 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.lilypadinman.com/home/lilypad-variety-show-399l-aewx9-t89t
  m-6hwbf-wppsx-ke4cd-ltxbg-hzgww-m24y6-3dzdd-52tth
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grayskull Booking Presents : Seven Spires\, Aether Realm\, Lords o
+ f The Trident @ The Middle East
+DTSTART:20270423T223000Z
+DTEND:20270424T003000Z
+DTSTAMP:20261225T034417Z
+UID:middle-east-h-2b36ac12040aaa62@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $33.44\nAges: All Ages\nRoom: Sonia\nPresented by The M
+ iddle East.\nDetails: https://www.ticketweb.com/event/grayskull-booking-pr
+ esents-seven-sonia-tickets/15083733?pl=mideastclub&REFID=clientsitewp
+LAST-MODIFIED:20261225T034417Z
+LOCATION:The Middle East\, 472-480 Massachusetts Ave\, Cambridge\, MA 0213
+ 9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/grayskull-booking-presents-seven-sonia
+ -tickets/15083733?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour / The Reckoning Crew @ Midway Cafe
+DTSTART:20270423T223000Z
+DTEND:20270424T003000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2596-301419-8dc48eb26507@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** Grateful Dead music & more performed by The Reckoning Crew! https://w
+ ww.facebook.com/TheReckoningCrewGD https://www.google.com/url?q=https://ww
+ w.facebook.com/TheReckoningCrewGD&sa=D&source=calendar&usd=2&usg=AOvVaw3CO
+ H8sKE4JlxFCMkdT0ljT\nDetails: https://tockify.com/midwaycafejp/detail/2596
+ /1808519400000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2596/1808519400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dan Carney @ The Rockwell
+DTSTART:20270423T230000Z
+DTEND:20270424T010000Z
+DTSTAMP:20261225T034417Z
+UID:rockwell-s-13451@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $20 – $25\nDan Carney DAN CARNEY is a New York-based 
+ comedian known for his viral digital content. His sketches and tweets have
+  amassed hundreds of millions of views and regularly appear on the interne
+ t’s biggest meme pages. Recognized for his self-deprecating humor\, ever
+ y sketch finds Dan hilariously on the losing side of bizarre predicaments.
+  He writes\, produces\, and acts in all his videos\, making him a triple t
+ hreat in the comedy space.\nDetails: https://therockwell.org/calendar/dan-
+ carney/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/dan-carney/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jacob Banks @ Brighton Music Hall
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:brighton-music-hall-h-42fa37ad9e46cee5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/jacob-banks-boston-massachusetts-04-23-2027/event/0100657BD05C09EA
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 177Z_9GkR89ZEn&venueid=KovZpapwne
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_9G
+ kR89ZEn&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chasing Abbey (18+) @ Paradise Rock Club
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:paradise-rock-club-h-69fb8f8f5b5e4359@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/chasing-abbey-18-boston-massachusetts-04-23-2027/event/0100652AF3C0B9E9
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 177Z_3GklSY5Et&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ klSY5Et&venueid=KovZpZA11JtA
 END:VEVENT
 END:VCALENDAR

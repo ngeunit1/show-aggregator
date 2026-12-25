@@ -106,14 +106,15 @@ BEGIN:VEVENT
 SUMMARY:Soloonar/Mmoron/Capo Regime @ The Jungle Community Music Club
 DTSTART:20261227T220000Z
 DTEND:20261228T010000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:jungle-h-45bfc5479e79cf8f@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: 21+\nBar and kitchen open at 4pm.\nTickets: https://www.
- eventbrite.com/checkout-external?eid=2007163846095
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Free\nAges: 21+\nLive music at The Jungle. Bar and kitc
+ hen open at 4 pm.\nTickets: https://www.eventbrite.com/checkout-external?e
+ id=2007163846095
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
  02143
 STATUS:CONFIRMED
@@ -121,19 +122,20 @@ TRANSP:TRANSPARENT
 URL:https://www.eventbrite.com/checkout-external?eid=2007163846095
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lars Wicklund // Amanda Thonn // John Mercer Kane @ The Jungle Com
+SUMMARY:Lars Wicklund // Amanda Thonn // JOHN MERCER KANE @ The Jungle Com
  munity Music Club
 DTSTART:20261229T230000Z
 DTEND:20261230T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:jungle-h-0302c89a358d135e@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Price: Free\nAges: 21+\nBar and kitchen open at 5pm. Live musi
- c at 6pm.\nTickets: https://www.eventbrite.com/checkout-external?eid=20053
- 21907808
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Free\nAges: 21+\nLive music at The Jungle featuring Lar
+ s Wicklund\, Amanda Thonn and John Mercer Kane. Bar and kitchen open at 5p
+ m.\nTickets: https://www.eventbrite.com/checkout-external?eid=200532190780
+ 8
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
  02143
 STATUS:CONFIRMED
@@ -226,18 +228,17 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's Eve Show @ The Jungle Community Music Club
 DTSTART:20270101T010000Z
-DTEND:20270101T030000Z
-DTSTAMP:20261223T180927Z
+DTEND:20270101T060000Z
+DTSTAMP:20261225T034417Z
 UID:jungle-h-b64fcc9f19216e66@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Doors: 7:00 PM\nPrice: $15 Presale tickets / $20 Door\nAges: 2
- 1+\nLive music concert listed as 8pm to 1am. Lineup includes DJ Skosar\, O
- n What You're On\, Kier Byrnes & The Kettle Burners\, and Hambone Skinny. 
- Limited additional tickets released at the door.\nTickets: https://www.eve
- ntbrite.com/checkout-external?eid=2001417240844
-LAST-MODIFIED:20261223T180927Z
+ 1+\nLive music with DJ Skosar\, On What You're On\, Kier Byrnes & The Kett
+ le Burners and Hambone Skinny. Limited additional tickets sold at the door
+ .\nTickets: https://www.eventbrite.com/checkout-external?eid=2001417240844
+LAST-MODIFIED:20261225T034417Z
 LOCATION:The Jungle Community Music Club\, 6 Sanborn Ct\, Somerville\, MA 
  02143
 STATUS:CONFIRMED
@@ -4578,5 +4579,28 @@ LAST-MODIFIED:20261223T180927Z
 LOCATION:The Burren\, 247 Elm St\, Somerville\, MA 02144
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dan Carney @ The Rockwell
+DTSTART:20270423T230000Z
+DTEND:20270424T010000Z
+DTSTAMP:20261225T034417Z
+UID:rockwell-s-13451@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $20 – $25\nDan Carney DAN CARNEY is a New York-based 
+ comedian known for his viral digital content. His sketches and tweets have
+  amassed hundreds of millions of views and regularly appear on the interne
+ t’s biggest meme pages. Recognized for his self-deprecating humor\, ever
+ y sketch finds Dan hilariously on the losing side of bizarre predicaments.
+  He writes\, produces\, and acts in all his videos\, making him a triple t
+ hreat in the comedy space.\nDetails: https://therockwell.org/calendar/dan-
+ carney/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/dan-carney/
 END:VEVENT
 END:VCALENDAR

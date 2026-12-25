@@ -1,0 +1,454 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows across Merrimack Valley.
+NAME:Merrimack Valley Shows
+X-WR-CALNAME:Merrimack Valley Shows
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/regions/merrimack-valley.ic
+ s
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Dot Dot Curve :) @ Taffeta Music Hall
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-f1cbacfa31ac65e6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/dot-dot-curve-from
+ -this-day-forward-02-jan
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/dot-dot-curve-from-this-day-forward
+ -02-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mad Shows Presents: Bonginator and Frog Mallet @ Taffeta Music Hal
+ l
+DTSTART:20270109T233000Z
+DTEND:20270110T013000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-b6b8374359bec08e@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/mad-shows-presents
+ -bonginator-and-frog-mallet-09-jan
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/mad-shows-presents-bonginator-and-f
+ rog-mallet-09-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:When Without @ Taffeta Music Hall
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-0e886ecefea43284@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/when-without-15-ja
+ n
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/when-without-15-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unplugged (MTV Unplugged Tribute) @ Taffeta Music Hall
+DTSTART:20270117T003000Z
+DTEND:20270117T023000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-5f26b4771719e453@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/unplugged-mtv-unpl
+ ugged-tribute-16-jan-4ec09
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/unplugged-mtv-unplugged-tribute-16-
+ jan-4ec09
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Serial Killer Speakeasy @ Taffeta Music Hall
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-2b38da8091d283f2@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/serial-killer-spea
+ keasy-22-jan
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/serial-killer-speakeasy-22-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Serial Killer Speakeasy @ Taffeta Music Hall
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-954330e5f47fe178@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/serial-killer-spea
+ keasy-23-jan
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/serial-killer-speakeasy-23-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter Ruby Fest @ Taffeta Music Hall
+DTSTART:20270130T003000Z
+DTEND:20270130T023000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-9e1a2c897a4ff7f4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/winter-ruby-fest-2
+ 9-jan
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/winter-ruby-fest-29-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Walshy + FIXCOOP @ Taffeta Music Hall
+DTSTART:20270131T010000Z
+DTEND:20270131T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-d47d351a0b03b39d@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/walshy-30-jan
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/walshy-30-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Back Alley - Back At Home Tour 2027 @ Taffeta Music Hall
+DTSTART:20270207T003000Z
+DTEND:20270207T023000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-09fe770b4ca5c599@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/the-back-alley-06-
+ feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/the-back-alley-06-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deprogrammer Cult / Crowfeeder / Sythe / Knock Over City @ Taffeta
+  Music Hall
+DTSTART:20270213T010000Z
+DTEND:20270213T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-1d08284d92e6e7b8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/deprogrammer-cult-
+ crowfeeder-sythe-knock-over-city-12-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/deprogrammer-cult-crowfeeder-sythe-
+ knock-over-city-12-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:King Jeremy: A Pearl Jam Anthology @ Taffeta Music Hall
+DTSTART:20270214T010000Z
+DTEND:20270214T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-1d89d5e3a05c01d4@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/king-jeremy-a-pear
+ l-jam-anthology-13-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-1
+ 3-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Candlelight: Queen vs. ABBA @ Taffeta Music Hall
+DTSTART:20270219T210000Z
+DTEND:20270219T230000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-bb1504068530936a@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/candlelight-queen-
+ vs-abba-19-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/candlelight-queen-vs-abba-19-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Candlelight: Queen vs. ABBA @ Taffeta Music Hall
+DTSTART:20270219T230000Z
+DTEND:20270220T010000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-9922a29cdc7fef0c@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/candlelight-queen-
+ vs-abba-19-feb-822465
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/candlelight-queen-vs-abba-19-feb-82
+ 2465
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Candlelight: Coldplay vs. Imagine Dragons @ Taffeta Music Hall
+DTSTART:20270220T010000Z
+DTEND:20270220T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-0ff1ad796f7ecee9@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/candlelight-coldpl
+ ay-vs-imagine-dragons-19-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/candlelight-coldplay-vs-imagine-dra
+ gons-19-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CRIMEWAVE: A Goth\, Post-Punk\, and Darkwave Party @ Taffeta Music
+  Hall
+DTSTART:20270221T020000Z
+DTEND:20270221T040000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-15557f296c9bf2d6@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/crimewave-a-goth-p
+ ost-punk-and-darkwave-party-20-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/crimewave-a-goth-post-punk-and-dark
+ wave-party-20-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Youth Fountain w/ Not My Weekend @ Taffeta Music Hall
+DTSTART:20270222T000000Z
+DTEND:20270222T020000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-4dd4f576a7c89270@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/youth-fountain-21-
+ feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/youth-fountain-21-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nervosa: Slave Machine Tour 2027 @ Taffeta Music Hall
+DTSTART:20270223T233000Z
+DTEND:20270224T013000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-8dc6942a0ebfd462@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:With Castrator and Embryonic Autopsy.\nDetails: https://www.ta
+ ffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-castrator-embryonic
+ -autopsy-23-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-c
+ astrator-embryonic-autopsy-23-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Obey Your Master - Metallica Tribute @ Taffeta Music Hall
+DTSTART:20270227T010000Z
+DTEND:20270227T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-e5cf62f7ee637e52@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/obey-your-master-m
+ etallica-tribute-26-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/obey-your-master-metallica-tribute-
+ 26-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Foxtails & Tysk Tysk Task & Andro Queen @ Taffeta Music Hall
+DTSTART:20270228T010000Z
+DTEND:20270228T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-a40b0a860527c579@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/foxtails-tysk-tysk
+ -task-andro-queen-27-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/foxtails-tysk-tysk-task-andro-queen
+ -27-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Patience in Suffering @ Taffeta Music Hall
+DTSTART:20270228T233000Z
+DTEND:20270301T013000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-e786c374bd0523bd@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/patience-in-suffer
+ ing-28-feb
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/patience-in-suffering-28-feb
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bar Dust: A Tribute to The Pogues @ Taffeta Music Hall
+DTSTART:20270306T010000Z
+DTEND:20270306T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-0cfd4dd36ade1ec0@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/bar-dust-a-tribute
+ -to-the-pogues-05-mar
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/bar-dust-a-tribute-to-the-pogues-05
+ -mar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Touch The Flame: The U2 Tribute Experience @ Taffeta Music Hall
+DTSTART:20270314T010000Z
+DTEND:20270314T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-529765e9c453e2c3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/touch-the-flame-th
+ e-u2-tribute-experience-13-mar
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/touch-the-flame-the-u2-tribute-expe
+ rience-13-mar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VentanA & Deadly Apples @ Taffeta Music Hall
+DTSTART:20270318T233000Z
+DTEND:20270319T013000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-2bc895a7cdf8217b@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/ventana-deadly-app
+ les-aeternum-25-nov
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/ventana-deadly-apples-aeternum-25-n
+ ov
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sun & Steel and The Priest: A Night of Iron Maiden and Judas Pries
+ t @ Taffeta Music Hall
+DTSTART:20270404T000000Z
+DTEND:20270404T020000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-e25c7c4f0d4c6151@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/sun-steel-the-prie
+ st-03-apr
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/sun-steel-the-priest-03-apr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Heated RivalRave @ Taffeta Music Hall
+DTSTART:20270418T010000Z
+DTEND:20270418T030000Z
+DTSTAMP:20261225T012021Z
+UID:taffeta-h-55de9ee171fa6642@show-aggregator
+SEQUENCE:0
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Details: https://www.taffetamusic.com/shows/heated-rivalrave-1
+ 7-apr
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Taffeta Music Hall\, 110 Western Ave\, Lowell\, MA 01851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.taffetamusic.com/shows/heated-rivalrave-17-apr
+END:VEVENT
+END:VCALENDAR

@@ -2,9 +2,9 @@
  {
   "kind": "all",
   "id": "all",
-  "name": "Greater Boston Shows",
+  "name": "Massachusetts Shows",
   "path": "all.ics",
-  "events": 971,
+  "events": 1079,
   "parent": null
  },
  {
@@ -12,7 +12,7 @@
   "id": "greater-boston",
   "name": "Greater Boston Shows",
   "path": "regions/greater-boston.ics",
-  "events": 971,
+  "events": 992,
   "parent": null
  },
  {
@@ -20,7 +20,7 @@
   "id": "somerville",
   "name": "Somerville Shows",
   "path": "cities/somerville.ics",
-  "events": 229,
+  "events": 230,
   "parent": "greater-boston"
  },
  {
@@ -28,7 +28,7 @@
   "id": "rockwell",
   "name": "The Rockwell",
   "path": "venues/rockwell.ics",
-  "events": 64,
+  "events": 65,
   "parent": "somerville"
  },
  {
@@ -60,7 +60,7 @@
   "id": "cambridge",
   "name": "Cambridge Shows",
   "path": "cities/cambridge.ics",
-  "events": 460,
+  "events": 468,
   "parent": "greater-boston"
  },
  {
@@ -68,7 +68,7 @@
   "id": "lizard-lounge",
   "name": "Lizard Lounge",
   "path": "venues/lizard-lounge.ics",
-  "events": 24,
+  "events": 29,
   "parent": "cambridge"
  },
  {
@@ -108,7 +108,7 @@
   "id": "middle-east",
   "name": "The Middle East",
   "path": "venues/middle-east.ics",
-  "events": 111,
+  "events": 114,
   "parent": "cambridge"
  },
  {
@@ -116,7 +116,7 @@
   "id": "boston",
   "name": "Boston Shows",
   "path": "cities/boston.ics",
-  "events": 282,
+  "events": 294,
   "parent": "greater-boston"
  },
  {
@@ -124,7 +124,7 @@
   "id": "city-winery-boston",
   "name": "City Winery Boston",
   "path": "venues/city-winery-boston.ics",
-  "events": 92,
+  "events": 93,
   "parent": "boston"
  },
  {
@@ -132,7 +132,7 @@
   "id": "midway-cafe",
   "name": "Midway Cafe",
   "path": "venues/midway-cafe.ics",
-  "events": 78,
+  "events": 85,
   "parent": "boston"
  },
  {
@@ -140,7 +140,7 @@
   "id": "scullers",
   "name": "Scullers Jazz Club",
   "path": "venues/scullers.ics",
-  "events": 19,
+  "events": 21,
   "parent": "boston"
  },
  {
@@ -148,7 +148,7 @@
   "id": "paradise-rock-club",
   "name": "Paradise Rock Club",
   "path": "venues/paradise-rock-club.ics",
-  "events": 41,
+  "events": 42,
   "parent": "boston"
  },
  {
@@ -156,7 +156,79 @@
   "id": "brighton-music-hall",
   "name": "Brighton Music Hall",
   "path": "venues/brighton-music-hall.ics",
-  "events": 52,
+  "events": 53,
   "parent": "boston"
+ },
+ {
+  "kind": "region",
+  "id": "central-massachusetts",
+  "name": "Central Massachusetts Shows",
+  "path": "regions/central-massachusetts.ics",
+  "events": 62,
+  "parent": null
+ },
+ {
+  "kind": "city",
+  "id": "worcester",
+  "name": "Worcester Shows",
+  "path": "cities/worcester.ics",
+  "events": 62,
+  "parent": "central-massachusetts"
+ },
+ {
+  "kind": "venue",
+  "id": "palladium",
+  "name": "The Palladium",
+  "path": "venues/palladium.ics",
+  "events": 20,
+  "parent": "worcester"
+ },
+ {
+  "kind": "venue",
+  "id": "off-the-rails-worcester",
+  "name": "Off the Rails",
+  "path": "venues/off-the-rails-worcester.ics",
+  "events": 26,
+  "parent": "worcester"
+ },
+ {
+  "kind": "venue",
+  "id": "ralphs-rock-diner",
+  "name": "Ralph's Rock Diner",
+  "path": "venues/ralphs-rock-diner.ics",
+  "events": 16,
+  "parent": "worcester"
+ },
+ {
+  "kind": "region",
+  "id": "merrimack-valley",
+  "name": "Merrimack Valley Shows",
+  "path": "regions/merrimack-valley.ics",
+  "events": 25,
+  "parent": null
+ },
+ {
+  "kind": "city",
+  "id": "lowell",
+  "name": "Lowell Shows",
+  "path": "cities/lowell.ics",
+  "events": 25,
+  "parent": "merrimack-valley"
+ },
+ {
+  "kind": "venue",
+  "id": "taffeta",
+  "name": "Taffeta Music Hall",
+  "path": "venues/taffeta.ics",
+  "events": 25,
+  "parent": "lowell"
+ },
+ {
+  "kind": "venue",
+  "id": "thirsty-first",
+  "name": "Thirsty First",
+  "path": "venues/thirsty-first.ics",
+  "events": 0,
+  "parent": "lowell"
  }
 ]

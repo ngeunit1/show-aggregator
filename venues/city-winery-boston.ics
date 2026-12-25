@@ -2024,4 +2024,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://tickets.citywinery.com/event/shower-the-people-3d42f7
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nick Heyward
+DTSTART:20270314T003000Z
+DTEND:20270314T023000Z
+DTSTAMP:20261225T034417Z
+UID:city-winery-boston-s-6ad13008318424474ca60a7a@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:City Winery Boston presents: Nick Heyward Acoustic Road Trip o
+ n March 13th at 7:30pm. Experience the timeless melodies of British pop ic
+ on Nick Heyward when his Acoustic Road Trip arrives at City Winery Boston 
+ on March 13. Best known as the frontman and songwriter of Haircut 100\, He
+ yward helped create some of the early 1980s' most memorable pop songs\, in
+ cluding “Love Plus One\,” “Fantastic Day\,” and “Favourite Shirt
+ s (Boy Meets Girl).” The band's platinum-selling debut album\, Pelican W
+ est...\nDetails: https://tickets.citywinery.com/event/nick-heyward-d42elw
+LAST-MODIFIED:20261225T034417Z
+LOCATION:City Winery Boston\, 80 Beverly St\, Boston\, MA 02114
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tickets.citywinery.com/event/nick-heyward-d42elw
+END:VEVENT
 END:VCALENDAR

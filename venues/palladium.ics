@@ -1,0 +1,347 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows at The Palladium, 261 Main St, Worcester, MA 0
+ 1608.
+NAME:The Palladium
+X-WR-CALNAME:The Palladium
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/venues/palladium.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Supremacy (Hatebreed Tribute)
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-2009a3f077da157c@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/supremacy-hatebreed-tribute--217917
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/supremacy-hatebreed-tr
+ ibute--217917
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Broadway Rave: A Musical Theater Dance Party (18+)
+DTSTART:20261231T013000Z
+DTEND:20261231T033000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-579be1465e65f0d4@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/broadway-rave-a-musical-theater-dance-party-18--217243
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/broadway-rave-a-musica
+ l-theater-dance-party-18--217243
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rambudikon Presents: The First Mosh of the Year
+DTSTART:20270102T233000Z
+DTEND:20270103T013000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-f9a3729849567624@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/rambudikon-presents-the-first-mosh-of-the-year-218619
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/rambudikon-presents-th
+ e-first-mosh-of-the-year-218619
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blade Rave (21+)
+DTSTART:20270110T020000Z
+DTEND:20270110T040000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-6a3871317db77199@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $25\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/blade-rave-21--215523
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/blade-rave-21--215523
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papercut - A Tribute to Linkin Park
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-1fad2c7ff8078000@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/papercut-a-tribute-to-linkin-park-216160
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/papercut-a-tribute-to-
+ linkin-park-216160
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:First Day Back & Rainer Maria
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-c551bcf9c5b24a74@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $26\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/first-day-back-rainer-maria-215177
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/first-day-back-rainer-
+ maria-215177
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KUR
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-dfaef87527ccf77a@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/kur-214732
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/kur-214732
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2010's Rave: Worcester
+DTSTART:20270130T020000Z
+DTEND:20270130T040000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-cb5ff1f6b93f2ae8@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/2010-s-rave-worcester-218621
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/2010-s-rave-worcester-
+ 218621
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HEATED DANCE PARTY: The Ultimate Rivalry Night
+DTSTART:20270206T013000Z
+DTEND:20270206T033000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-6eb91b53e8dca864@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/heated-dance-party-the-ultimate-rivalry-night-215903
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/heated-dance-party-the
+ -ultimate-rivalry-night-215903
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MINI-SLAM: WINTER RUMBLE
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-29e290f7854a1996@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/mini-slam-winter-rumble-219418
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/mini-slam-winter-rumbl
+ e-219418
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:I Love R&B Party (21+)
+DTSTART:20270227T020000Z
+DTEND:20270227T040000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-544d187d594b81e0@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/i-love-r-b-party-21--214481
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/i-love-r-b-party-21--2
+ 14481
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber - Goodbye Across America 2027
+DTSTART:20270227T233000Z
+DTEND:20270228T013000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-c8754d96f1634565@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $22\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/chamber-goodbye-across-america-2027-218007
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/chamber-goodbye-across
+ -america-2027-218007
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rev3rent
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-4509ec09c34b6cae@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $22.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/rev3rent-216791
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/rev3rent-216791
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JILUKA
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-6a92223871be3720@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $27\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/jiluka-217941
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/jiluka-217941
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Capstan
+DTSTART:20270314T230000Z
+DTEND:20270315T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-1485f91f3baba8bb@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $25\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/capstan-214217
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/capstan-214217
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comehelpglo
+DTSTART:20270317T000000Z
+DTEND:20270317T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-704aca735db711cb@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $30\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/comehelpglo-214459
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/comehelpglo-214459
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ANGELMAKER
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-d2ecf723f9c4cc22@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $27.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/angelmaker-219257
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/angelmaker-219257
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boundaries - Yearning Headline Tour
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-38c914320b27a653@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $27.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/boundaries-yearning-headline-tour-214205
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/boundaries-yearning-he
+ adline-tour-214205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sevendust - 30 Years of Dust
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-7782a6f865ac925c@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $39.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/sevendust-30-years-of-dust-214983
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/sevendust-30-years-of-
+ dust-214983
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CARNIFEX - NORTH AMERICAN MISERY TOUR
+DTSTART:20270415T223000Z
+DTEND:20270416T003000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-86e9357de2e0980e@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $32\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/carnifex-north-american-misery-tour-218131
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/carnifex-north-america
+ n-misery-tour-218131
+END:VEVENT
+END:VCALENDAR

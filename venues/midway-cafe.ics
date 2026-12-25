@@ -184,17 +184,18 @@ BEGIN:VEVENT
 SUMMARY:Boymom
 DTSTART:20270102T023000Z
 DTEND:20270102T043000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2795-299809-5448d5938e01@sh
  ow-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
 DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
- e** Boy Mom https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cVU2 https:/
- /www.google.com/url?q=https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cV
- U2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaBy7Xvu\nDetails: h
- ttps://tockify.com/midwaycafejp/detail/2795/1798857000000
-LAST-MODIFIED:20261223T180927Z
+ e** Event page: partiful.com/e/7oc3LzmqcBx2qpEeB4H8 https://partiful.com/e
+ /7oc3LzmqcBx2qpEeB4H8 Boymom https://open.spotify.com/artist/32MHCLEeTkFaR
+ AIVs6cVU2 https://www.google.com/url?q=https://open.spotify.com/artist/32M
+ HCLEeTkFaRAIVs6cVU2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaB
+ y7Xvu\nDetails: https://tockify.com/midwaycafejp/detail/2795/1798857000000
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -243,21 +244,20 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2779/1798938000000
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
- !
+SUMMARY:Martin / Morell / Fredette with Satch Kerans + Saltclouds
 DTSTART:20270103T200000Z
 DTEND:20270103T220000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-299834-9f94ee84a32c@sh
  ow-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:MidwayMatinee
 CREATED:20261223T180927Z
 DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
  onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
- Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
- //tockify.com/midwaycafejp/detail/1474/1799006400000
-LAST-MODIFIED:20261223T180927Z
+ Xk_sY live at Midway Cafe!\nDetails: https://tockify.com/midwaycafejp/deta
+ il/1474/1799006400000
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -415,6 +415,29 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2782/1799542800000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Ruckus | Truancy | Irrational Apparatus
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2801-299935-c7e6772b37eb@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover **Cash only 
+ venue** The Ruckus https://www.facebook.com/TheRuckusCoverBand https://www
+ .google.com/url?q=https://www.facebook.com/TheRuckusCoverBand&sa=D&source=
+ calendar&usd=2&usg=AOvVaw0u_7nyNTXXHf0TY23Y1Se8 Truancy https://www.instag
+ ram.com/truancy_band_official/ https://www.google.com/url?q=https://www.in
+ stagram.com/truancy_band_official/&sa=D&source=calendar&usd=2&usg=AOvVaw2A
+ Eeg_Rt1qmdvfgYSjhEND Irrational Apparatus...\nDetails: https://tockify.com
+ /midwaycafejp/detail/2801/1799611200000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2801/1799611200000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:PUNK ROCKIN' AND PASTIE POPPIN' - Boston's Monthly Bad-ass Burlesq
  ue Punk Rock Dance Party!!!
 DTSTART:20270112T010000Z
@@ -545,6 +568,24 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2778/1800129600000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Loudlands presents: Green Line Affair | The PB&JS | boatshööz | 
+ Storage Rats
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2802-300024-80478504fd9a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 8:00pm Show at 8:30pm 21+ $15 cover **cash only venue
+ **\nDetails: https://tockify.com/midwaycafejp/detail/2802/1800147600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2802/1800147600000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sacrosanction | Skeleton Priest | Sweetheart | Ivory Farm | Sub J
 DTSTART:20270117T200000Z
 DTEND:20270117T220000Z
@@ -568,6 +609,28 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2769/1800216000000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Harbor Unknown | Abby Volta | more TBA
+DTSTART:20270119T003000Z
+DTEND:20270119T023000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2804-300053-7d6df6e3e8d9@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover **cash only venue
+ ** Abby Volta https://linktr.ee/AbbyVolta https://www.google.com/url?q=htt
+ ps://linktr.ee/AbbyVolta&sa=D&source=calendar&usd=2&usg=AOvVaw0bGevkK_zukw
+ RhkuXdMhXY Harbor Unknown www.instagram.com/harbor.unknown https://www.goo
+ gle.com/url?q=http://www.instagram.com/harbor.unknown&sa=D&source=calendar
+ &usd=2&usg=AOvVaw0Tptrhe7tBN29hwKVSPp_v\nDetails: https://tockify.com/midw
+ aycafejp/detail/2804/1800318600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2804/1800318600000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chamber: Goth & Industrial Night
 DTSTART:20270119T010000Z
 DTEND:20270119T030000Z
@@ -583,6 +646,23 @@ LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2494/1800320400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BUTCHLESQUE
+DTSTART:20270120T003000Z
+DTEND:20270120T023000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2803-300067-586b9dc89a22@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $15 cover **cash only venue
+ **\nDetails: https://tockify.com/midwaycafejp/detail/2803/1800405000000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2803/1800405000000
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lovewhip
@@ -755,6 +835,26 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/1415/1801265400000
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Surf Strider w/ Lucky Bastids
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2806-300212-70a765baa44a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
+ e** Surf Strider www.surfstridermusic.com https://www.google.com/url?q=htt
+ p://www.surfstridermusic.com&sa=D&source=calendar&usd=2&usg=AOvVaw1KKS1frY
+ Qe2qwxvsnAVbAL Lucky Bastids https://luckybastids.com...\nDetails: https:/
+ /tockify.com/midwaycafejp/detail/2806/1801276200000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2806/1801276200000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Racoon Road | Dalton Moon | Sofia Devitt | Maya Ghose
 DTSTART:20270130T200000Z
 DTEND:20270130T220000Z
@@ -858,6 +958,29 @@ LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/991/1801870200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chandler Travis Philharmonic
+DTSTART:20270206T210000Z
+DTEND:20270206T230000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2807-300324-713e40fd5f46@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 4:00pm Show at 4:30pm ALL AGES $15 cover **cash only 
+ venue** Chandler Travis Philharmonic www.chandlertravis.com http://www.cha
+ ndlertravis.com/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETF4aE5JRW90QTFWTE9t
+ TVFvc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4A74Otkl1L06EweLJ0RhRN5zCBBb6
+ fi84831LkgW2iZ_JLeSYn_EHO2lv87_aem_yqk5nALU7iH-GUbsgbjPRQ Event page: www.
+ facebook.com/events/1480945506946168 https://www.facebook.com/events/14809
+ 45506946168\nDetails: https://tockify.com/midwaycafejp/detail/2807/1801947
+ 600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2807/1801947600000
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
@@ -1634,5 +1757,26 @@ LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2494/1808179200000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour / The Reckoning Crew
+DTSTART:20270423T223000Z
+DTEND:20270424T003000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2596-301419-8dc48eb26507@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** Grateful Dead music & more performed by The Reckoning Crew! https://w
+ ww.facebook.com/TheReckoningCrewGD https://www.google.com/url?q=https://ww
+ w.facebook.com/TheReckoningCrewGD&sa=D&source=calendar&usd=2&usg=AOvVaw3CO
+ H8sKE4JlxFCMkdT0ljT\nDetails: https://tockify.com/midwaycafejp/detail/2596
+ /1808519400000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2596/1808519400000
 END:VEVENT
 END:VCALENDAR

@@ -339,16 +339,17 @@ BEGIN:VEVENT
 SUMMARY:Ring in the New Year with Jackiem Joyner @ Scullers Jazz Club
 DTSTART:20270101T013000Z
 DTEND:20270101T033000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-e9e25a21c4ee7c6a@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nSaxophonist Jackiem Joyner and his band. New Y
- ear's Eve Ultimate Packages include dinner and a breakfast\, and range fro
- m $649 to $799 per couple.\nTickets: https://www.ticketweb.com/search?q=ja
- ckiem+joyner+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Ultimate Package $649 to $799 per couple\; ticket-only 
+ price not stated\nAges: All Ages\nSaxophonist Jackiem Joyner and his band 
+ play New Year's Eve. Ultimate Packages include dinner\, a toast and a hote
+ l suite.\nTickets: https://www.ticketweb.com/search?q=jackiem+joyner+scull
+ ers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -403,16 +404,17 @@ BEGIN:VEVENT
 SUMMARY:Ring in the New Year with Jackiem Joyner @ Scullers Jazz Club
 DTSTART:20270101T040000Z
 DTEND:20270101T060000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-d0ee7ed7d8228d8d@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nSaxophonist Jackiem Joyner and his band. New Y
- ear's Eve Ultimate Packages include dinner and a breakfast\, and range fro
- m $649 to $799 per couple.\nTickets: https://www.ticketweb.com/search?q=ja
- ckiem+joyner+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Price: Ultimate Package $649 to $799 per couple\; ticket-only 
+ price not stated\nAges: All Ages\nSaxophonist Jackiem Joyner and his band 
+ play New Year's Eve. Ultimate Packages include dinner\, a toast and a hote
+ l suite.\nTickets: https://www.ticketweb.com/search?q=jackiem+joyner+scull
+ ers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -465,17 +467,18 @@ BEGIN:VEVENT
 SUMMARY:Boymom @ Midway Cafe
 DTSTART:20270102T023000Z
 DTEND:20270102T043000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2795-299809-5448d5938e01@sh
  ow-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CREATED:20261223T180927Z
 DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
- e** Boy Mom https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cVU2 https:/
- /www.google.com/url?q=https://open.spotify.com/artist/32MHCLEeTkFaRAIVs6cV
- U2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaBy7Xvu\nDetails: h
- ttps://tockify.com/midwaycafejp/detail/2795/1798857000000
-LAST-MODIFIED:20261223T180927Z
+ e** Event page: partiful.com/e/7oc3LzmqcBx2qpEeB4H8 https://partiful.com/e
+ /7oc3LzmqcBx2qpEeB4H8 Boymom https://open.spotify.com/artist/32MHCLEeTkFaR
+ AIVs6cVU2 https://www.google.com/url?q=https://open.spotify.com/artist/32M
+ HCLEeTkFaRAIVs6cVU2&sa=D&source=calendar&usd=2&usg=AOvVaw1RUO_Z1DXLr6jHNaB
+ y7Xvu\nDetails: https://tockify.com/midwaycafejp/detail/2795/1798857000000
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -548,21 +551,21 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/2779/1798938000000
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Martin / Morell / Fredette (monthly residency) with special guests
- ! @ Midway Cafe
+SUMMARY:Martin / Morell / Fredette with Satch Kerans + Saltclouds @ Midway
+  Cafe
 DTSTART:20270103T200000Z
 DTEND:20270103T220000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-1474-299834-9f94ee84a32c@sh
  ow-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:MidwayMatinee
 CREATED:20261223T180927Z
 DESCRIPTION:Doors at 3 pm | All Ages | $10 cover Every 1st Sunday of the m
  onth see Martin / Morell / Fredette https://www.youtube.com/watch?v=UEKbCF
- Xk_sY live at Midway Cafe! Special guests this month: TBA\nDetails: https:
- //tockify.com/midwaycafejp/detail/1474/1799006400000
-LAST-MODIFIED:20261223T180927Z
+ Xk_sY live at Midway Cafe!\nDetails: https://tockify.com/midwaycafejp/deta
+ il/1474/1799006400000
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1006,6 +1009,29 @@ TRANSP:TRANSPARENT
 URL:https://www.ticketweb.com/search?q=KENNY+GARRETT+SCULLERS
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Ruckus | Truancy | Irrational Apparatus @ Midway Cafe
+DTSTART:20270110T200000Z
+DTEND:20270110T220000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2801-299935-c7e6772b37eb@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 3:00pm Show at 3:30pm ALL AGES $10 cover **Cash only 
+ venue** The Ruckus https://www.facebook.com/TheRuckusCoverBand https://www
+ .google.com/url?q=https://www.facebook.com/TheRuckusCoverBand&sa=D&source=
+ calendar&usd=2&usg=AOvVaw0u_7nyNTXXHf0TY23Y1Se8 Truancy https://www.instag
+ ram.com/truancy_band_official/ https://www.google.com/url?q=https://www.in
+ stagram.com/truancy_band_official/&sa=D&source=calendar&usd=2&usg=AOvVaw2A
+ Eeg_Rt1qmdvfgYSjhEND Irrational Apparatus...\nDetails: https://tockify.com
+ /midwaycafejp/detail/2801/1799611200000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2801/1799611200000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Starman: The Bowie Tribute @ City Winery Boston
 DTSTART:20270111T003000Z
 DTEND:20270111T023000Z
@@ -1316,16 +1342,15 @@ BEGIN:VEVENT
 SUMMARY:Judy Carmichael @ Scullers Jazz Club
 DTSTART:20270117T000000Z
 DTEND:20270117T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-0b9c0d64116902fa@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Price: $35 - $50\nAges: All Ages\nGrammy-nominated pianist and
-  vocalist interpreting stride and swing piano. No refunds.\nTickets: https
- ://www.ticketweb.com/event/judy-carmichael-scullers-jazz-club-tickets/1441
- 8874
-LAST-MODIFIED:20261223T180927Z
+  vocalist playing stride and swing piano.\nTickets: https://www.ticketweb.
+ com/event/judy-carmichael-scullers-jazz-club-tickets/14418874
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1399,6 +1424,24 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4J
  Gkd357Wz&venueid=KovZpapwne
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Loudlands presents: Green Line Affair | The PB&JS | boatshööz | 
+ Storage Rats @ Midway Cafe
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2802-300024-80478504fd9a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 8:00pm Show at 8:30pm 21+ $15 cover **cash only venue
+ **\nDetails: https://tockify.com/midwaycafejp/detail/2802/1800147600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2802/1800147600000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sacrosanction | Skeleton Priest | Sweetheart | Ivory Farm | Sub J 
  @ Midway Cafe
 DTSTART:20270117T200000Z
@@ -1463,6 +1506,28 @@ TRANSP:TRANSPARENT
 URL:https://tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Harbor Unknown | Abby Volta | more TBA @ Midway Cafe
+DTSTART:20270119T003000Z
+DTEND:20270119T023000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2804-300053-7d6df6e3e8d9@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $10 cover **cash only venue
+ ** Abby Volta https://linktr.ee/AbbyVolta https://www.google.com/url?q=htt
+ ps://linktr.ee/AbbyVolta&sa=D&source=calendar&usd=2&usg=AOvVaw0bGevkK_zukw
+ RhkuXdMhXY Harbor Unknown www.instagram.com/harbor.unknown https://www.goo
+ gle.com/url?q=http://www.instagram.com/harbor.unknown&sa=D&source=calendar
+ &usd=2&usg=AOvVaw0Tptrhe7tBN29hwKVSPp_v\nDetails: https://tockify.com/midw
+ aycafejp/detail/2804/1800318600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2804/1800318600000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chamber: Goth & Industrial Night @ Midway Cafe
 DTSTART:20270119T010000Z
 DTEND:20270119T030000Z
@@ -1502,6 +1567,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to
  -paul-simon-57fcwz
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BUTCHLESQUE @ Midway Cafe
+DTSTART:20270120T003000Z
+DTEND:20270120T023000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2803-300067-586b9dc89a22@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 7:30pm Show at 8:00pm 21+ $15 cover **cash only venue
+ **\nDetails: https://tockify.com/midwaycafejp/detail/2803/1800405000000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2803/1800405000000
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Burns Distilled: A Scottish Supper Like No Other @ City Winery Bos
@@ -2106,6 +2188,26 @@ URL:https://tickets.citywinery.com/event/knorrwood-presents-over-the-hills
  -far-away-bawndm
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Surf Strider w/ Lucky Bastids @ Midway Cafe
+DTSTART:20270130T023000Z
+DTEND:20270130T043000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2806-300212-70a765baa44a@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 9:30pm Show at 10:15pm 21+ $10 cover **cash only venu
+ e** Surf Strider www.surfstridermusic.com https://www.google.com/url?q=htt
+ p://www.surfstridermusic.com&sa=D&source=calendar&usd=2&usg=AOvVaw1KKS1frY
+ Qe2qwxvsnAVbAL Lucky Bastids https://luckybastids.com...\nDetails: https:/
+ /tockify.com/midwaycafejp/detail/2806/1801276200000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2806/1801276200000
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Racoon Road | Dalton Moon | Sofia Devitt | Maya Ghose @ Midway Caf
  e
 DTSTART:20270130T200000Z
@@ -2133,15 +2235,15 @@ BEGIN:VEVENT
 SUMMARY:Knickerbocker All-Stars @ Scullers Jazz Club
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-c69187a54ea564f4@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:A nine-piece ensemble playing blues\, jump blues and soul\, wi
- th Grammy and Blues Music Award nominees.\nTickets: https://www.ticketweb.
- com/event/the-knickerbocker-all-stars-scullers-jazz-club-tickets/15092873
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:A nine-piece ensemble playing blues\, jump blues and soul trib
+ utes to American roots music.\nTickets: https://www.ticketweb.com/event/th
+ e-knickerbocker-all-stars-scullers-jazz-club-tickets/15092873
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2468,20 +2570,20 @@ TRANSP:TRANSPARENT
 URL:https://tockify.com/midwaycafejp/detail/991/1801870200000
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MADRI GRAS with the REVOLUTIONARY SNAKE ENSEMBLE & Special Guests 
+SUMMARY:Madri Gras with the Revolutionary Snake Ensemble & Special Guests 
  Henri Smith and Frank London @ Scullers Jazz Club
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-35e631085690fbfe@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ken Field's New Orleans-style brass band fusing second line\, 
- funk and jazz\, with vocalist Henri Smith and trumpeter Frank London.\nTic
- kets: https://www.ticketweb.com/event/revolutionary-snake-ensembles-mardi-
- gras-scullers-jazz-club-tickets/15118003
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ken Field's Revolutionary Snake Ensemble\, with guests Henri S
+ mith and Frank London\, celebrates Mardi Gras.\nTickets: https://www.ticke
+ tweb.com/event/revolutionary-snake-ensembles-mardi-gras-scullers-jazz-club
+ -tickets/15118003
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -2589,6 +2691,29 @@ LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.ticketweb.com/search?q=GOLDINGS+SCULLERS
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chandler Travis Philharmonic @ Midway Cafe
+DTSTART:20270206T210000Z
+DTEND:20270206T230000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2807-300324-713e40fd5f46@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 4:00pm Show at 4:30pm ALL AGES $15 cover **cash only 
+ venue** Chandler Travis Philharmonic www.chandlertravis.com http://www.cha
+ ndlertravis.com/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETF4aE5JRW90QTFWTE9t
+ TVFvc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH4A74Otkl1L06EweLJ0RhRN5zCBBb6
+ fi84831LkgW2iZ_JLeSYn_EHO2lv87_aem_yqk5nALU7iH-GUbsgbjPRQ Event page: www.
+ facebook.com/events/1480945506946168 https://www.facebook.com/events/14809
+ 45506946168\nDetails: https://tockify.com/midwaycafejp/detail/2807/1801947
+ 600000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2807/1801947600000
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dustin Lowman & His Back Pages @ City Winery Boston
@@ -3080,6 +3205,24 @@ URL:https://tickets.citywinery.com/event/improv-asylum-presents-braunch-ul
  e1xc
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Soul & R&B Valentine Love Show @ Scullers Jazz Club
+DTSTART:20270214T000000Z
+DTEND:20270214T020000Z
+DTSTAMP:20261225T034417Z
+UID:scullers-h-57c9e400b6b4f298@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Ages: All Ages\nJohn Lamkin III and his band perform soul and 
+ R&B love songs.\nTickets: https://www.ticketweb.com/search?q=r%26B+love+sh
+ ow+scullers
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=r%26B+love+show+scullers
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:City Winery presents: Jon Bryant: The Harbour Tour @ City Winery B
  oston
 DTSTART:20270214T003000Z
@@ -3166,6 +3309,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfz
  GkduDv8M&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Soul & R&B Valentine Love Show @ Scullers Jazz Club
+DTSTART:20270214T020000Z
+DTEND:20270214T040000Z
+DTSTAMP:20261225T034417Z
+UID:scullers-h-f96aaffda453a974@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Ages: All Ages\nJohn Lamkin III and his band perform soul and 
+ R&B love songs.\nTickets: https://www.ticketweb.com/search?q=r%26B+love+sh
+ ow+scullers
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/search?q=r%26B+love+show+scullers
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Asaf Avidan @ Brighton Music Hall
@@ -3332,16 +3493,15 @@ BEGIN:VEVENT
 SUMMARY:Emmaline - Be My Valentine Tour @ Scullers Jazz Club
 DTSTART:20270220T000000Z
 DTEND:20270220T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-e15dee1fedf4ec74@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline's romantic show wit
- h original love songs and Sinatra classics from her album Sinatra\, My Swe
- etheart. Dinner packages are non-refundable.\nTickets: https://www.ticketw
- eb.com/search?q=emmaline+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline performs love songs
+  and Sinatra covers.\nTickets: https://www.ticketweb.com/search?q=emmaline
+ +scullers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3373,16 +3533,15 @@ BEGIN:VEVENT
 SUMMARY:Emmaline - Be My Valentine Tour @ Scullers Jazz Club
 DTSTART:20270220T020000Z
 DTEND:20270220T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-aefa271c7f61d910@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline's romantic show wit
- h original love songs and Sinatra classics from her album Sinatra\, My Swe
- etheart. Dinner packages are non-refundable.\nTickets: https://www.ticketw
- eb.com/search?q=emmaline+scullers
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nJazz-pop vocalist Emmaline performs love songs
+  and Sinatra covers.\nTickets: https://www.ticketweb.com/search?q=emmaline
+ +scullers
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -3747,15 +3906,15 @@ SUMMARY:Ben Wolfe Trio feat Orrin Evans and Aaron Kimmel @ Scullers Jazz C
  lub
 DTSTART:20270227T000000Z
 DTEND:20270227T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-ff37a3aea97756f8@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Ages: All Ages\nBassist and composer Ben Wolfe leads the trio
- \, with guests Orrin Evans and Aaron Kimmel.\nTickets: https://www.ticketw
- eb.com/event/ben-wolfe-trio-scullers-jazz-club-tickets/15138753
-LAST-MODIFIED:20261223T180927Z
+DESCRIPTION:Ages: All Ages\nBassist and bandleader Ben Wolfe leads his tri
+ o with guests Orrin Evans and Aaron Kimmel.\nTickets: https://www.ticketwe
+ b.com/event/ben-wolfe-trio-scullers-jazz-club-tickets/15138753
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4725,14 +4884,14 @@ SUMMARY:A Tribute to the Queen of Soul - Aretha Franklin @ Scullers Jazz C
  lub
 DTSTART:20270313T000000Z
 DTEND:20270313T020000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-3a99adee46b1cb17@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Karen Linette performs Aretha Franklin's greatest hits\, prese
- nted with Lamkin3 Entertainment as a Women's History Month event.
-LAST-MODIFIED:20261223T180927Z
+ nted with Lamkin3 Entertainment for Women's History Month.
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -4783,17 +4942,39 @@ SUMMARY:A Tribute to the Queen of Soul - Aretha Franklin @ Scullers Jazz C
  lub
 DTSTART:20270313T020000Z
 DTEND:20270313T040000Z
-DTSTAMP:20261223T180927Z
+DTSTAMP:20261225T034417Z
 UID:scullers-h-ea0a72679f04ae0d@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T180927Z
 DESCRIPTION:Karen Linette performs Aretha Franklin's greatest hits\, prese
- nted with Lamkin3 Entertainment as a Women's History Month event.
-LAST-MODIFIED:20261223T180927Z
+ nted with Lamkin3 Entertainment for Women's History Month.
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Scullers Jazz Club\, 400 Soldiers Field Rd\, Boston\, MA 02134
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nick Heyward @ City Winery Boston
+DTSTART:20270314T003000Z
+DTEND:20270314T023000Z
+DTSTAMP:20261225T034417Z
+UID:city-winery-boston-s-6ad13008318424474ca60a7a@show-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:City Winery Boston presents: Nick Heyward Acoustic Road Trip o
+ n March 13th at 7:30pm. Experience the timeless melodies of British pop ic
+ on Nick Heyward when his Acoustic Road Trip arrives at City Winery Boston 
+ on March 13. Best known as the frontman and songwriter of Haircut 100\, He
+ yward helped create some of the early 1980s' most memorable pop songs\, in
+ cluding “Love Plus One\,” “Fantastic Day\,” and “Favourite Shirt
+ s (Boy Meets Girl).” The band's platinum-selling debut album\, Pelican W
+ est...\nDetails: https://tickets.citywinery.com/event/nick-heyward-d42elw
+LAST-MODIFIED:20261225T034417Z
+LOCATION:City Winery Boston\, 80 Beverly St\, Boston\, MA 02114
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tickets.citywinery.com/event/nick-heyward-d42elw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winona Fighter Is Brutal & Extremely Underrated...the Tour @ Parad
@@ -5943,5 +6124,66 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
  kS-PxMM&venueid=KovZpZA11JtA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hippie Hour / The Reckoning Crew @ Midway Cafe
+DTSTART:20270423T223000Z
+DTEND:20270424T003000Z
+DTSTAMP:20261225T034417Z
+UID:midway-cafe-s-TKF-59165d42df82fe3eeae45e8e-2596-301419-8dc48eb26507@sh
+ ow-aggregator
+SEQUENCE:0
+CREATED:20261225T034417Z
+DESCRIPTION:Doors at 6:30 pm Show at 7:00 pm 21+ $10 cover **cash only ven
+ ue** Grateful Dead music & more performed by The Reckoning Crew! https://w
+ ww.facebook.com/TheReckoningCrewGD https://www.google.com/url?q=https://ww
+ w.facebook.com/TheReckoningCrewGD&sa=D&source=calendar&usd=2&usg=AOvVaw3CO
+ H8sKE4JlxFCMkdT0ljT\nDetails: https://tockify.com/midwaycafejp/detail/2596
+ /1808519400000
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Midway Cafe\, 3496 Washington St\, Jamaica Plain\, MA 02130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://tockify.com/midwaycafejp/detail/2596/1808519400000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jacob Banks @ Brighton Music Hall
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:brighton-music-hall-h-42fa37ad9e46cee5@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages\nTickets: https://www.ticketmas
+ ter.com/jacob-banks-boston-massachusetts-04-23-2027/event/0100657BD05C09EA
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 177Z_9GkR89ZEn&venueid=KovZpapwne
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Brighton Music Hall\, 158 Brighton Ave\, Allston\, MA 02134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_9G
+ kR89ZEn&venueid=KovZpapwne
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chasing Abbey (18+) @ Paradise Rock Club
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:paradise-rock-club-h-69fb8f8f5b5e4359@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/chasing-abbey-18-boston-massachusetts-04-23-2027/event/0100652AF3C0B9E9
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 177Z_3GklSY5Et&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ klSY5Et&venueid=KovZpZA11JtA
 END:VEVENT
 END:VCALENDAR

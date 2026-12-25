@@ -855,4 +855,24 @@ TRANSP:TRANSPARENT
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pG
  kS-PxMM&venueid=KovZpZA11JtA
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chasing Abbey (18+)
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:paradise-rock-club-h-69fb8f8f5b5e4359@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T034417Z
+DESCRIPTION:Doors: 7:00 PM\nAges: 18+\nTickets: https://www.ticketmaster.c
+ om/chasing-abbey-18-boston-massachusetts-04-23-2027/event/0100652AF3C0B9E9
+ \nDetails: https://crossroadspresents.com/pages/more-info-event?eventid=vv
+ 177Z_3GklSY5Et&venueid=KovZpZA11JtA
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Paradise Rock Club\, 967 Commonwealth Ave\, Boston\, MA 02215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3G
+ klSY5Et&venueid=KovZpZA11JtA
+END:VEVENT
 END:VCALENDAR

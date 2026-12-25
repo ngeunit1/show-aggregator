@@ -1,0 +1,1011 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-aggregator//Venue Shows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Upcoming shows in Worcester.
+NAME:Worcester Shows
+X-WR-CALNAME:Worcester Shows
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+URL:https://ngeunit1.github.io/show-aggregator/cities/worcester.ics
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+SUMMARY:Beyond Wrestling @ Ralph's Rock Diner
+DTSTART:20261225T020000Z
+DTEND:20261225T040000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-0176b2037812b9c1@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Clock Out / New Death / Burn Kit / Low Tide / Run Up @ Ralph's Roc
+ k Diner
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-3528474da4c71610@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Supremacy (Hatebreed Tribute) @ The Palladium
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-2009a3f077da157c@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/supremacy-hatebreed-tribute--217917
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/supremacy-hatebreed-tr
+ ibute--217917
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Broadway Rave: A Musical Theater Dance Party (18+) @ The Palladium
+DTSTART:20261231T013000Z
+DTEND:20261231T033000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-579be1465e65f0d4@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/broadway-rave-a-musical-theater-dance-party-18--217243
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/broadway-rave-a-musica
+ l-theater-dance-party-18--217243
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Emo Night Worcester Presents: New Years E(ve)MO @ Off the Rails
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-f33c29e78927e963@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $30.50\nTickets: https://www.ticketweb.com/event/e
+ mo-night-worcester-presents-new-off-the-rails-music-venue-tickets/14364094
+ ?pl=offtherails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/emo-night-worcester-presents-new-off-t
+ he-rails-music-venue-tickets/14364094?pl=offtherails
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Years Eve Goblin Ball @ Ralph's Rock Diner
+DTSTART:20270101T010000Z
+DTEND:20270101T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-ee31ffb6427675cf@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Big Jon Short @ Off the Rails
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-75074078888dc8a3@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rambudikon Presents: The First Mosh of the Year @ The Palladium
+DTSTART:20270102T233000Z
+DTEND:20270103T013000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-f9a3729849567624@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/rambudikon-presents-the-first-mosh-of-the-year-218619
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/rambudikon-presents-th
+ e-first-mosh-of-the-year-218619
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mutant / Maidenhead / Phantasm / Salems Blade @ Ralph's Rock Diner
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-164111f41ab7c7e6@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Calabrese @ Off the Rails
+DTSTART:20270107T220000Z
+DTEND:20270108T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-e79653279380f8db@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Line Dancing with Michelle Wright @ Off the Rails
+DTSTART:20270107T233000Z
+DTEND:20270108T013000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-a56cc475e74738fe@show-aggregator
+SEQUENCE:1
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Acoustic Night: Ava Libutti / Joe Zebian @ Ralph's Rock Diner
+DTSTART:20270108T013000Z
+DTEND:20270108T033000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-4ab6223e7c1ff34e@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: Free\nRoom: Side bar
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chris Houston @ Off the Rails
+DTSTART:20270108T220000Z
+DTEND:20270109T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-b85182b443467898@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Honky Tonk Night with Pop Rodeo @ Off the Rails
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-cccde2e07e91fead@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mailman Dan / Jake K. And The Royal Mess / Merry Brigade / Vile Im
+ pulse @ Ralph's Rock Diner
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-c23e48a4929b85ff@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bryant Murphy @ Off the Rails
+DTSTART:20270109T220000Z
+DTEND:20270110T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-80b8340bf68e33c6@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Line Dancing with Michelle Wright @ Off the Rails
+DTSTART:20270109T233000Z
+DTEND:20270110T013000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-8575d4dd933def34@show-aggregator
+SEQUENCE:1
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mötley Kills / Prince of Darkness @ Ralph's Rock Diner
+DTSTART:20270110T010000Z
+DTEND:20270110T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-615609e26f2cacd8@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10\nMötley Kills is a Mötley Crüe tribute\; Prince 
+ of Darkness is an Ozzy tribute.
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blade Rave (21+) @ The Palladium
+DTSTART:20270110T020000Z
+DTEND:20270110T040000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-6a3871317db77199@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $25\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/blade-rave-21--215523
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/blade-rave-21--215523
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bob Moon @ Off the Rails
+DTSTART:20270114T220000Z
+DTEND:20270115T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-5361d6e6d6d04908@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Line Dancing with Michelle Wright @ Off the Rails
+DTSTART:20270114T233000Z
+DTEND:20270115T013000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-577bbc79a9efd80d@show-aggregator
+SEQUENCE:1
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dalton Moon / Violett / Worry Lines / Voracious Heart @ Ralph's Ro
+ ck Diner
+DTSTART:20270115T013000Z
+DTEND:20270115T033000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-2fe6b147375cd5c3@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: Free\nRoom: Side bar
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Peter Lesperance @ Off the Rails
+DTSTART:20270115T220000Z
+DTEND:20270116T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-9bf18d7ef897c829@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papercut - A Tribute to Linkin Park @ The Palladium
+DTSTART:20270116T000000Z
+DTEND:20270116T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-1fad2c7ff8078000@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/papercut-a-tribute-to-linkin-park-216160
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/papercut-a-tribute-to-
+ linkin-park-216160
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No More Almost @ Off the Rails
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-4eb0b9764bee7922@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $20.20\nWith Opening Night and Jay Sully.\nTickets
+ : https://www.ticketweb.com/event/no-more-almost-with-opening-off-the-rail
+ s-music-venue-tickets/15067523?pl=offtherails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/no-more-almost-with-opening-off-the-ra
+ ils-music-venue-tickets/15067523?pl=offtherails
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Entropy / Crocotta / Done / The Body Keeps Score @ Ralph's Rock Di
+ ner
+DTSTART:20270116T010000Z
+DTEND:20270116T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-13d69132ecae75ff@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $25
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Alex Calabrese @ Off the Rails
+DTSTART:20270116T220000Z
+DTEND:20270117T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-fde9b90fb5406904@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Line Dancing with Michelle Wright @ Off the Rails
+DTSTART:20270116T233000Z
+DTEND:20270117T013000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-9b75a560064e727e@show-aggregator
+SEQUENCE:1
+CATEGORIES:dance_party
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Among Ghosts / Spywood / Fall of Atlantis / Degenerate @ Ralph's R
+ ock Diner
+DTSTART:20270117T010000Z
+DTEND:20270117T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-b3a6711cfc7517cb@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:First Day Back & Rainer Maria @ The Palladium
+DTSTART:20270120T010000Z
+DTEND:20270120T030000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-c551bcf9c5b24a74@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $26\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/first-day-back-rainer-maria-215177
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/first-day-back-rainer-
+ maria-215177
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jake Hunsinger @ Off the Rails
+DTSTART:20270121T220000Z
+DTEND:20270122T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-29db11d657ac045f@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harley’s Funhouse @ Ralph's Rock Diner
+DTSTART:20270122T020000Z
+DTEND:20270122T040000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-becb61d5b90a9e5d@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daniel Gay @ Off the Rails
+DTSTART:20270122T220000Z
+DTEND:20270123T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-86de483a5035699a@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Honky Tonk Night with Chris Gendron @ Off the Rails
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-5761411117d5e04b@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Doors: 7:00 PM\nAges: All ages
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:KUR @ The Palladium
+DTSTART:20270123T010000Z
+DTEND:20270123T030000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-dfaef87527ccf77a@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/kur-214732
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/kur-214732
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Zajac Brothers Band / Nolan Leite Trio @ Ralph's Rock Diner
+DTSTART:20270123T013000Z
+DTEND:20270123T033000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-085b6bf244d6b279@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Peter Lesperance @ Off the Rails
+DTSTART:20270123T220000Z
+DTEND:20270124T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-70c10460fa66c2b6@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Pike presents: Saving Abel @ Off the Rails
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-723854dff336a28c@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $43.89\nTickets: https://www.ticketweb.com/event/t
+ he-pike-presents-saving-abel-off-the-rails-music-venue-tickets/15053003?pl
+ =offtherails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/the-pike-presents-saving-abel-off-the-
+ rails-music-venue-tickets/15053003?pl=offtherails
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bitchin Hour: All Vinyl Rock N Roll & Heavy Metal @ Ralph's Rock D
+ iner
+DTSTART:20270124T020000Z
+DTEND:20270124T040000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-7c40366f275c1b20@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cam Norris @ Off the Rails
+DTSTART:20270128T220000Z
+DTEND:20270129T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-276a7e51535cd319@show-aggregator
+SEQUENCE:1
+CATEGORIES:comedy
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Megalomaniacs / Robert Bushinsky / Spectre of Desire / Rukkus @ Ra
+ lph's Rock Diner
+DTSTART:20270129T010000Z
+DTEND:20270129T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-8e32328c1178e652@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $10
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cam Norris @ Off the Rails
+DTSTART:20270129T220000Z
+DTEND:20270130T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-f7c70e2089a79216@show-aggregator
+SEQUENCE:1
+CATEGORIES:comedy
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Big Bad Bollocks / Reverend Dan & The Dirty Catechism / The Winter
+  Brave @ Ralph's Rock Diner
+DTSTART:20270130T010000Z
+DTEND:20270130T030000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-02cd887cdcdd3762@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2010's Rave: Worcester @ The Palladium
+DTSTART:20270130T020000Z
+DTEND:20270130T040000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-cb5ff1f6b93f2ae8@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/2010-s-rave-worcester-218621
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/2010-s-rave-worcester-
+ 218621
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jake Hunsinger @ Off the Rails
+DTSTART:20270130T220000Z
+DTEND:20270131T000000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-c535cbb7f018e3ca@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Ages: All ages\nRoom: Listening Room
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Sheila Divine / Cameron Keiber and Cultured Creeps / Dalton Mo
+ on @ Ralph's Rock Diner
+DTSTART:20270131T013000Z
+DTEND:20270131T033000Z
+DTSTAMP:20261225T012021Z
+UID:ralphs-rock-diner-h-3f8a07814c71d314@show-aggregator
+SEQUENCE:0
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15
+LAST-MODIFIED:20261225T012021Z
+LOCATION:Ralph's Rock Diner\, 148 Grove St\, Worcester\, MA 01605
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DIAMANTE (Supernova Tour) @ Off the Rails
+DTSTART:20270206T010000Z
+DTEND:20270206T030000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-ea772988462b94ac@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $32.56\nTickets: https://www.ticketweb.com/event/d
+ iamante-supernova-tour-off-the-rails-music-venue-tickets/14452424?pl=offth
+ erails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/diamante-supernova-tour-off-the-rails-
+ music-venue-tickets/14452424?pl=offtherails
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HEATED DANCE PARTY: The Ultimate Rivalry Night @ The Palladium
+DTSTART:20270206T013000Z
+DTEND:20270206T033000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-6eb91b53e8dca864@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/heated-dance-party-the-ultimate-rivalry-night-215903
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/heated-dance-party-the
+ -ultimate-rivalry-night-215903
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MINI-SLAM: WINTER RUMBLE @ The Palladium
+DTSTART:20270207T010000Z
+DTEND:20270207T030000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-29e290f7854a1996@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $20\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/mini-slam-winter-rumble-219418
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/mini-slam-winter-rumbl
+ e-219418
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:I Love R&B Party (21+) @ The Palladium
+DTSTART:20270227T020000Z
+DTEND:20270227T040000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-544d187d594b81e0@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $15\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/i-love-r-b-party-21--214481
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/i-love-r-b-party-21--2
+ 14481
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber - Goodbye Across America 2027 @ The Palladium
+DTSTART:20270227T233000Z
+DTEND:20270228T013000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-c8754d96f1634565@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $22\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/chamber-goodbye-across-america-2027-218007
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/chamber-goodbye-across
+ -america-2027-218007
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rev3rent @ The Palladium
+DTSTART:20270313T000000Z
+DTEND:20270313T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-4509ec09c34b6cae@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $22.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/rev3rent-216791
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/rev3rent-216791
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JILUKA @ The Palladium
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-6a92223871be3720@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $27\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/jiluka-217941
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/jiluka-217941
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Capstan @ The Palladium
+DTSTART:20270314T230000Z
+DTEND:20270315T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-1485f91f3baba8bb@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $25\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/capstan-214217
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/capstan-214217
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Comehelpglo @ The Palladium
+DTSTART:20270317T000000Z
+DTEND:20270317T020000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-704aca735db711cb@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $30\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/comehelpglo-214459
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/comehelpglo-214459
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Struggle Jennings @ Off the Rails
+DTSTART:20270321T000000Z
+DTEND:20270321T020000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-a28609a5a1abc738@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $25\nAges: All ages\nTickets: https://www.ticketwe
+ b.com/event/struggle-jennings-off-the-rails-music-venue-tickets/14272954?p
+ l=offtherails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/struggle-jennings-off-the-rails-music-
+ venue-tickets/14272954?pl=offtherails
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ANGELMAKER @ The Palladium
+DTSTART:20270324T230000Z
+DTEND:20270325T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-d2ecf723f9c4cc22@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $27.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/angelmaker-219257
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/angelmaker-219257
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boundaries - Yearning Headline Tour @ The Palladium
+DTSTART:20270327T230000Z
+DTEND:20270328T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-38c914320b27a653@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $27.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/boundaries-yearning-headline-tour-214205
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/boundaries-yearning-he
+ adline-tour-214205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sevendust - 30 Years of Dust @ The Palladium
+DTSTART:20270407T230000Z
+DTEND:20270408T010000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-7782a6f865ac925c@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $39.50\nTickets: https://www.tixr.com/groups/thepalladi
+ um/events/sevendust-30-years-of-dust-214983
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/sevendust-30-years-of-
+ dust-214983
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CARNIFEX - NORTH AMERICAN MISERY TOUR @ The Palladium
+DTSTART:20270415T223000Z
+DTEND:20270416T003000Z
+DTSTAMP:20261225T012021Z
+UID:palladium-h-86e9357de2e0980e@show-aggregator
+SEQUENCE:0
+CREATED:20261225T012021Z
+DESCRIPTION:Price: $32\nTickets: https://www.tixr.com/groups/thepalladium/
+ events/carnifex-north-american-misery-tour-218131
+LAST-MODIFIED:20261225T012021Z
+LOCATION:The Palladium\, 261 Main St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tixr.com/groups/thepalladium/events/carnifex-north-america
+ n-misery-tour-218131
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:98.9 Nash Icon presents: Luke Combs UK @ Off the Rails
+DTSTART:20270419T000000Z
+DTEND:20270419T020000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-63f7ea55a5c5fbae@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $32.56\nSupported by Low Water.\nTickets: https://
+ www.ticketweb.com/event/989-nash-icon-presents-luke-off-the-rails-music-ve
+ nue-tickets/15105183?pl=offtherails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/989-nash-icon-presents-luke-off-the-ra
+ ils-music-venue-tickets/15105183?pl=offtherails
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jay Webb @ Off the Rails
+DTSTART:20270424T000000Z
+DTEND:20270424T020000Z
+DTSTAMP:20261225T034417Z
+UID:off-the-rails-worcester-h-faedcf826d3ba066@show-aggregator
+SEQUENCE:1
+CATEGORIES:music
+CREATED:20261225T012021Z
+DESCRIPTION:Price: From $27.41\nTickets: https://www.ticketweb.com/event/j
+ ay-webb-off-the-rails-music-venue-tickets/15105643?pl=offtherails
+LAST-MODIFIED:20261225T034417Z
+LOCATION:Off the Rails\, 90 Commercial St\, Worcester\, MA 01608
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.ticketweb.com/event/jay-webb-off-the-rails-music-venue-tic
+ kets/15105643?pl=offtherails
+END:VEVENT
+END:VCALENDAR

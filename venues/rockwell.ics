@@ -1509,4 +1509,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://therockwell.org/calendar/the-man-the-myth-the-meatslab/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dan Carney
+DTSTART:20270423T230000Z
+DTEND:20270424T010000Z
+DTSTAMP:20261225T034417Z
+UID:rockwell-s-13451@show-aggregator
+SEQUENCE:0
+CATEGORIES:Comedy,Standup Comedy
+CREATED:20261225T034417Z
+DESCRIPTION:Price: $20 – $25\nDan Carney DAN CARNEY is a New York-based 
+ comedian known for his viral digital content. His sketches and tweets have
+  amassed hundreds of millions of views and regularly appear on the interne
+ t’s biggest meme pages. Recognized for his self-deprecating humor\, ever
+ y sketch finds Dan hilariously on the losing side of bizarre predicaments.
+  He writes\, produces\, and acts in all his videos\, making him a triple t
+ hreat in the comedy space.\nDetails: https://therockwell.org/calendar/dan-
+ carney/
+LAST-MODIFIED:20261225T034417Z
+LOCATION:The Rockwell\, 255 Elm St\, Somerville\, MA 02144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://therockwell.org/calendar/dan-carney/
+END:VEVENT
 END:VCALENDAR

@@ -34,15 +34,15 @@ BEGIN:VEVENT
 SUMMARY:Chris Smither (sold out)
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-b488611ecab3af51@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000G4Ecf2AF\nDetails: https
- ://www.passim.org/live-music/events/chris-smither/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000G4Ecf2AF\nDetails: https://www.passim.org/live-m
+ usic/events/chris-smither/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -52,15 +52,15 @@ BEGIN:VEVENT
 SUMMARY:Chris Smither (sold out)
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-96ffe553ed252191@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000G4EZR2A3\nDetails: https
- ://www.passim.org/live-music/events/chris-smither/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000G4EZR2A3\nDetails: https://www.passim.org/live-m
+ usic/events/chris-smither/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -70,15 +70,15 @@ BEGIN:VEVENT
 SUMMARY:Chris Smither (sold out)
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-c1a47aa3dfffd4e7@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Sold out.\nBlues\, folk\, guitar.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000G4Eft2AF\nDetails: https
- ://www.passim.org/live-music/events/chris-smither/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Sold out.\nTickets: https://passim.my.salesforce-sites.com/tic
+ ket/#/instances/a0FRQ00000G4Eft2AF\nDetails: https://www.passim.org/live-m
+ usic/events/chris-smither/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -268,15 +268,15 @@ BEGIN:VEVENT
 SUMMARY:Dwight + Nicole
 DTSTART:20270109T010000Z
 DTEND:20270109T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-b10cf40f9d2fc66f@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Pop\, roots.\nTickets: https://passim.my.salesforce-sites.com/
- ticket/#/instances/a0FRQ00000IawzB2AR\nDetails: https://www.passim.org/liv
- e-music/events/dwight-nicole/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IawzB2AR\nDetails: https://www.passim.org/live-music/events
+ /dwight-nicole/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -304,16 +304,16 @@ BEGIN:VEVENT
 SUMMARY:A Show of Support for Don White
 DTSTART:20270110T220000Z
 DTEND:20270111T000000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-cd7f3d64415854e4@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Don White's music performed by his friends.\nTickets: https://
+DESCRIPTION:Don White's Music performed by his friends!\nTickets: https://
  passim.my.salesforce-sites.com/ticket/#/instances/a0FRQ00000Iwgm52AB\nDeta
  ils: https://www.passim.org/live-music/events/a-show-of-support-for-don-wh
  ite/
-LAST-MODIFIED:20261223T220052Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -416,15 +416,15 @@ BEGIN:VEVENT
 SUMMARY:Boston Celtic Music Festival
 DTSTART:20270116T003000Z
 DTEND:20270116T023000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-62f74b2555a91d5d@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Gnoss & Guests at Arts at the Armory.\nTickets: https://passim
- .my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IoEYT2A3\nDetails: h
- ttps://www.passim.org/live-music/events/boston-celtic-music-festival/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Gnoss & Guests @ Arts at the Armory.\nTickets: https://passim.
+ my.salesforce-sites.com/ticket/#/instances/a0FRQ00000IoEYT2A3\nDetails: ht
+ tps://www.passim.org/live-music/events/boston-celtic-music-festival/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -671,15 +671,15 @@ BEGIN:VEVENT
 SUMMARY:Driftwood
 DTSTART:20270130T000000Z
 DTEND:20270130T020000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-334a952e78e73179@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
- s.com/ticket/#/instances/a0FRQ00000Iwjgj2AB\nDetails: https://www.passim.o
- rg/live-music/events/driftwood/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000Iwjgj2AB\nDetails: https://www.passim.org/live-music/events
+ /driftwood/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -689,15 +689,15 @@ BEGIN:VEVENT
 SUMMARY:Driftwood
 DTSTART:20270130T023000Z
 DTEND:20270130T043000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-9d71cc5325e5ba88@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
- s.com/ticket/#/instances/a0FRQ00000IwjiL2AR\nDetails: https://www.passim.o
- rg/live-music/events/driftwood/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IwjiL2AR\nDetails: https://www.passim.org/live-music/events
+ /driftwood/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -707,15 +707,15 @@ BEGIN:VEVENT
 SUMMARY:Sarah Blacker & The Light
 DTSTART:20270131T010000Z
 DTEND:20270131T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-6c47e7bc065da172@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Americana\, folk pop\, folk rock.\nTickets: https://passim.my.
- salesforce-sites.com/ticket/#/instances/a0FRQ00000IoaIr2AJ\nDetails: https
- ://www.passim.org/live-music/events/sarah-blacker-the-light/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IoaIr2AJ\nDetails: https://www.passim.org/live-music/events
+ /sarah-blacker-the-light/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -962,15 +962,15 @@ BEGIN:VEVENT
 SUMMARY:The Cody Sisters
 DTSTART:20270225T010000Z
 DTEND:20270225T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-64eb855560c76711@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Bluegrass.\nTickets: https://passim.my.salesforce-sites.com/ti
- cket/#/instances/a0FRQ00000IyuPx2AJ\nDetails: https://www.passim.org/live-
- music/events/the-cody-sisters/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IyuPx2AJ\nDetails: https://www.passim.org/live-music/events
+ /the-cody-sisters/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -980,15 +980,15 @@ BEGIN:VEVENT
 SUMMARY:Bitch
 DTSTART:20270227T010000Z
 DTEND:20270227T030000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-b3e05c51ee6b33d0@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Alt folk.\nTickets: https://passim.my.salesforce-sites.com/tic
- ket/#/instances/a0FRQ00000IarTG2AZ\nDetails: https://www.passim.org/live-m
- usic/events/bitch/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000IarTG2AZ\nDetails: https://www.passim.org/live-music/events
+ /bitch/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1053,15 +1053,15 @@ BEGIN:VEVENT
 SUMMARY:Cathy Fink & Marcy Marxer with Chao Tian
 DTSTART:20270308T000000Z
 DTEND:20270308T020000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-9e3268d27cb627e3@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:"From China to Appalachia."\nTickets: https://passim.my.salesf
+DESCRIPTION:"From China to Appalachia".\nTickets: https://passim.my.salesf
  orce-sites.com/ticket/#/instances/a0FRQ00000J1zhd2AB\nDetails: https://www
  .passim.org/live-music/events/cathy-fink-marcy-marxer-with-chao-tian/
-LAST-MODIFIED:20261223T220052Z
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1202,15 +1202,15 @@ BEGIN:VEVENT
 SUMMARY:Viv & Riley
 DTSTART:20270321T230000Z
 DTEND:20270322T010000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-c73c3cc5b911ce42@show-aggregator
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:music
 CREATED:20261223T220052Z
-DESCRIPTION:Americana\, roots.\nTickets: https://passim.my.salesforce-site
- s.com/ticket/#/instances/a0Fj2000001SLXBEA4\nDetails: https://www.passim.o
- rg/live-music/events/viv-riley/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0Fj2000001SLXBEA4\nDetails: https://www.passim.org/live-music/events
+ /viv-riley/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1220,15 +1220,15 @@ BEGIN:VEVENT
 SUMMARY:The John Hartford Fiddle Tune Project
 DTSTART:20270324T000000Z
 DTEND:20270324T020000Z
-DTSTAMP:20261223T220052Z
+DTSTAMP:20261225T034417Z
 UID:club-passim-h-aa56f193a32859f1@show-aggregator
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:music
 CREATED:20261223T180927Z
-DESCRIPTION:Bluegrass\, old time.\nTickets: https://passim.my.salesforce-s
- ites.com/ticket/#/instances/a0FRQ00000J1zo52AB\nDetails: https://www.passi
- m.org/live-music/events/the-john-hartford-fiddle-tune-project/
-LAST-MODIFIED:20261223T220052Z
+DESCRIPTION:Tickets: https://passim.my.salesforce-sites.com/ticket/#/insta
+ nces/a0FRQ00000J1zo52AB\nDetails: https://www.passim.org/live-music/events
+ /the-john-hartford-fiddle-tune-project/
+LAST-MODIFIED:20261225T034417Z
 LOCATION:Club Passim\, 47 Palmer St\, Cambridge\, MA 02138
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

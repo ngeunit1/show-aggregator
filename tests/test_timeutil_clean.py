@@ -159,3 +159,85 @@ def test_a_long_line_of_nested_records_is_cut_between_whole_records():
         assert all("title" in record and "start" in record for record in json.loads("[" + piece.strip("[],") + "]"))
     prose = "word " * 2000
     assert "".join(chunk_text(prose, 300)) == prose  # text that is not data is still cut at a word, and nothing is lost
+
+
+# -- data records in page scripts -----------------------------------------
+
+def _streaming_page(rows: list[str], cuts: list[int]) -> str:
+    """A page that sends ``rows`` the way Next.js does: one stream, cut into scripts at ``cuts``."""
+    import json
+
+    stream = "".join(row + "\n" for row in rows)
+    pieces = [stream[a:b] for a, b in zip([0, *cuts], [*cuts, len(stream)])]
+    scripts = "".join(f"<script>self.__next_f.push({json.dumps([1, piece])})</script>" for piece in pieces)
+    return f"<html><body><h1>Shows</h1><script>(self.__next_f=self.__next_f||[]).push([0])</script>{scripts}</body></html>"
+
+
+def test_script_records_read_the_same_however_a_page_streams_its_data():
+    import json
+
+    from show_aggregator.clean import script_records
+
+    late = '{"title":"Late Band","startsAt":"2027-01-09T01:00:00.000Z","price":"$$25","info":"%s","art":{"ref":"image-1"}}'
+    early = '{"startsAt":"2027-01-08T01:00:00.000Z","title":"Early Band","room":null,"info":"$undefined"}'
+    one = _streaming_page(['1:I[77,["chunk.js"],"Calendar"]', '2:T19,Doors say 7" sharp {really', '3:["$","$L1",null,{"shows":[' + late % "$2" + "," + early + "]}]", '4:{"again":[' + early + "]}"], [40, 95, 180])
+    two = _streaming_page(['7:{"again":[' + early + "]}", '8:I[77,["chunk.js"],"Calendar"]', '9:["$","$L8",null,{"shows":[' + late % "$a" + "," + early + "]}]", 'a:T19,Doors say 7" sharp {really'], [13, 150])
+    text = script_records(one, "startsAt")
+    assert text == script_records(two, "startsAt")  # another order, other cuts, other row numbers
+    rows = [json.loads(line) for line in text.splitlines()]
+    assert [row["title"] for row in rows] == ["Early Band", "Late Band"]  # in order of the field, each once
+    assert rows[1] == {"title": "Late Band", "startsAt": "2027-01-09T01:00:00.000Z", "price": "$25", "art": {"ref": "image-1"}}
+    assert "info" not in rows[0]  # the stream's own markers are not data
+    assert script_records(one, "doorsAt") == ""
+
+
+def test_script_records_are_found_in_plain_json_scripts_too():
+    import json
+
+    from show_aggregator.clean import script_records
+
+    html = (
+        '<script type="application/json">{"props":{"note":"7\\" vinyl }","events":['
+        '{"id":2,"start":"2027-02-02","price":"$29","venue":{"start":"n/a","name":"Club"}},'
+        '{"id":1,"start":"2027-02-01","price":"$15"}]}}</script>'
+        "<script>var settings = {start: 'soon', \"start\": broken};</script><script src='app.js'></script>"
+    )
+    rows = [json.loads(line) for line in script_records(html, "start").splitlines()]
+    assert [row["id"] for row in rows] == [1, 2]
+    assert rows[1]["price"] == "$29" and rows[1]["venue"] == {"start": "n/a", "name": "Club"}  # whole, not also on its own
+
+
+def test_script_records_stop_at_the_limit_and_on_a_page_built_to_be_slow():
+    import time
+
+    from show_aggregator.clean import SCRIPT_CUT_NOTE, script_records
+
+    many = ",".join('{"n":%d,"when":"2027-01-%02d"}' % (i, i % 28 + 1) for i in range(400))
+    cut = script_records(f"<script>[{many}]</script>", "when", limit=500)
+    assert cut.endswith(SCRIPT_CUT_NOTE) and 5 < len(cut.splitlines()) < 30
+    started = time.monotonic()
+    for filler in ("{" * 200_000, "x" * 200_000, '{"a":[' * 150 + "1" * 200_000):
+        slow = script_records("<script>" + filler + '"when":1,' * 50_000 + "</script>", "when")
+        assert slow == SCRIPT_CUT_NOTE
+    assert time.monotonic() - started < 10
+
+
+def test_script_records_put_times_that_name_an_offset_on_the_venues_clock():
+    import json
+    from zoneinfo import ZoneInfo
+
+    from show_aggregator.clean import script_records
+
+    html = (
+        '<script type="application/json">[{"startsAt":"2027-01-01T01:00:00.000Z","endsAt":"2027-01-01T04:30:00Z","doors":{"at":"2026-12-31T19:00:00-05:00"},'
+        '"posted":"2026-12-01","note":"see 2027-01-01T01:00:00Z for details","plain":"2027-01-01T01:00:00"},'
+        '{"startsAt":"2027-07-04T00:00:00+0000","endsAt":"not yet"}]</script>'
+    )
+    winter, summer = [json.loads(line) for line in script_records(html, "startsAt", zone=ZoneInfo("America/New_York")).splitlines()]
+    assert (winter["startsAt"], winter["endsAt"], winter["doors"]) == ("2026-12-31T20:00:00", "2026-12-31T23:30:00", {"at": "2026-12-31T19:00:00"})
+    assert (winter["posted"], winter["plain"], winter["note"]) == ("2026-12-01", "2027-01-01T01:00:00", "see 2027-01-01T01:00:00Z for details")
+    assert (summer["startsAt"], summer["endsAt"]) == ("2027-07-03T20:00:00", "not yet")  # four hours in summer
+    as_written = [json.loads(line) for line in script_records(html, "startsAt", zone=ZoneInfo("America/New_York"), drop_offsets=True).splitlines()]
+    assert [row["startsAt"] for row in as_written] == ["2027-01-01T01:00:00", "2027-07-04T00:00:00"]
+    assert '"2027-01-01T01:00:00.000Z"' in script_records(html, "startsAt")  # untouched unless asked
+

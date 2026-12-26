@@ -17,6 +17,7 @@ Effort = Literal["low", "medium", "high", "xhigh", "max"]
 SourceType = Literal["ical", "tribe", "squarespace", "jsonld", "html", "images"]
 
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+FIELD_NAME = re.compile(r"^[A-Za-z0-9_.$@:-]{1,60}$")
 
 DEFAULT_MODELS: dict[str, str] = {
     "haiku": "claude-haiku-5-5",
@@ -154,11 +155,17 @@ class Source(_Strict):
     pagination: Pagination | None = None
     detail_links: DetailLinks | None = None
     assume_local_time: bool = False
-    """jsonld: read times as venue-local wall-clock even when they carry a UTC offset."""
+    """jsonld, and html with script_records: read times as venue-local wall-clock even when
+    they carry a UTC offset."""
     content_selector: str | None = None
     """CSS selector narrowing the page to the listing (html, images)."""
     include_scripts: str | None = None
     """html: regular expression; inline <script> blocks matching it are read too (for listings kept in page data)."""
+    script_records: str | None = None
+    """html: the name of a field. The JSON records in the page's inline scripts that have it are
+    read too, in a fixed order, so that a listing kept as page data reads the same on every
+    request (Next.js sites send theirs in a different order each time). Times in them that name
+    a UTC offset are converted to the venue's local time before the model sees them."""
     months_ahead: int = Field(default=0, ge=0, le=6)
     """For a source address that carries ``{year}`` and ``{month}``: how many months after the
     current one to read as well. A later month that is not posted yet is passed over."""
@@ -194,6 +201,10 @@ class Source(_Strict):
             raise ValueError("months_ahead needs a source url that carries {year} and {month}")
         if self.include_scripts:
             _check_patterns([self.include_scripts])
+        if self.script_records is not None and not FIELD_NAME.match(self.script_records):
+            raise ValueError("script_records is the name of one field in the page's data, such as startsAt")
+        if self.script_records and self.type != "html":
+            raise ValueError("script_records only applies to html sources")
         if self.type in ("ical", "tribe", "squarespace"):
             if self.fetch != "http":
                 raise ValueError(f"{self.type} sources are always fetched over plain http")

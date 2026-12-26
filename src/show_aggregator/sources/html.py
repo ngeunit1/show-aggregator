@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from datetime import timedelta
+from datetime import timedelta, tzinfo
 
-from ..clean import SCRIPT_CUT_NOTE, html_to_text, script_text
+from ..clean import SCRIPT_CUT_NOTE, html_to_text, script_records, script_text
 from ..extract import PROMPT_VERSION, content_key
 from ..models import RawEvent
 from ..fetch import Page
@@ -15,13 +15,19 @@ from .modelread import dedupe, in_window, open_cache, request_for, require_extra
 MIN_TEXT = 80
 
 
-def page_text(page: Page, source: Source) -> str:
-    """Exactly what the model is given for one page."""
+def page_text(page: Page, source: Source, zone: tzinfo) -> str:
+    """Exactly what the model is given for one page. ``zone`` is the venue's time zone."""
     text = html_to_text(page.markup, page.url, source.content_selector)
     if source.include_scripts:
         data = script_text(page.markup, source.include_scripts)
         if data:
             text = f"{text}\n\nData embedded in the page's scripts:\n{data}".strip()
+    if source.script_records:
+        # Times that name a UTC offset are put on the venue's clock here, by arithmetic: a model
+        # asked to convert them gets most right and some an hour out.
+        records = script_records(page.markup, source.script_records, zone=zone, drop_offsets=source.assume_local_time)
+        if records:
+            text = f"{text}\n\nData records embedded in the page, one a line. Every time in them is local time at the venue:\n{records}".strip()
     return text
 
 
@@ -41,7 +47,7 @@ def collect(venue: Venue, ctx: RunContext) -> SourceResult:
 
     def text_of(page: Page) -> str:
         if page.url not in texts:
-            texts[page.url] = page_text(page, source)
+            texts[page.url] = page_text(page, source, tz)
         return texts[page.url]
 
     try:

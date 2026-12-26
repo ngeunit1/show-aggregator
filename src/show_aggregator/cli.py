@@ -213,8 +213,9 @@ def cmd_preview(args: argparse.Namespace) -> int:
         try:
             if venue.source.type == "html":
                 # The same test a run applies: a numbered listing ends at its first page without text.
-                for page in fetch_listing_pages(venue, ctx, lambda page: len(page_text(page, venue.source)) >= MIN_TEXT):
-                    text = page_text(page, venue.source)
+                zone = spec.timezone_of(venue)
+                for page in fetch_listing_pages(venue, ctx, lambda page: len(page_text(page, venue.source, zone)) >= MIN_TEXT):
+                    text = page_text(page, venue.source, zone)
                     print(f"=== {page.url}: {len(text):,} characters, roughly {len(text) // 4:,} tokens for the model ===")
                     print(text if args.chars <= 0 else text[: args.chars])
                     if 0 < args.chars < len(text):

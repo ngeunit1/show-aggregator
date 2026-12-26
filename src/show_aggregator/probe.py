@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta
 from urllib.parse import quote, urljoin, urlsplit
@@ -16,7 +17,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from .clean import absolute_link, html_to_text, make_soup, page_title
+from .clean import absolute_link, html_to_text, make_soup, page_title, script_records
 from .fetch import FetchError, Fetcher, Page, same_site
 from .models import RawEvent
 from .sources import jsonld as jsonld_source
@@ -34,6 +35,8 @@ DATE_HINT = re.compile(
     re.IGNORECASE,
 )
 ISO_STAMP = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}")
+# A field whose value is a timestamp, in JSON or in JSON carried inside a string.
+STAMPED_FIELD = re.compile(r'\\?"([A-Za-z_][A-Za-z0-9_]{1,40})\\?"\s*:\s*\\?"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}')
 NOISE = re.compile(r"karaoke|open[ -]?mic|\btrivia\b|\bprivate (event|party)\b|^\W*closed\b|\bdummy\b", re.IGNORECASE)
 DETAIL_HINT = re.compile(r"/(events?|shows?|calendar|gigs?|performances?|live-music|whats-on|tickets?)/[^/?#]+/?$", re.IGNORECASE)
 PLATFORMS = {
@@ -268,6 +271,15 @@ class _Prober:
                 keys = re.findall(r"[\"']?([A-Za-z_]{4,20})[\"']?\s*:", body)
                 common = max(set(keys), key=keys.count) if keys else None
                 best_count, token = count, common
+        if best_count >= MIN_DATES:
+            # Records that read as JSON are the better way in: they come out the same on every
+            # request, which a Next.js page's raw scripts do not.
+            fields = [name for name, _ in Counter(STAMPED_FIELD.findall(html)).most_common(4)]
+            counts = {name: len(script_records(html, name).splitlines()) for name in fields}
+            best = max(fields, key=lambda name: (counts[name], "start" in name.lower()), default=None)
+            if best and counts[best] >= MIN_DATES:
+                source = {"type": "html", "url": self.url, "script_records": best}
+                return Finding("script data", True, f"{counts[best]} data records with a {best} time in the page's scripts (readable with script_records; needs a model)", self.url, counts[best], [], source)
         if best_count >= MIN_DATES and token:
             source = {"type": "html", "url": self.url, "include_scripts": token}
             return Finding("script data", True, f"{best_count} timestamps in inline page data (readable with include_scripts; needs a model)", self.url, best_count, [], source)

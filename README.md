@@ -116,9 +116,10 @@ Per-venue `source` options:
 | `browser:` | with `fetch: browser` | `wait_for` (CSS selector that must appear), `wait_ms`, `scroll`, `click` (selectors to click, such as a "view all" button) and `click_repeat`. |
 | `pagination:` | `jsonld`, `html`, `images` | `next_selector` (the "next page" link) or `url_template` with `{page}` and `start`; `max_pages` caps it (default 3). Links off the venue's site are never followed. The report says when a listing goes on past the cap; a numbered listing is asked for one page beyond it to find that out, and ends at a page with nothing on it only if the page after that has nothing new either. |
 | `detail_links:` | `jsonld` | Follow links from the listing to each event's page: `selector`, `pattern`, `max`. |
-| `assume_local_time` | `jsonld` | Ignore UTC offsets in the data, for sites that label local times as UTC. |
+| `assume_local_time` | `jsonld`, `html` with `script_records` | Ignore UTC offsets in the data, for sites that label local times as UTC. |
 | `content_selector` | `html`, `images` | Only read this part of the page. |
 | `include_scripts` | `html` | Also give the model inline scripts matching this pattern, for pages whose events sit in script data. |
+| `script_records` | `html` | Also give the model the data records in the page's scripts that have this field, such as `startsAt`. Prefer it to `include_scripts` when the data is JSON: the records come out in a fixed order, so a page that sends its data differently on every request (Next.js sites do) is only read by the model again when a show changes, and times that name a UTC offset (such as `2027-01-01T01:00:00Z`) are converted to the venue's local time first, so the model does no time arithmetic. |
 | `image_selector`, `min_image_px`, `max_images` | `images` | Which images count as flyers, and how many to read per run. |
 | `{year}` and `{month}` in `url`, with `months_ahead` | `html`, `images`, `jsonld` | For a venue that posts each month at its own address, such as `/calendars/{year}-{month}.png`. The current month is read, and `months_ahead` more; a later month that is not posted yet is passed over. |
 | `model`, `effort` | `html`, `images` | Raise the model tier or effort for a hard venue. |

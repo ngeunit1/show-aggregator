@@ -150,6 +150,31 @@ def test_inline_script_data_can_be_included(site, tmp_path):
     assert "Script Band" in fake.texts[0] and "track()" not in fake.texts[0]
 
 
+
+def test_data_records_are_read_once_however_the_page_sends_them(site, tmp_path):
+    def page(order: list[int], offset: int) -> str:
+        shows = ['{"title":"Band %d","startsAt":"2027-01-0%dT01:00:00.000Z","info":"$%x"}' % (n, n, n + offset) for n in order]
+        scripts = "".join(f"<script>self.__next_f.push({json.dumps([1, f'{n + offset:x}:[{show}]' + chr(10)])})</script>" for n, show in zip(order, shows))
+        return f"<html><body><h1>Shows</h1>{scripts}<script>track()</script></body></html>"
+
+    spec = make_spec(venue(type="html", url="https://club.example/shows", source={"script_records": "startsAt"}))
+    fake = FakeExtractor()
+    site.add("https://club.example/shows", page([1, 2, 3], 16))
+    first = collect(spec, site, fake, tmp_path)
+    site.add("https://club.example/shows", page([3, 1, 2], 40))
+    second = collect(spec, site, fake, tmp_path)
+    assert (first.llm_calls, second.llm_calls, second.cache_hits) == (1, 0, 1)
+    assert fake.texts[0].index("Band 1") < fake.texts[0].index("Band 2") < fake.texts[0].index("Band 3")
+    assert "track()" not in fake.texts[0] and "__next_f" not in fake.texts[0]
+    assert '"startsAt":"2027-01-01T20:00:00"' in fake.texts[0] and "T01:00" not in fake.texts[0]  # on the venue's clock
+    labelled = make_spec(venue(type="html", url="https://club.example/shows", source={"script_records": "startsAt", "assume_local_time": True}))
+    other = FakeExtractor()
+    collect(labelled, site, other, tmp_path)
+    assert '"startsAt":"2027-01-02T01:00:00"' in other.texts[0]  # the site's digits, its offset dropped
+    site.add("https://club.example/shows", page([1, 2, 3, 4], 16))
+    assert collect(spec, site, fake, tmp_path).llm_calls == 1  # a show was added, so it is read again
+
+
 def test_model_read_venues_fail_clearly_when_the_model_is_off(site):
     site.add("https://club.example/shows", LISTING)
     spec = make_spec(venue(type="html", url="https://club.example/shows"))

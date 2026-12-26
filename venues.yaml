@@ -313,14 +313,19 @@ venues:
     source:
       type: html
       url: https://www.offtherailsworcester.com/events
-      include_scripts: 'startsAt'   # the list is drawn from data embedded in the page
+      # The list is drawn from data embedded in the page, which the site sends in a different
+      # order on every request: read the show records themselves, so the model is only asked
+      # again when a show changes.
+      script_records: 'startsAt'
       content_selector: 'h1'        # only a couple of shows are in the markup itself: read the data
       hints: >-
-        The listing is the embedded page data: the "shows" array, whose objects have title, slug,
-        room and startsAt. startsAt is in UTC (it ends in Z). Convert it to the venue's local
-        time: 5 hours earlier from early November to mid March, 4 hours earlier otherwise. A UTC
-        time before 05:00 therefore belongs to the evening of the previous calendar day, so
-        "2027-01-01T01:00:00Z" is 20:00 on December 31. Emit each show once.
+        The listing is the data records, one show a line; a show may appear twice, once in a
+        short form: emit each show once. startsAt is the start, doorsAt the doors and endsAt the
+        end. Price: when status is "free" the price is "Free"; otherwise use priceDisplay if it
+        is set, else "From $" and ticketWebPriceFrom, else "$" and priceMin, else leave it empty;
+        write cents with two digits, as in "From $30.50". A status of "soldOut" means sold out.
+        ticketUrl is the ticket link, supportActs are supporting acts (put them in the
+        description), and room is the room.
 
   - id: ralphs-rock-diner
     name: Ralph's Rock Diner

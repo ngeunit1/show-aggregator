@@ -113,3 +113,13 @@ def test_a_source_address_can_name_the_month():
         make_spec(venue(type="images", source={"months_ahead": 1}))
     with _pytest.raises(SpecError, match="only work for html, images and jsonld"):
         make_spec(venue(type="ical", url="https://club.example/{year}/{month}.ics"))
+
+
+def test_script_records_names_one_field_of_an_html_source():
+    spec = make_spec(venue(type="html", url="https://club.example/shows", source={"script_records": "startsAt"}))
+    assert spec.venues[0].source.script_records == "startsAt"
+    with pytest.raises(SpecError, match="name of one field"):
+        make_spec(venue(type="html", url="https://club.example/shows", source={"script_records": "starts at|date"}))
+    with pytest.raises(SpecError, match="only applies to html"):
+        make_spec(venue(type="jsonld", url="https://club.example/shows", source={"script_records": "startsAt"}))
+

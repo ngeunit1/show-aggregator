@@ -6,7 +6,9 @@ values and image alt text are kept because they carry the event details.
 
 from __future__ import annotations
 
+import json
 import re
+from datetime import datetime, tzinfo
 from typing import Iterable
 from urllib.parse import urljoin, urlsplit
 
@@ -294,6 +296,185 @@ def script_text(html: str | bytes, pattern: str, limit: int = 2_000_000) -> str:
                 return "\n".join(lines)
             lines.append(line)
     return "\n".join(lines)
+
+
+
+_FLIGHT_PUSH = re.compile(r"self\.__next_f\.push\(\s*")
+_JSON = json.JSONDecoder()
+_GONE = object()
+_BRACES_PER_NAME = 500
+
+
+class _Allowance:
+    """How much parsing a page may still cause, so one built to be slow cannot hold up a run."""
+
+    def __init__(self, chars: int, tries: int = 100_000) -> None:
+        self.chars = chars
+        self.tries = tries
+
+    @property
+    def spent(self) -> bool:
+        return self.chars <= 0 or self.tries <= 0
+
+
+def _streamed_text(body: str) -> str | None:
+    """The piece of a Next.js page's own data stream that a script carries, if it carries one."""
+    pieces = []
+    for call in _FLIGHT_PUSH.finditer(body):
+        try:
+            value, _ = _JSON.raw_decode(body, call.end())
+        except (ValueError, RecursionError):
+            continue
+        if isinstance(value, list) and len(value) == 2 and isinstance(value[1], str):
+            pieces.append(value[1])
+    return "".join(pieces) if pieces else None
+
+
+def _unstreamed(value):
+    """A streamed value without the stream's own markers.
+
+    In the stream a string that starts with ``$`` is a marker, most often a
+    reference to another row whose number differs on every request; a real
+    string that starts with ``$``, such as a price, is written with ``$$``.
+    """
+    if isinstance(value, dict):
+        return {name: kept for name, item in value.items() if (kept := _unstreamed(item)) is not _GONE}
+    if isinstance(value, list):
+        return [kept for item in value if (kept := _unstreamed(item)) is not _GONE]
+    if isinstance(value, str) and value.startswith("$"):
+        if value.startswith("$$"):
+            return value[1:]
+        return value[2:] if value.startswith("$D") else _GONE
+    return value
+
+
+_INSTANT = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d(?:\.\d+)?)?(?:Z|[+-]\d\d:?\d\d)")
+
+
+def _on_the_clock(value, zone: tzinfo | None):
+    """``value`` with every instant in it written as wall-clock time.
+
+    An instant is a time that names its UTC offset, such as ``2027-01-01T01:00:00.000Z``.
+    It is given as the time on the clock in ``zone`` (``2026-12-31T20:00:00`` in New York),
+    so that nobody downstream has to do that sum; with no zone the offset is dropped and
+    the digits stand as written, for sites that label local times as UTC.
+    """
+    if isinstance(value, dict):
+        return {name: _on_the_clock(item, zone) for name, item in value.items()}
+    if isinstance(value, list):
+        return [_on_the_clock(item, zone) for item in value]
+    if isinstance(value, str) and _INSTANT.fullmatch(value):
+        try:
+            moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            local = moment.astimezone(zone) if zone else moment
+        except (ValueError, OverflowError):
+            return value
+        return local.replace(tzinfo=None).isoformat(timespec="seconds")
+    return value
+
+
+def _objects_with(text: str, key: str, allowance: _Allowance) -> list[dict]:
+    """The JSON objects in ``text`` that have ``key`` among their own names.
+
+    Each is found from a place the name occurs, by trying the braces before it,
+    nearest first, until one opens an object that holds that place. Reading
+    outward from the name means a stray quote or brace elsewhere in the text,
+    which prose is full of, cannot hide a record. Of two such objects one
+    inside the other, the outer is given.
+    """
+    name = re.compile(re.escape(json.dumps(key)) + r"\s*:")
+    found: list[tuple[int, int, dict]] = []
+    reach = 0
+    for use in name.finditer(text):
+        place = use.start()
+        if place < reach:
+            continue  # inside an object already found
+        at = place
+        for _ in range(_BRACES_PER_NAME):
+            if allowance.spent:
+                break
+            searched_from = at
+            at = text.rfind("{", 0, at)
+            allowance.tries -= 1
+            allowance.chars -= searched_from - max(at, 0)  # looking for a brace is work too
+            if at < 0:
+                break
+            try:
+                value, end = _JSON.raw_decode(text, at)
+            except RecursionError:
+                continue
+            except ValueError as problem:
+                # Not JSON from here. A number too long to be one is refused without a position.
+                allowance.chars -= max(getattr(problem, "pos", at + 5_000) - at, 1)
+                continue
+            allowance.chars -= end - at
+            if end <= place:
+                continue  # an object that closed before the name: one of its neighbours
+            if isinstance(value, dict) and key in value:
+                found.append((at, end, value))
+                reach = end
+            break
+        if allowance.spent:
+            break
+    outermost: list[dict] = []
+    covered = 0
+    for start, end, value in sorted(found, key=lambda item: (item[0], -item[1])):
+        if end > covered:
+            outermost.append(value)
+            covered = end
+    return outermost
+
+
+def script_records(html: str | bytes, key: str, limit: int = 2_000_000, *, zone: tzinfo | None = None, drop_offsets: bool = False) -> str:
+    """The data records in a page's inline scripts that have ``key``, one JSON object a line.
+
+    With ``zone``, times that name a UTC offset are rewritten as wall-clock time
+    there; with ``drop_offsets`` their offsets are dropped and the digits left as written.
+
+    For pages that keep their listing as data. The records come out in a fixed
+    order, ordered by the value of ``key``, with their names sorted and repeats
+    dropped, so the same listing reads the same however the site happened to
+    send it: pages built on Next.js send their data in a different order, cut
+    at different places and with different internal reference numbers, on every
+    request. Records the scripts hold as program text and not as JSON are not
+    found; ``script_text`` reads those. If the records exceed ``limit``, or the
+    page takes too much work to search, the result ends with ``SCRIPT_CUT_NOTE``.
+    """
+    streamed: list[str] = []
+    plain: list[str] = []
+    for script in make_soup(html).find_all("script"):
+        if script.get("src"):
+            continue
+        body = script.string or script.get_text() or ""
+        piece = _streamed_text(body) if "__next_f" in body else None
+        if piece is not None:
+            streamed.append(piece)
+        elif key in body:
+            plain.append(body)
+    allowance = _Allowance(6 * limit)
+    records = [_unstreamed(record) for record in _objects_with("".join(streamed), key, allowance)]
+    for body in plain:
+        records.extend(_objects_with(body, key, allowance))
+    if zone is not None or drop_offsets:
+        records = [_on_the_clock(record, None if drop_offsets else zone) for record in records]
+    lines = {
+        json.dumps(record, sort_keys=True, ensure_ascii=False, separators=(",", ":")): record
+        for record in records
+        if key in record  # a record whose value for the key was only a stream marker has lost it
+    }
+    ordered = sorted(lines, key=lambda line: (json.dumps(lines[line][key], sort_keys=True), line))
+    kept: list[str] = []
+    size = 0
+    cut = allowance.spent
+    for line in ordered:
+        size += len(line) + 1
+        if size > limit:
+            cut = True
+            break
+        kept.append(line)
+    if cut:
+        kept.append(SCRIPT_CUT_NOTE)
+    return "\n".join(kept)
 
 
 _MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\((?:https?://[^)\s]+)\)")

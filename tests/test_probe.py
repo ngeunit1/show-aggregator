@@ -69,6 +69,22 @@ def test_plain_listings_need_a_model_and_say_so(site):
     assert "name: Corner Bar" in report.entry
 
 
+
+def test_a_listing_kept_as_page_data_is_read_by_its_records(site):
+    import json
+
+    shows = ",".join('{"title":"Band %d","updated":"2026-12-01","startsAt":"2027-01-%02dT01:00:00.000Z","endsAt":null}' % (n, n) for n in range(1, 9))
+    stream = "".join(f"<script>self.__next_f.push({json.dumps([1, piece])})</script>" for piece in ('4:["$","$L2",null,{"shows":[' + shows[:300], shows[300:] + "]}]\n"))
+    site.add("https://next.example/events", f"<html><head><title>Events</title></head><body><h1>Events</h1>{stream}</body></html>")
+    found = run(site, "https://next.example/events").recommended
+    assert found.kind == "script data" and found.count == 8
+    assert found.source == {"type": "html", "url": "https://next.example/events", "script_records": "startsAt"}
+    # Data written as program text cannot be read record by record: the scripts are read whole.
+    rows = ",".join("{title: 'Band %d', postID: %d, start: '2027-01-%02dT20:00:00'}" % (n, n, n) for n in range(1, 9))
+    site.add("https://old.example/events", f"<html><head><title>Events</title></head><body><h1>Events</h1><script>var events = [{rows}];</script></body></html>")
+    assert run(site, "https://old.example/events").recommended.source["include_scripts"]
+
+
 def test_an_empty_shell_page_suggests_the_browser(site):
     site.add("https://app.example/events", "<html><body><div id='root'></div><script src='/app.js'></script></body></html>")
     report = run(site, "https://app.example/events")
